@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-11-30T15:57+00:00",
+  "as_of": "2026-11-30T15:58+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 22.9,
+      "score": 23.0,
       "band": "恐慌",
       "date": "2026-11-30",
       "official": 20.8,
       "official_date": "2026-11-27",
-      "change": 2.1,
+      "change": 2.2,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -23,12 +23,12 @@
     "us": {
       "name": "美国",
       "fresh": true,
-      "score": 14.6,
+      "score": 14.7,
       "band": "极度恐慌",
       "date": "2026-11-30",
       "official": 12.4,
       "official_date": "2026-11-27",
-      "change": 2.2,
+      "change": 2.3,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 18.7,
+      "score": 18.8,
       "band": "极度恐慌",
       "date": "2026-11-30",
       "official": 17.7,
       "official_date": "2026-11-27",
-      "change": 1.0,
+      "change": 1.1,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3666.996,
-      "time": "2026-11-30T15:57+00:00",
+      "value": 3665.65,
+      "time": "2026-11-30T15:58+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
@@ -149,50 +149,50 @@
       "fresh": true
     },
     "spx": {
-      "value": 7335.649902,
-      "time": "2026-11-30T15:57+00:00",
+      "value": 7332.5,
+      "time": "2026-11-30T15:58+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "vix": {
-      "value": 23.52,
-      "time": "2026-11-30T15:42+00:00",
+      "value": 23.379999,
+      "time": "2026-11-30T15:43+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "vix3m": {
-      "value": 23.66,
-      "time": "2026-11-30T15:42+00:00",
+      "value": 23.58,
+      "time": "2026-11-30T15:43+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "hyg": {
       "value": 76.724998,
-      "time": "2026-11-30T15:57+00:00",
+      "time": "2026-11-30T15:58+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "ief": {
-      "value": 91.375,
-      "time": "2026-11-30T15:57+00:00",
+      "value": 91.370003,
+      "time": "2026-11-30T15:58+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "sx5e": {
-      "value": 6103.049805,
-      "time": "2026-11-30T15:42+00:00",
+      "value": 6104.189941,
+      "time": "2026-11-30T15:43+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.91568,
-      "time": "2026-11-30T15:57+00:00",
+      "value": 0.91625,
+      "time": "2026-11-30T15:58+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
     "usdjpy": {
-      "value": 159.740997,
-      "time": "2026-11-30T15:57+00:00",
+      "value": 159.75,
+      "time": "2026-11-30T15:58+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
@@ -204,7 +204,7 @@
     },
     "us10y": {
       "value": 4.976,
-      "time": "2026-11-30T15:42+00:00",
+      "time": "2026-11-30T15:43+00:00",
       "date": "2026-11-30",
       "fresh": true
     },
