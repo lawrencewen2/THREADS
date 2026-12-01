@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T08:20+00:00",
+  "as_of": "2026-12-01T08:21+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3672.28,
-      "time": "2026-12-01T08:19+00:00",
+      "value": 3673.486,
+      "time": "2026-12-01T08:21+00:00",
       "date": "2026-12-01",
       "fresh": false
     },
@@ -132,7 +132,7 @@
     },
     "hsi": {
       "value": 22800.89,
-      "time": "2026-12-01T08:19+00:00",
+      "time": "2026-12-01T08:20+00:00",
       "date": "2026-12-01",
       "fresh": true
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6125.359863,
-      "time": "2026-12-01T08:04+00:00",
+      "value": 6124.759766,
+      "time": "2026-12-01T08:05+00:00",
       "date": "2026-12-01",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.91548,
-      "time": "2026-12-01T08:19+00:00",
+      "value": 0.9155,
+      "time": "2026-12-01T08:21+00:00",
       "date": "2026-12-01",
       "fresh": true
     },
     "usdjpy": {
-      "value": 159.792007,
-      "time": "2026-12-01T08:19+00:00",
+      "value": 159.783005,
+      "time": "2026-12-01T08:21+00:00",
       "date": "2026-12-01",
       "fresh": true
     },
@@ -207,6 +207,12 @@
       "time": "2026-11-30T19:59+00:00",
       "date": "2026-11-30",
       "fresh": false
+    },
+    "qvix50": {
+      "value": 14.75,
+      "time": "2026-11-22T07:00+00:00",
+      "date": "2026-11-22",
+      "fresh": false
     }
   },
   "fresh": [
@@ -220,7 +226,5 @@
     "topix",
     "usdjpy"
   ],
-  "errors": {
-    "qvix50": "qvix: ConnectTimeout: HTTPConnectionPool(host='1.optbbs.com', port=80): Max retries exceeded with url: /d/csv/d/vix50.csv "
-  }
+  "errors": {}
 }
