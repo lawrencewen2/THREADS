@@ -1,7 +1,7 @@
 {
- "trade_date": "2026-12-01",
+ "trade_date": "2026-12-02",
  "weight": 0.65,
- "prev_weight": 1.0,
+ "prev_weight": 0.65,
  "rebalanced": "2026-12-01",
- "prev_rebalanced": "2026-11-17"
+ "prev_rebalanced": "2026-12-01"
 }

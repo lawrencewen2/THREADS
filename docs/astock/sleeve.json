@@ -1,35 +1,35 @@
 {
- "trade_date": "2026-12-01",
- "signal_date": "2026-11-30",
+ "trade_date": "2026-12-02",
+ "signal_date": "2026-12-01",
  "capital_share": 0.35,
  "stock_used": 0.35,
  "sleeve_weight": 0.65,
- "prev_weight": 1.0,
+ "prev_weight": 0.65,
  "cash": 0.0,
- "action": "卖出部分 ETF，腾出现金买股票",
- "rebalance": true,
- "days_since_rebalance": 10,
+ "action": "不动",
+ "rebalance": false,
+ "days_since_rebalance": 1,
  "etfs": [
   {
    "code": "sh513100",
    "name": "纳指ETF",
    "weight": 0.2167,
-   "close": 2.162,
-   "close_date": "2026-11-30"
+   "close": 2.18,
+   "close_date": "2026-12-01"
   },
   {
    "code": "sh518880",
    "name": "黄金ETF",
    "weight": 0.2167,
-   "close": 7.442,
-   "close_date": "2026-11-30"
+   "close": 7.41,
+   "close_date": "2026-12-01"
   },
   {
    "code": "sh511010",
    "name": "国债ETF",
    "weight": 0.2167,
-   "close": 141.47,
-   "close_date": "2026-11-30"
+   "close": 141.58,
+   "close_date": "2026-12-01"
   }
  ],
  "note": "其余资金和选股闲着的钱等权放进这三只 ETF；要买股票时先卖 ETF 腾出现金（三只都能 T+0）；闲钱超过总资金 10% 才买回；每 20 个交易日调回等权",
