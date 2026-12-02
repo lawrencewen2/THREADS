@@ -14,21 +14,21 @@
    "code": "sh513100",
    "name": "纳指ETF",
    "weight": 0.2167,
-   "close": 2.18,
+   "close": 2.176,
    "close_date": "2026-12-01"
   },
   {
    "code": "sh518880",
    "name": "黄金ETF",
    "weight": 0.2167,
-   "close": 7.41,
+   "close": 7.411,
    "close_date": "2026-12-01"
   },
   {
    "code": "sh511010",
    "name": "国债ETF",
    "weight": 0.2167,
-   "close": 141.58,
+   "close": 141.579,
    "close_date": "2026-12-01"
   }
  ],
