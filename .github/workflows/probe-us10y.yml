@@ -7,27 +7,34 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - run: pip install -q requests
       - shell: python
         run: |
-          import requests
+          import requests, re
           H = {"User-Agent": "Mozilla/5.0"}
           base = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+          t = requests.get(f"{base}/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026", headers=H, timeout=30).text
+          print("TITLE", re.findall(r"<title>(.*?)</title>", t, re.S)[:1])
+          print("HAS 10 Yr", "10 Yr" in t, "| 11/2" in t, t.count("<tr"))
+          for m in sorted(set(re.findall(r'(?:href|src|data-[a-z-]+)="([^"]+)"', t))):
+              if any(k in m.lower() for k in ("csv", "xml", "rate", "api", "data", "json", "yield")):
+                  print("LINK", m[:200])
+          for m in sorted(set(re.findall(r'https?://[^\s"\'<>]+', t))):
+              if any(k in m.lower() for k in ("csv", "xml", "api", "json", "fiscaldata")):
+                  print("URL", m[:200])
+          i = t.find("10 Yr"); print("CTX", repr(t[max(0,i-300):i+600]) if i >= 0 else "none")
           urls = [
-            f"{base}/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-            f"{base}/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv",
-            f"{base}/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
-            f"{base}/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-            f"{base}/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-            f"{base}/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-            "https://stooq.com/q/d/l/?s=10usy.b&i=d",
+            "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/daily_treasury_par_yield_curve?sort=-record_date&page[size]=3",
+            "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/daily_treasury_par_yield_curve_rates?sort=-record_date&page[size]=3",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-09-01",
+            "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json",
+            "https://www.cnbc.com/quotes/US10Y",
           ]
           for u in urls:
               try:
-                  r = requests.get(u, headers=H, timeout=30, allow_redirects=True)
-                  print(r.status_code, r.url[:160], len(r.text), repr(r.text[:160]).replace("\\n"," | "))
+                  r = requests.get(u, headers=H, timeout=60)
+                  print(r.status_code, u[:150], len(r.text), repr(r.text[:200]))
               except Exception as e:
-                  print("ERR", u[:160], type(e).__name__, e)
+                  print("ERR", u[:150], type(e).__name__)
