@@ -3,9 +3,9 @@
   "key": "global",
   "name": "全球",
   "date": "2026-12-01",
-  "score": 28.3,
+  "score": 28.2,
   "band": "恐慌",
-  "change_5d": 7.0,
+  "change_5d": 6.9,
   "signal": "恐慌加深，减仓"
  },
  {
@@ -21,27 +21,27 @@
   "key": "eu",
   "name": "欧洲",
   "date": "2026-12-01",
-  "score": 22.4,
+  "score": 21.6,
   "band": "恐慌",
-  "change_5d": 0.6,
+  "change_5d": -0.2,
   "signal": "恐慌加深，减仓"
  },
  {
   "key": "jp",
   "name": "日本",
   "date": "2026-12-01",
-  "score": 16.1,
+  "score": 15.5,
   "band": "极度恐慌",
-  "change_5d": 4.2,
+  "change_5d": 3.6,
   "signal": "恐慌加深，减仓"
  },
  {
   "key": "cn",
   "name": "A股",
   "date": "2026-12-01",
-  "score": 36.3,
+  "score": 36.9,
   "band": "恐慌",
-  "change_5d": 7.1,
+  "change_5d": 7.7,
   "signal": "正常"
  },
  {

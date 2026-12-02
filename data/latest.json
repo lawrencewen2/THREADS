@@ -4,9 +4,9 @@
   "regions": {
     "global": {
       "name": "全球",
-      "score": 28.3,
+      "score": 28.2,
       "band": "恐慌",
-      "change_5d": 7.0,
+      "change_5d": 6.9,
       "risk_off": true,
       "signal": "risk_off"
     },
@@ -20,25 +20,25 @@
     },
     "eu": {
       "name": "欧洲",
-      "score": 22.4,
+      "score": 21.6,
       "band": "恐慌",
-      "change_5d": 0.6,
+      "change_5d": -0.2,
       "risk_off": true,
       "signal": "risk_off"
     },
     "jp": {
       "name": "日本",
-      "score": 16.1,
+      "score": 15.5,
       "band": "极度恐慌",
-      "change_5d": 4.2,
+      "change_5d": 3.6,
       "risk_off": true,
       "signal": "risk_off"
     },
     "cn": {
       "name": "A股",
-      "score": 36.3,
+      "score": 36.9,
       "band": "恐慌",
-      "change_5d": 7.1,
+      "change_5d": 7.7,
       "risk_off": false,
       "signal": "normal"
     },
@@ -100,7 +100,7 @@
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 63.5
+      "score": 51.3
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
@@ -125,7 +125,7 @@
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 67.6
+      "score": 54.9
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
@@ -160,7 +160,7 @@
     "cn_margin": {
       "name": "沪市融资余额下降",
       "region": "cn",
-      "score": 9.4
+      "score": 16.5
     },
     "cn_crash": {
       "name": "沪深300 10日急跌",
