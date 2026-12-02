@@ -32,7 +32,7 @@
   "from_entry": -2.42,
   "to_stop": -8.18,
   "to_take": 9.58,
-  "time": "12-02 16:14",
+  "time": "12-02 16:15",
   "status": "正常"
  },
  {
@@ -68,7 +68,7 @@
   "from_entry": 4.05,
   "to_stop": -19.3,
   "to_take": 6.35,
-  "time": "12-02 16:13",
+  "time": "12-02 16:14",
   "status": "正常"
  },
  {
@@ -392,7 +392,7 @@
   "from_entry": null,
   "to_stop": -28.78,
   "to_take": 14.38,
-  "time": "12-02 16:13",
+  "time": "12-02 16:14",
   "status": "正常"
  },
  {
@@ -446,7 +446,7 @@
   "from_entry": null,
   "to_stop": -23.45,
   "to_take": 14.93,
-  "time": "12-02 16:13",
+  "time": "12-02 16:14",
   "status": "正常"
  }
 ]
