@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-02T00:42+00:00",
+  "as_of": "2026-12-02T00:44+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 28.6,
+      "score": 28.7,
       "band": "恐慌",
       "date": "2026-12-02",
       "official": 28.3,
       "official_date": "2026-12-01",
-      "change": 0.3,
+      "change": 0.4,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 19.9,
-      "band": "极度恐慌",
+      "score": 20.0,
+      "band": "恐慌",
       "date": "2026-12-02",
       "official": 16.1,
       "official_date": "2026-12-01",
-      "change": 3.8,
+      "change": 3.9,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "risk_off",
@@ -113,14 +113,14 @@
   },
   "quotes": {
     "n225": {
-      "value": 61523.25,
-      "time": "2026-12-02T00:42+00:00",
+      "value": 61536.09,
+      "time": "2026-12-02T00:43+00:00",
       "date": "2026-12-02",
       "fresh": true
     },
     "gold": {
-      "value": 3611.76,
-      "time": "2026-12-02T00:42+00:00",
+      "value": 3612.178,
+      "time": "2026-12-02T00:43+00:00",
       "date": "2026-12-02",
       "fresh": false
     },
@@ -185,20 +185,20 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.91998,
-      "time": "2026-12-02T00:42+00:00",
+      "value": 0.9199,
+      "time": "2026-12-02T00:43+00:00",
       "date": "2026-12-02",
       "fresh": false
     },
     "usdjpy": {
-      "value": 160.764999,
-      "time": "2026-12-02T00:42+00:00",
+      "value": 160.781006,
+      "time": "2026-12-02T00:43+00:00",
       "date": "2026-12-02",
       "fresh": true
     },
     "topix": {
-      "value": 413.399994,
-      "time": "2026-12-02T00:27+00:00",
+      "value": 413.200012,
+      "time": "2026-12-02T00:28+00:00",
       "date": "2026-12-02",
       "fresh": true
     },
