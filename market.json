@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "time": "12-02 09:26",
+ "time": "12-02 09:27",
  "session": "盘中",
  "temperature": 80.4,
  "label": "过热",
@@ -19,6 +19,6 @@
  "above_ma20": 0.3357,
  "median_ret": 0.0013,
  "stocks": 5159,
- "last_quote": "09:26:03",
+ "last_quote": "09:27:19",
  "signal_date": "2026-12-01"
 }
