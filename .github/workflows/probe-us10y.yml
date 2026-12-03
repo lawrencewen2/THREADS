@@ -14,11 +14,22 @@ jobs:
         run: |
           import requests, re
           H = {"User-Agent": "Mozilla/5.0"}
-          base = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-          t = requests.get(f"{base}/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026", headers=H, timeout=30).text
-          for key in ("Raw XML", "Browser-friendly", "CSV", "csv", "<script src", "fetch(", ".json"):
-              for m in re.finditer(re.escape(key), t):
-                  print("CTX", key, repr(t[max(0, m.start()-350):m.start()+150]))
-                  break
-          for m in sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', t))):
-              print("SCRIPT", m[:200])
+          root = "https://home.treasury.gov"
+          t = requests.get(f"{root}/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026", headers=H, timeout=30).text
+          srcs = re.findall(r'<script[^>]*\ssrc=["\']?([^"\'\s>]+)', t)
+          print("SRCS", srcs)
+          for m in re.finditer(r'data-dfu-[a-z-]+=("[^"]*"|[^\s>]+)', t):
+              pass
+          print("DFUATTR", sorted(set(re.findall(r'(data-dfu-[a-z-]+)=(?:"([^"]*)"|([^\s>]+))', t)))[:60])
+          inline = re.findall(r'<script[^>]*>(.*?)</script>', t, re.S)
+          for s in inline:
+              if "dfu" in s or "xml" in s.lower() or "csv" in s.lower():
+                  print("INLINE", repr(s[:1500]))
+          for s in srcs:
+              if s.startswith("http") and "treasury.gov" not in s: continue
+              u = s if s.startswith("http") else root + s
+              js = requests.get(u, headers=H, timeout=30).text
+              hits = [js[max(0,m.start()-200):m.start()+300] for m in re.finditer(r'xml|csv|\.json|/api/|fetch\(', js)]
+              if hits:
+                  print("JS", u, len(js))
+                  for h in hits[:12]: print("  HIT", repr(h))
