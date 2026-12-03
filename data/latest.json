@@ -20,9 +20,9 @@
     },
     "eu": {
       "name": "欧洲",
-      "score": 27.5,
+      "score": 27.4,
       "band": "恐慌",
-      "change_5d": 8.5,
+      "change_5d": 8.4,
       "risk_off": true,
       "signal": "risk_off"
     },
@@ -36,9 +36,9 @@
     },
     "cn": {
       "name": "A股",
-      "score": 39.7,
-      "band": "恐慌",
-      "change_5d": 13.7,
+      "score": 40.0,
+      "band": "中性",
+      "change_5d": 14.0,
       "risk_off": false,
       "signal": "normal"
     },
@@ -100,7 +100,7 @@
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 59.5
+      "score": 58.5
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
@@ -125,7 +125,7 @@
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 62.9
+      "score": 62.0
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
@@ -160,7 +160,7 @@
     "cn_margin": {
       "name": "沪市融资余额下降",
       "region": "cn",
-      "score": 16.5
+      "score": 19.8
     },
     "cn_crash": {
       "name": "沪深300 10日急跌",

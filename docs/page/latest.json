@@ -21,9 +21,9 @@
   "key": "eu",
   "name": "欧洲",
   "date": "2026-12-02",
-  "score": 27.5,
+  "score": 27.4,
   "band": "恐慌",
-  "change_5d": 8.5,
+  "change_5d": 8.4,
   "signal": "恐慌加深，减仓"
  },
  {
@@ -39,9 +39,9 @@
   "key": "cn",
   "name": "A股",
   "date": "2026-12-02",
-  "score": 39.7,
-  "band": "恐慌",
-  "change_5d": 13.7,
+  "score": 40.0,
+  "band": "中性",
+  "change_5d": 14.0,
   "signal": "正常"
  },
  {
