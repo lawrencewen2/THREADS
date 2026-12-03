@@ -12,24 +12,17 @@ jobs:
       - run: pip install -q requests
       - shell: python
         run: |
-          import requests, re
+          import requests
           H = {"User-Agent": "Mozilla/5.0"}
-          root = "https://home.treasury.gov"
-          t = requests.get(f"{root}/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026", headers=H, timeout=30).text
-          srcs = re.findall(r'<script[^>]*\ssrc=["\']?([^"\'\s>]+)', t)
-          print("SRCS", srcs)
-          for m in re.finditer(r'data-dfu-[a-z-]+=("[^"]*"|[^\s>]+)', t):
-              pass
-          print("DFUATTR", sorted(set(re.findall(r'(data-dfu-[a-z-]+)=(?:"([^"]*)"|([^\s>]+))', t)))[:60])
-          inline = re.findall(r'<script[^>]*>(.*?)</script>', t, re.S)
-          for s in inline:
-              if "dfu" in s or "xml" in s.lower() or "csv" in s.lower():
-                  print("INLINE", repr(s[:1500]))
-          for s in srcs:
-              if s.startswith("http") and "treasury.gov" not in s: continue
-              u = s if s.startswith("http") else root + s
-              js = requests.get(u, headers=H, timeout=30).text
-              hits = [js[max(0,m.start()-200):m.start()+300] for m in re.finditer(r'xml|csv|\.json|/api/|fetch\(', js)]
-              if hits:
-                  print("JS", u, len(js))
-                  for h in hits[:12]: print("  HIT", repr(h))
+          b = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+          for u in [f"{b}/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv",
+                    f"{b}/daily-treasury-rate-archives/par-yield-curve-rates-2025.csv",
+                    f"{b}/daily-treasury-rate-archives/par-yield-curve-rates-202612.csv",
+                    f"{b}/daily-treasury-rate-archives/par-yield-curve-rates-all.csv",
+                    f"{b}/current-month/par-yield-curve/csv/current-month.csv"]:
+              try:
+                  r = requests.get(u, headers=H, timeout=60)
+                  lines = r.text.splitlines()
+                  print("RES", r.status_code, u.rsplit("/", 1)[1], len(lines), "|", " || ".join(lines[:3])[:400], "|| LAST", lines[-1][:200] if lines else "")
+              except Exception as e:
+                  print("RES ERR", u, type(e).__name__)
