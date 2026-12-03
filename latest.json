@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-03T01:09+00:00",
+  "as_of": "2026-12-03T01:10+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 33.5,
+      "score": 33.7,
       "band": "恐慌",
       "date": "2026-12-03",
       "official": 32.5,
       "official_date": "2026-12-02",
-      "change": 1.0,
+      "change": 1.2,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "risk_off",
@@ -76,13 +76,13 @@
     },
     "cn": {
       "name": "A股",
-      "fresh": false,
-      "score": 39.7,
-      "band": "恐慌",
-      "date": "2026-12-02",
+      "fresh": true,
+      "score": 41.1,
+      "band": "中性",
+      "date": "2026-12-03",
       "official": 39.7,
       "official_date": "2026-12-02",
-      "change": 0.0,
+      "change": 1.4,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -90,7 +90,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "已收盘"
     },
     "hk": {
       "name": "港股",
@@ -113,26 +113,26 @@
   },
   "quotes": {
     "n225": {
-      "value": 61015.45,
-      "time": "2026-12-03T01:09+00:00",
+      "value": 61056.84,
+      "time": "2026-12-03T01:10+00:00",
       "date": "2026-12-03",
       "fresh": true
     },
     "gold": {
-      "value": 3679.3,
-      "time": "2026-12-03T01:09+00:00",
+      "value": 3674.548,
+      "time": "2026-12-03T01:10+00:00",
       "date": "2026-12-03",
       "fresh": false
     },
     "csi300": {
-      "value": 4076.09,
-      "time": "2026-12-02T08:14+00:00",
-      "date": "2026-12-02",
-      "fresh": false
+      "value": 4075.68,
+      "time": "2026-12-03T01:10+00:00",
+      "date": "2026-12-03",
+      "fresh": true
     },
     "hsi": {
       "value": 22663.35,
-      "time": "2026-12-03T01:09+00:00",
+      "time": "2026-12-03T01:10+00:00",
       "date": "2026-12-03",
       "fresh": true
     },
@@ -143,9 +143,9 @@
       "fresh": true
     },
     "a_turnover": {
-      "value": 181827558.0,
-      "time": "2026-12-02T08:14+00:00",
-      "date": "2026-12-02",
+      "value": 0.0,
+      "time": "2026-12-03T01:10+00:00",
+      "date": "2026-12-03",
       "fresh": false
     },
     "spx": {
@@ -185,20 +185,20 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92058,
-      "time": "2026-12-03T01:09+00:00",
+      "value": 0.92046,
+      "time": "2026-12-03T01:10+00:00",
       "date": "2026-12-03",
       "fresh": false
     },
     "usdjpy": {
-      "value": 160.856003,
-      "time": "2026-12-03T01:09+00:00",
+      "value": 160.841995,
+      "time": "2026-12-03T01:10+00:00",
       "date": "2026-12-03",
       "fresh": true
     },
     "topix": {
-      "value": 415.700012,
-      "time": "2026-12-03T00:54+00:00",
+      "value": 415.899994,
+      "time": "2026-12-03T00:55+00:00",
       "date": "2026-12-03",
       "fresh": true
     },
@@ -216,6 +216,7 @@
     }
   },
   "fresh": [
+    "csi300",
     "hsi",
     "hstech",
     "n225",
