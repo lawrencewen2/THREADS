@@ -184,10 +184,14 @@ def _ecb(cur):
 def _treasury10y():
     year = pd.Timestamp.today().year
     frames = []
+    base = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
     for y in (year - 1, year):
-        url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
-               f"{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
-        frames.append(_http_csv(url))
+        # 2026-12 财政部改版后的年度档案地址；旧的 daily-treasury-rates.csv 地址留作后备。
+        frames.append(_first(
+            lambda y=y: _http_csv(f"{base}/daily-treasury-rate-archives/par-yield-curve-rates-{y}.csv"),
+            lambda y=y: _http_csv(f"{base}/daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve"
+                                  f"&field_tdr_date_value={y}&page&_format=csv"),
+        )())
     return _series(pd.concat(frames), "Date", "10 Yr")
 
 
