@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T14:14+00:00",
+  "as_of": "2026-12-04T14:16+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -41,14 +41,14 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 35.9,
+      "score": 36.0,
       "band": "恐慌",
       "date": "2026-12-04",
       "official": 31.4,
       "official_date": "2026-12-03",
-      "change": 4.5,
-      "signal": "risk_off",
-      "signal_text": "恐慌加深，减仓",
+      "change": 4.6,
+      "signal": "short_bottom",
+      "signal_text": "短期触底（仅供参考）",
       "official_signal": "risk_off",
       "new_event": {
         "short_bottom": false,
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3752.15,
-      "time": "2026-12-04T14:14+00:00",
+      "value": 3750.763,
+      "time": "2026-12-04T14:16+00:00",
       "date": "2026-12-04",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 19.91,
-      "time": "2026-12-04T13:59+00:00",
+      "value": 19.66,
+      "time": "2026-12-04T14:01+00:00",
       "date": "2026-12-04",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6225.22998,
-      "time": "2026-12-04T13:59+00:00",
+      "value": 6228.529785,
+      "time": "2026-12-04T14:00+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92159,
-      "time": "2026-12-04T14:14+00:00",
+      "value": 0.92161,
+      "time": "2026-12-04T14:16+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
     "usdjpy": {
-      "value": 160.569,
-      "time": "2026-12-04T14:14+00:00",
+      "value": 160.595993,
+      "time": "2026-12-04T14:16+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
@@ -203,8 +203,8 @@
       "fresh": true
     },
     "us10y": {
-      "value": 5.034,
-      "time": "2026-12-04T13:59+00:00",
+      "value": 5.038,
+      "time": "2026-12-04T14:01+00:00",
       "date": "2026-12-04",
       "fresh": false
     },
