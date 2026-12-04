@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-04T21:22+00:00",
+  "as_of": "2026-12-04T22:09+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 35.5,
+      "score": 35.6,
       "band": "恐慌",
       "date": "2026-12-04",
       "official": 35.7,
       "official_date": "2026-12-03",
-      "change": -0.2,
+      "change": -0.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -23,12 +23,12 @@
     "us": {
       "name": "美国",
       "fresh": true,
-      "score": 27.8,
+      "score": 28.1,
       "band": "恐慌",
       "date": "2026-12-04",
       "official": 30.8,
       "official_date": "2026-12-03",
-      "change": -3.0,
+      "change": -2.7,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "short_bottom",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 35.5,
+      "score": 35.4,
       "band": "恐慌",
       "date": "2026-12-04",
       "official": 31.4,
       "official_date": "2026-12-03",
-      "change": 4.1,
+      "change": 4.0,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3809.905,
-      "time": "2026-12-04T21:22+00:00",
+      "value": 3820.236,
+      "time": "2026-12-04T21:59+00:00",
       "date": "2026-12-05",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": true
     },
     "vix": {
-      "value": 21.82,
-      "time": "2026-12-04T21:06+00:00",
+      "value": 21.65,
+      "time": "2026-12-04T21:14+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
@@ -185,14 +185,14 @@
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92303,
-      "time": "2026-12-04T21:22+00:00",
+      "value": 0.92256,
+      "time": "2026-12-04T22:09+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
     "usdjpy": {
-      "value": 160.692001,
-      "time": "2026-12-04T21:22+00:00",
+      "value": 160.705994,
+      "time": "2026-12-04T21:59+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
