@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-04T03:23+00:00",
+  "as_of": "2026-12-04T03:24+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 36.4,
+      "score": 36.3,
       "band": "恐慌",
       "date": "2026-12-04",
       "official": 35.8,
       "official_date": "2026-12-03",
-      "change": 0.6,
+      "change": 0.5,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 41.2,
+      "score": 41.0,
       "band": "中性",
       "date": "2026-12-04",
       "official": 41.2,
       "official_date": "2026-12-03",
-      "change": 0.0,
+      "change": -0.2,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,32 +119,32 @@
       "fresh": true
     },
     "gold": {
-      "value": 3715.47,
-      "time": "2026-12-04T03:23+00:00",
+      "value": 3717.25,
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": false
     },
     "csi300": {
-      "value": 4011.46,
-      "time": "2026-12-04T03:23+00:00",
+      "value": 4008.62,
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
     "hsi": {
-      "value": 22380.3,
-      "time": "2026-12-04T03:23+00:00",
+      "value": 22379.75,
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
     "hstech": {
       "value": 3.418,
-      "time": "2026-12-04T03:23+00:00",
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
     "a_turnover": {
-      "value": 124553231.0,
-      "time": "2026-12-04T03:23+00:00",
+      "value": 125432939.0,
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92087,
-      "time": "2026-12-04T03:23+00:00",
+      "value": 0.92095,
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": false
     },
     "usdjpy": {
-      "value": 160.763,
-      "time": "2026-12-04T03:23+00:00",
+      "value": 160.791,
+      "time": "2026-12-04T03:24+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
