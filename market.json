@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "time": "12-04 12:02",
+ "time": "12-04 12:04",
  "session": "午休",
  "temperature": 77.7,
  "label": "偏热",
@@ -19,6 +19,6 @@
  "above_ma20": 0.36,
  "median_ret": -0.0213,
  "stocks": 5220,
- "last_quote": "12:02:50",
+ "last_quote": "12:04:06",
  "signal_date": "2026-12-03"
 }
