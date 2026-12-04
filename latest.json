@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-04T08:15+00:00",
+  "as_of": "2026-12-04T08:16+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 36.0,
+      "score": 36.7,
       "band": "恐慌",
       "date": "2026-12-04",
       "official": 35.8,
       "official_date": "2026-12-03",
-      "change": 0.2,
+      "change": 0.9,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -40,13 +40,13 @@
     },
     "eu": {
       "name": "欧洲",
-      "fresh": false,
-      "score": 31.5,
+      "fresh": true,
+      "score": 35.1,
       "band": "恐慌",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "official": 31.5,
       "official_date": "2026-12-03",
-      "change": 0.0,
+      "change": 3.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3660.971,
-      "time": "2026-12-04T08:15+00:00",
+      "value": 3662.708,
+      "time": "2026-12-04T08:16+00:00",
       "date": "2026-12-04",
       "fresh": false
     },
@@ -132,7 +132,7 @@
     },
     "hsi": {
       "value": 22272.52,
-      "time": "2026-12-04T08:14+00:00",
+      "time": "2026-12-04T08:15+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6224.819824,
-      "time": "2026-12-03T16:25+00:00",
-      "date": "2026-12-03",
-      "fresh": false
+      "value": 6193.439941,
+      "time": "2026-12-04T08:00+00:00",
+      "date": "2026-12-04",
+      "fresh": true
     },
     "eurchf": {
-      "value": 0.92198,
-      "time": "2026-12-04T08:15+00:00",
+      "value": 0.92191,
+      "time": "2026-12-04T08:16+00:00",
       "date": "2026-12-04",
-      "fresh": false
+      "fresh": true
     },
     "usdjpy": {
-      "value": 161.007004,
-      "time": "2026-12-04T08:15+00:00",
+      "value": 160.992004,
+      "time": "2026-12-04T08:16+00:00",
       "date": "2026-12-04",
       "fresh": true
     },
@@ -218,9 +218,11 @@
   "fresh": [
     "a_turnover",
     "csi300",
+    "eurchf",
     "hsi",
     "hstech",
     "n225",
+    "sx5e",
     "topix",
     "usdjpy"
   ],
