@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-07T11:13+00:00",
+  "as_of": "2026-12-07T11:14+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 36.4,
+      "score": 36.5,
       "band": "恐慌",
       "date": "2026-12-07",
       "official": 35.8,
       "official_date": "2026-12-04",
-      "change": 0.6,
+      "change": 0.7,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 37.6,
+      "score": 37.7,
       "band": "恐慌",
       "date": "2026-12-07",
       "official": 35.4,
       "official_date": "2026-12-04",
-      "change": 2.2,
+      "change": 2.3,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3792.287,
-      "time": "2026-12-07T11:13+00:00",
+      "value": 3791.528,
+      "time": "2026-12-07T11:14+00:00",
       "date": "2026-12-07",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 22.129999,
-      "time": "2026-12-07T10:58+00:00",
+      "value": 22.15,
+      "time": "2026-12-07T10:59+00:00",
       "date": "2026-12-07",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6210.609863,
-      "time": "2026-12-07T10:58+00:00",
+      "value": 6210.709961,
+      "time": "2026-12-07T10:59+00:00",
       "date": "2026-12-07",
       "fresh": true
     },
     "eurchf": {
       "value": 0.92531,
-      "time": "2026-12-07T11:13+00:00",
+      "time": "2026-12-07T11:14+00:00",
       "date": "2026-12-07",
       "fresh": true
     },
     "usdjpy": {
-      "value": 160.348999,
-      "time": "2026-12-07T11:13+00:00",
+      "value": 160.337997,
+      "time": "2026-12-07T11:14+00:00",
       "date": "2026-12-07",
       "fresh": true
     },
