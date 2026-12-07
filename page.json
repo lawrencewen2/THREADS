@@ -3,72 +3,72 @@
   "key": "global",
   "name": "全球",
   "fresh": true,
-  "date": "2026-12-04",
-  "score": 35.6,
-  "change": -0.1,
+  "date": "2026-12-07",
+  "score": 36.0,
+  "change": 0.2,
   "band": "恐慌",
   "signal": "正常",
-  "session": "已收盘",
-  "time": "12-05 10:51"
+  "session": "盘中",
+  "time": "12-07 08:06"
  },
  {
   "key": "us",
   "name": "美国",
-  "fresh": true,
+  "fresh": false,
   "date": "2026-12-04",
   "score": 28.1,
-  "change": -2.7,
+  "change": 0.0,
   "band": "恐慌",
   "signal": "短期触底（仅供参考）",
-  "session": "已收盘",
-  "time": "12-05 10:51"
+  "session": "未开盘",
+  "time": "12-07 08:06"
  },
  {
   "key": "eu",
   "name": "欧洲",
-  "fresh": true,
+  "fresh": false,
   "date": "2026-12-04",
   "score": 35.4,
-  "change": 4.0,
+  "change": 0.0,
   "band": "恐慌",
   "signal": "恐慌加深，减仓",
-  "session": "已收盘",
-  "time": "12-05 10:51"
+  "session": "未开盘",
+  "time": "12-07 08:06"
  },
  {
   "key": "jp",
   "name": "日本",
   "fresh": true,
-  "date": "2026-12-04",
-  "score": 21.0,
-  "change": -1.1,
+  "date": "2026-12-07",
+  "score": 22.9,
+  "change": 2.0,
   "band": "恐慌",
   "signal": "正常",
-  "session": "已收盘",
-  "time": "12-05 10:51"
+  "session": "盘中",
+  "time": "12-07 08:06"
  },
  {
   "key": "cn",
   "name": "A股",
-  "fresh": true,
+  "fresh": false,
   "date": "2026-12-04",
-  "score": 40.7,
-  "change": -0.4,
+  "score": 40.4,
+  "change": 0.0,
   "band": "中性",
   "signal": "正常",
-  "session": "已收盘",
-  "time": "12-05 10:51"
+  "session": "未开盘",
+  "time": "12-07 08:06"
  },
  {
   "key": "hk",
   "name": "港股",
-  "fresh": true,
+  "fresh": false,
   "date": "2026-12-04",
   "score": 40.3,
-  "change": 4.0,
+  "change": 0.0,
   "band": "中性",
   "signal": "短期触底（仅供参考）",
-  "session": "已收盘",
-  "time": "12-05 10:51"
+  "session": "未开盘",
+  "time": "12-07 08:06"
  }
 ]
