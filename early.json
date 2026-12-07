@@ -3819,10 +3819,10 @@
  },
  "picks": [],
  "frozen": false,
- "time": "12-07 09:26",
+ "time": "12-07 09:28",
  "phase": "集合竞价",
  "breadth": 0.119,
- "stocks": 3818,
+ "stocks": 3824,
  "top_volume": [
   {
    "code": "sz.000555",
@@ -3830,21 +3830,10 @@
    "price": 12.97,
    "pct": 9.92,
    "gap": 9.92,
-   "lb": 146.94,
+   "lb": 153.42,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 146.94
-  },
-  {
-   "code": "sh.600120",
-   "name": "浙江东方",
-   "price": 4.87,
-   "pct": 5.87,
-   "gap": 5.87,
-   "lb": 103.64,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 103.64
+   "auction_ratio": 153.42
   },
   {
    "code": "sz.002268",
@@ -3852,21 +3841,10 @@
    "price": 18.02,
    "pct": 6.56,
    "gap": 6.56,
-   "lb": 96.61,
+   "lb": 92.35,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 96.61
-  },
-  {
-   "code": "sh.600198",
-   "name": "大唐电信",
-   "price": 7.93,
-   "pct": -1.0,
-   "gap": -1.0,
-   "lb": 72.33,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 72.33
+   "auction_ratio": 92.35
   },
   {
    "code": "sh.688795",
@@ -3874,21 +3852,43 @@
    "price": 250.0,
    "pct": -8.28,
    "gap": -8.28,
-   "lb": 62.0,
+   "lb": 62.13,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 62.0
+   "auction_ratio": 62.13
   },
   {
-   "code": "sh.603169",
-   "name": "兰石重装",
-   "price": 5.59,
-   "pct": -1.93,
-   "gap": -1.93,
-   "lb": 43.62,
+   "code": "sh.600120",
+   "name": "浙江东方",
+   "price": 4.87,
+   "pct": 5.87,
+   "gap": 5.87,
+   "lb": 46.34,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 43.62
+   "auction_ratio": 46.34
+  },
+  {
+   "code": "sh.600198",
+   "name": "大唐电信",
+   "price": 7.93,
+   "pct": -1.0,
+   "gap": -1.0,
+   "lb": 41.92,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 41.92
+  },
+  {
+   "code": "sh.603030",
+   "name": "全筑股份",
+   "price": 2.82,
+   "pct": -9.9,
+   "gap": -9.9,
+   "lb": 39.73,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 39.73
   },
   {
    "code": "sz.002226",
@@ -3896,21 +3896,10 @@
    "price": 6.95,
    "pct": -6.84,
    "gap": -6.84,
-   "lb": 43.12,
+   "lb": 37.8,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 43.12
-  },
-  {
-   "code": "sz.002909",
-   "name": "集泰股份",
-   "price": 5.85,
-   "pct": -0.68,
-   "gap": -0.68,
-   "lb": 41.42,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 41.42
+   "auction_ratio": 37.8
   },
   {
    "code": "sz.002855",
@@ -3918,32 +3907,10 @@
    "price": 13.1,
    "pct": 9.9,
    "gap": 9.9,
-   "lb": 36.97,
+   "lb": 32.93,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 36.97
-  },
-  {
-   "code": "sh.600571",
-   "name": "信雅达",
-   "price": 10.78,
-   "pct": 0.84,
-   "gap": 0.84,
-   "lb": 36.24,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 36.24
-  },
-  {
-   "code": "sh.603919",
-   "name": "金徽酒",
-   "price": 17.22,
-   "pct": 0.12,
-   "gap": 0.12,
-   "lb": 34.62,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 34.62
+   "auction_ratio": 32.93
   },
   {
    "code": "sz.000066",
@@ -3951,54 +3918,10 @@
    "price": 14.4,
    "pct": 1.62,
    "gap": 1.62,
-   "lb": 34.32,
+   "lb": 28.74,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 34.32
-  },
-  {
-   "code": "sz.002037",
-   "name": "保利联合",
-   "price": 7.27,
-   "pct": -10.02,
-   "gap": -10.02,
-   "lb": 33.99,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 33.99
-  },
-  {
-   "code": "sz.300641",
-   "name": "正丹股份",
-   "price": 13.47,
-   "pct": -4.74,
-   "gap": -4.74,
-   "lb": 33.27,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 33.27
-  },
-  {
-   "code": "sz.002246",
-   "name": "北化股份",
-   "price": 22.13,
-   "pct": -10.0,
-   "gap": -10.0,
-   "lb": 32.94,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 32.94
-  },
-  {
-   "code": "sz.002774",
-   "name": "快意电梯",
-   "price": 17.0,
-   "pct": -0.58,
-   "gap": -0.58,
-   "lb": 32.78,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 32.78
+   "auction_ratio": 28.74
   },
   {
    "code": "sz.000417",
@@ -4006,120 +3929,21 @@
    "price": 6.5,
    "pct": 5.18,
    "gap": 5.18,
-   "lb": 31.54,
+   "lb": 27.45,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 31.54
+   "auction_ratio": 27.45
   },
   {
-   "code": "sz.000158",
-   "name": "常山北明",
-   "price": 23.46,
-   "pct": -3.02,
-   "gap": -3.02,
-   "lb": 30.23,
+   "code": "sz.002774",
+   "name": "快意电梯",
+   "price": 17.0,
+   "pct": -0.58,
+   "gap": -0.58,
+   "lb": 27.4,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 30.23
-  },
-  {
-   "code": "sh.688262",
-   "name": "国芯科技",
-   "price": 33.5,
-   "pct": 4.52,
-   "gap": 4.52,
-   "lb": 28.26,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 28.26
-  },
-  {
-   "code": "sz.000545",
-   "name": "金浦钛业",
-   "price": 2.15,
-   "pct": -2.27,
-   "gap": -2.27,
-   "lb": 27.44,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 27.44
-  },
-  {
-   "code": "sz.002017",
-   "name": "东信和平",
-   "price": 13.26,
-   "pct": -4.54,
-   "gap": -4.54,
-   "lb": 27.02,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 27.02
-  },
-  {
-   "code": "sh.600171",
-   "name": "上海贝岭",
-   "price": 21.77,
-   "pct": 0.65,
-   "gap": 0.65,
-   "lb": 26.43,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 26.43
-  },
-  {
-   "code": "sz.300963",
-   "name": "中洲特材",
-   "price": 10.1,
-   "pct": -3.72,
-   "gap": -3.72,
-   "lb": 25.67,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 25.67
-  },
-  {
-   "code": "sh.605289",
-   "name": "罗曼股份",
-   "price": 61.69,
-   "pct": 4.38,
-   "gap": 4.38,
-   "lb": 25.45,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 25.45
-  },
-  {
-   "code": "sz.002104",
-   "name": "恒宝股份",
-   "price": 9.91,
-   "pct": -3.13,
-   "gap": -3.13,
-   "lb": 25.36,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 25.36
-  },
-  {
-   "code": "sz.002065",
-   "name": "东华软件",
-   "price": 7.5,
-   "pct": 2.04,
-   "gap": 2.04,
-   "lb": 24.67,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 24.67
-  },
-  {
-   "code": "sz.002642",
-   "name": "荣联科技",
-   "price": 13.26,
-   "pct": -3.7,
-   "gap": -3.7,
-   "lb": 24.5,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 24.5
+   "auction_ratio": 27.4
   },
   {
    "code": "sz.002042",
@@ -4127,10 +3951,87 @@
    "price": 4.64,
    "pct": 7.91,
    "gap": 7.91,
-   "lb": 24.5,
+   "lb": 26.97,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 24.5
+   "auction_ratio": 26.97
+  },
+  {
+   "code": "sh.603919",
+   "name": "金徽酒",
+   "price": 17.22,
+   "pct": 0.12,
+   "gap": 0.12,
+   "lb": 23.97,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 23.97
+  },
+  {
+   "code": "sh.600571",
+   "name": "信雅达",
+   "price": 10.78,
+   "pct": 0.84,
+   "gap": 0.84,
+   "lb": 22.79,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 22.79
+  },
+  {
+   "code": "sh.603169",
+   "name": "兰石重装",
+   "price": 5.59,
+   "pct": -1.93,
+   "gap": -1.93,
+   "lb": 21.11,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 21.11
+  },
+  {
+   "code": "sz.000545",
+   "name": "金浦钛业",
+   "price": 2.15,
+   "pct": -2.27,
+   "gap": -2.27,
+   "lb": 20.91,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 20.91
+  },
+  {
+   "code": "sz.002909",
+   "name": "集泰股份",
+   "price": 5.85,
+   "pct": -0.68,
+   "gap": -0.68,
+   "lb": 20.87,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 20.87
+  },
+  {
+   "code": "sh.600171",
+   "name": "上海贝岭",
+   "price": 21.77,
+   "pct": 0.65,
+   "gap": 0.65,
+   "lb": 20.71,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 20.71
+  },
+  {
+   "code": "sh.605289",
+   "name": "罗曼股份",
+   "price": 61.69,
+   "pct": 4.38,
+   "gap": 4.38,
+   "lb": 20.21,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 20.21
   },
   {
    "code": "sh.600104",
@@ -4138,233 +4039,332 @@
    "price": 9.84,
    "pct": 1.44,
    "gap": 1.44,
-   "lb": 20.89,
+   "lb": 18.99,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 20.89
+   "auction_ratio": 18.99
   },
   {
-   "code": "sz.002232",
-   "name": "启明信息",
-   "price": 13.8,
-   "pct": -4.89,
-   "gap": -4.89,
-   "lb": 20.58,
+   "code": "sz.002037",
+   "name": "保利联合",
+   "price": 7.27,
+   "pct": -10.02,
+   "gap": -10.02,
+   "lb": 18.16,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 20.58
+   "auction_ratio": 18.16
+  },
+  {
+   "code": "sh.688262",
+   "name": "国芯科技",
+   "price": 33.5,
+   "pct": 4.52,
+   "gap": 4.52,
+   "lb": 16.32,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 16.32
+  },
+  {
+   "code": "sz.002246",
+   "name": "北化股份",
+   "price": 22.13,
+   "pct": -10.0,
+   "gap": -10.0,
+   "lb": 15.93,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 15.93
+  },
+  {
+   "code": "sz.002642",
+   "name": "荣联科技",
+   "price": 13.26,
+   "pct": -3.7,
+   "gap": -3.7,
+   "lb": 15.76,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 15.76
+  },
+  {
+   "code": "sz.002104",
+   "name": "恒宝股份",
+   "price": 9.91,
+   "pct": -3.13,
+   "gap": -3.13,
+   "lb": 15.44,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 15.44
+  },
+  {
+   "code": "sz.002069",
+   "name": "獐子岛",
+   "price": 3.83,
+   "pct": -1.79,
+   "gap": -1.79,
+   "lb": 15.2,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 15.2
+  },
+  {
+   "code": "sz.002017",
+   "name": "东信和平",
+   "price": 13.26,
+   "pct": -4.54,
+   "gap": -4.54,
+   "lb": 15.13,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 15.13
+  },
+  {
+   "code": "sz.301311",
+   "name": "昆船智能",
+   "price": 18.46,
+   "pct": 9.69,
+   "gap": 9.69,
+   "lb": 14.85,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 14.85
+  },
+  {
+   "code": "sz.300641",
+   "name": "正丹股份",
+   "price": 13.47,
+   "pct": -4.74,
+   "gap": -4.74,
+   "lb": 14.34,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 14.34
+  },
+  {
+   "code": "sz.002065",
+   "name": "东华软件",
+   "price": 7.5,
+   "pct": 2.04,
+   "gap": 2.04,
+   "lb": 13.7,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": 13.7
   }
  ],
  "top_auction": [
   {
    "code": "sz.000555",
    "name": "神州信息",
-   "auction_ratio": 146.94,
+   "auction_ratio": 153.42,
    "gap": 9.92,
    "pct": 9.92
   },
   {
+   "code": "sz.002268",
+   "name": "电科网安",
+   "auction_ratio": 92.35,
+   "gap": 6.56,
+   "pct": 6.56
+  },
+  {
+   "code": "sh.688795",
+   "name": "摩尔线程",
+   "auction_ratio": 62.13,
+   "gap": -8.28,
+   "pct": -8.28
+  },
+  {
+   "code": "sz.000521",
+   "name": "长虹美菱",
+   "auction_ratio": 57.7,
+   "gap": 9.96,
+   "pct": 9.96
+  },
+  {
+   "code": "sz.002298",
+   "name": "中电鑫龙",
+   "auction_ratio": 56.79,
+   "gap": 10.01,
+   "pct": 10.01
+  },
+  {
    "code": "sz.000536",
    "name": "华映科技",
-   "auction_ratio": 119.87,
+   "auction_ratio": 55.26,
    "gap": 10.08,
    "pct": 10.08
   },
   {
    "code": "sh.600120",
    "name": "浙江东方",
-   "auction_ratio": 103.64,
+   "auction_ratio": 46.34,
    "gap": 5.87,
    "pct": 5.87
   },
   {
-   "code": "sz.002268",
-   "name": "电科网安",
-   "auction_ratio": 96.61,
-   "gap": 6.56,
-   "pct": 6.56
-  },
-  {
    "code": "sh.600198",
    "name": "大唐电信",
-   "auction_ratio": 72.33,
+   "auction_ratio": 41.92,
    "gap": -1.0,
    "pct": -1.0
   },
   {
-   "code": "sh.688795",
-   "name": "摩尔线程",
-   "auction_ratio": 62.0,
-   "gap": -8.28,
-   "pct": -8.28
-  },
-  {
-   "code": "sz.002298",
-   "name": "中电鑫龙",
-   "auction_ratio": 57.6,
-   "gap": 10.01,
-   "pct": 10.01
-  },
-  {
-   "code": "sz.000521",
-   "name": "长虹美菱",
-   "auction_ratio": 47.93,
-   "gap": 9.96,
-   "pct": 9.96
-  },
-  {
-   "code": "sh.603169",
-   "name": "兰石重装",
-   "auction_ratio": 43.62,
-   "gap": -1.93,
-   "pct": -1.93
+   "code": "sh.603030",
+   "name": "全筑股份",
+   "auction_ratio": 39.73,
+   "gap": -9.9,
+   "pct": -9.9
   },
   {
    "code": "sz.002226",
    "name": "江南化工",
-   "auction_ratio": 43.12,
+   "auction_ratio": 37.8,
    "gap": -6.84,
    "pct": -6.84
   },
   {
-   "code": "sz.002909",
-   "name": "集泰股份",
-   "auction_ratio": 41.42,
-   "gap": -0.68,
-   "pct": -0.68
-  },
-  {
    "code": "sz.002855",
    "name": "捷荣技术",
-   "auction_ratio": 36.97,
+   "auction_ratio": 32.93,
    "gap": 9.9,
    "pct": 9.9
   },
   {
-   "code": "sh.600571",
-   "name": "信雅达",
-   "auction_ratio": 36.24,
-   "gap": 0.84,
-   "pct": 0.84
-  },
-  {
-   "code": "sh.603919",
-   "name": "金徽酒",
-   "auction_ratio": 34.62,
-   "gap": 0.12,
-   "pct": 0.12
-  },
-  {
    "code": "sz.000066",
    "name": "中国长城",
-   "auction_ratio": 34.32,
+   "auction_ratio": 28.74,
    "gap": 1.62,
    "pct": 1.62
   },
   {
-   "code": "sz.002037",
-   "name": "保利联合",
-   "auction_ratio": 33.99,
-   "gap": -10.02,
-   "pct": -10.02
-  },
-  {
-   "code": "sz.300641",
-   "name": "正丹股份",
-   "auction_ratio": 33.27,
-   "gap": -4.74,
-   "pct": -4.74
-  },
-  {
-   "code": "sz.002246",
-   "name": "北化股份",
-   "auction_ratio": 32.94,
-   "gap": -10.0,
-   "pct": -10.0
-  },
-  {
-   "code": "sz.002774",
-   "name": "快意电梯",
-   "auction_ratio": 32.78,
-   "gap": -0.58,
-   "pct": -0.58
-  },
-  {
    "code": "sz.000417",
    "name": "合百集团",
-   "auction_ratio": 31.54,
+   "auction_ratio": 27.45,
    "gap": 5.18,
    "pct": 5.18
   },
   {
-   "code": "sz.000158",
-   "name": "常山北明",
-   "auction_ratio": 30.23,
-   "gap": -3.02,
-   "pct": -3.02
+   "code": "sz.002774",
+   "name": "快意电梯",
+   "auction_ratio": 27.4,
+   "gap": -0.58,
+   "pct": -0.58
   },
   {
-   "code": "sh.688262",
-   "name": "国芯科技",
-   "auction_ratio": 28.26,
-   "gap": 4.52,
-   "pct": 4.52
+   "code": "sz.002042",
+   "name": "华孚时尚",
+   "auction_ratio": 26.97,
+   "gap": 7.91,
+   "pct": 7.91
+  },
+  {
+   "code": "sh.603919",
+   "name": "金徽酒",
+   "auction_ratio": 23.97,
+   "gap": 0.12,
+   "pct": 0.12
+  },
+  {
+   "code": "sh.603232",
+   "name": "格尔软件",
+   "auction_ratio": 23.36,
+   "gap": 10.02,
+   "pct": 10.02
+  },
+  {
+   "code": "sh.600571",
+   "name": "信雅达",
+   "auction_ratio": 22.79,
+   "gap": 0.84,
+   "pct": 0.84
+  },
+  {
+   "code": "sh.603169",
+   "name": "兰石重装",
+   "auction_ratio": 21.11,
+   "gap": -1.93,
+   "pct": -1.93
   },
   {
    "code": "sz.000545",
    "name": "金浦钛业",
-   "auction_ratio": 27.44,
+   "auction_ratio": 20.91,
    "gap": -2.27,
    "pct": -2.27
   },
   {
-   "code": "sz.002017",
-   "name": "东信和平",
-   "auction_ratio": 27.02,
-   "gap": -4.54,
-   "pct": -4.54
+   "code": "sz.002909",
+   "name": "集泰股份",
+   "auction_ratio": 20.87,
+   "gap": -0.68,
+   "pct": -0.68
   },
   {
    "code": "sh.600171",
    "name": "上海贝岭",
-   "auction_ratio": 26.43,
+   "auction_ratio": 20.71,
    "gap": 0.65,
    "pct": 0.65
   },
   {
-   "code": "sz.300963",
-   "name": "中洲特材",
-   "auction_ratio": 25.67,
-   "gap": -3.72,
-   "pct": -3.72
-  },
-  {
-   "code": "sh.603038",
-   "name": "华立股份",
-   "auction_ratio": 25.65,
-   "gap": 10.03,
-   "pct": 10.03
-  },
-  {
    "code": "sh.605289",
    "name": "罗曼股份",
-   "auction_ratio": 25.45,
+   "auction_ratio": 20.21,
    "gap": 4.38,
    "pct": 4.38
   },
   {
-   "code": "sz.002104",
-   "name": "恒宝股份",
-   "auction_ratio": 25.36,
-   "gap": -3.13,
-   "pct": -3.13
+   "code": "sh.603038",
+   "name": "华立股份",
+   "auction_ratio": 20.03,
+   "gap": 10.03,
+   "pct": 10.03
   },
   {
-   "code": "sz.002065",
-   "name": "东华软件",
-   "auction_ratio": 24.67,
-   "gap": 2.04,
-   "pct": 2.04
+   "code": "sh.600104",
+   "name": "上汽集团",
+   "auction_ratio": 18.99,
+   "gap": 1.44,
+   "pct": 1.44
+  },
+  {
+   "code": "sz.002037",
+   "name": "保利联合",
+   "auction_ratio": 18.16,
+   "gap": -10.02,
+   "pct": -10.02
+  },
+  {
+   "code": "sh.688262",
+   "name": "国芯科技",
+   "auction_ratio": 16.32,
+   "gap": 4.52,
+   "pct": 4.52
+  },
+  {
+   "code": "sz.002246",
+   "name": "北化股份",
+   "auction_ratio": 15.93,
+   "gap": -10.0,
+   "pct": -10.0
+  },
+  {
+   "code": "sz.002642",
+   "name": "荣联科技",
+   "auction_ratio": 15.76,
+   "gap": -3.7,
+   "pct": -3.7
+  },
+  {
+   "code": "sz.002104",
+   "name": "恒宝股份",
+   "auction_ratio": 15.44,
+   "gap": -3.13,
+   "pct": -3.13
   }
  ],
  "matching": [],
