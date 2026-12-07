@@ -4,48 +4,48 @@
   "name": "全球",
   "fresh": true,
   "date": "2026-12-07",
-  "score": 35.9,
-  "change": 0.1,
+  "score": 36.0,
+  "change": 0.2,
   "band": "恐慌",
   "signal": "正常",
   "session": "盘中",
-  "time": "12-07 23:00"
+  "time": "12-07 23:01"
  },
  {
   "key": "us",
   "name": "美国",
   "fresh": true,
   "date": "2026-12-07",
-  "score": 27.0,
-  "change": -1.1,
+  "score": 27.1,
+  "change": -1.0,
   "band": "恐慌",
   "signal": "短期触底（仅供参考）",
   "session": "盘中",
-  "time": "12-07 23:00"
+  "time": "12-07 23:01"
  },
  {
   "key": "eu",
   "name": "欧洲",
   "fresh": true,
   "date": "2026-12-07",
-  "score": 37.0,
-  "change": 1.6,
+  "score": 37.1,
+  "change": 1.7,
   "band": "恐慌",
   "signal": "恐慌加深，减仓",
   "session": "盘中",
-  "time": "12-07 23:00"
+  "time": "12-07 23:01"
  },
  {
   "key": "jp",
   "name": "日本",
   "fresh": true,
   "date": "2026-12-07",
-  "score": 21.8,
-  "change": 0.9,
+  "score": 21.9,
+  "change": 1.0,
   "band": "恐慌",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-07 23:00"
+  "time": "12-07 23:01"
  },
  {
   "key": "cn",
@@ -57,7 +57,7 @@
   "band": "恐慌",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-07 23:00"
+  "time": "12-07 23:01"
  },
  {
   "key": "hk",
@@ -69,6 +69,6 @@
   "band": "中性",
   "signal": "短期触底（仅供参考）",
   "session": "已收盘",
-  "time": "12-07 23:00"
+  "time": "12-07 23:01"
  }
 ]
