@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T11:00+00:00",
+  "as_of": "2026-12-07T11:01+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -41,14 +41,14 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 37.6,
+      "score": 37.5,
       "band": "恐慌",
       "date": "2026-12-07",
       "official": 35.4,
       "official_date": "2026-12-04",
-      "change": 2.2,
-      "signal": "short_bottom",
-      "signal_text": "短期触底（仅供参考）",
+      "change": 2.1,
+      "signal": "risk_off",
+      "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
       "new_event": {
         "short_bottom": false,
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3794.02,
-      "time": "2026-12-07T11:00+00:00",
+      "value": 3793.84,
+      "time": "2026-12-07T11:01+00:00",
       "date": "2026-12-07",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 22.17,
-      "time": "2026-12-07T10:45+00:00",
+      "value": 22.129999,
+      "time": "2026-12-07T10:46+00:00",
       "date": "2026-12-07",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6208.569824,
-      "time": "2026-12-07T10:45+00:00",
+      "value": 6208.810059,
+      "time": "2026-12-07T10:46+00:00",
       "date": "2026-12-07",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.9253,
-      "time": "2026-12-07T11:00+00:00",
+      "value": 0.92495,
+      "time": "2026-12-07T11:01+00:00",
       "date": "2026-12-07",
       "fresh": true
     },
     "usdjpy": {
-      "value": 160.311005,
-      "time": "2026-12-07T11:00+00:00",
+      "value": 160.326004,
+      "time": "2026-12-07T11:01+00:00",
       "date": "2026-12-07",
       "fresh": true
     },
