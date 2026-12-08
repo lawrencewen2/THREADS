@@ -1,0 +1,70 @@
+name: astock-hengpan
+
+# 横盘启动选股研究（2026-12-08 用户发来抖音图文：帮我吸收下里面的内容转化成选股策略）。只做研究，不改线上规则。
+# 行情缓存：先找本研究自己存的，再用 main 每天选股存的（同一个 key 前缀，含 2014 年以来行情）。
+# 业绩预告不够 2015 年以来完整时补拉一次，补好后马上存成本研究自己的缓存，重跑不再访问 baostock。
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-k9wcgq]
+    paths: ["astock/hengpan_study.py", "scripts/astock_hengpan_study.py", "tests/test_astock_hengpan_study.py", ".github/workflows/astock-hengpan.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: astock-hengpan
+  cancel-in-progress: true
+
+jobs:
+  hengpan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r astock/requirements.txt pytest
+      - run: python -m pytest -q tests/test_astock_hengpan_study.py
+      - name: Restore price cache
+        id: restore
+        uses: actions/cache/restore@v4
+        with:
+          path: data/astock/cache
+          key: astock-kline-hengpan-fullfc
+          restore-keys: |
+            astock-kline-diversify-fullfc
+            astock-kline-
+      - name: Check forecast history
+        id: check
+        run: |
+          echo "cache key: ${{ steps.restore.outputs.cache-matched-key }}"
+          echo "need=$(python scripts/astock_hengpan_study.py --check-forecast | tail -1)" >> "$GITHUB_OUTPUT"
+      - name: Refetch full forecasts (once)
+        if: steps.check.outputs.need == 'refetch'
+        timeout-minutes: 170
+        run: python scripts/astock_hengpan_study.py --ensure-forecast && python scripts/astock_hengpan_study.py --check-forecast
+      - name: Save cache with full forecasts
+        if: steps.check.outputs.need == 'refetch' && success()
+        uses: actions/cache/save@v4
+        with:
+          path: data/astock/cache
+          key: astock-kline-hengpan-fullfc
+      - name: Hengpan study
+        run: python scripts/astock_hengpan_study.py
+      - name: Commit results
+        run: |
+          git config user.name "astock-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/astock/hengpan_study.md docs/astock/hengpan_study.json data/research/hengpan_daily.csv.gz
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "astock: hengpan study $(date -u +%F) [skip ci]"
+          for i in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((2 ** i))
+          done
+          exit 1
