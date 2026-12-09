@@ -4,9 +4,9 @@
   "regions": {
     "global": {
       "name": "全球",
-      "score": 35.0,
+      "score": 35.1,
       "band": "恐慌",
-      "change_5d": 6.8,
+      "change_5d": 6.9,
       "risk_off": false,
       "signal": "normal"
     },
@@ -36,9 +36,9 @@
     },
     "cn": {
       "name": "A股",
-      "score": 39.6,
-      "band": "恐慌",
-      "change_5d": 2.7,
+      "score": 40.0,
+      "band": "中性",
+      "change_5d": 3.1,
       "risk_off": false,
       "signal": "normal"
     },
@@ -160,7 +160,7 @@
     "cn_margin": {
       "name": "沪市融资余额下降",
       "region": "cn",
-      "score": 15.8
+      "score": 21.5
     },
     "cn_crash": {
       "name": "沪深300 10日急跌",

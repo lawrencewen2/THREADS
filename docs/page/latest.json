@@ -3,9 +3,9 @@
   "key": "global",
   "name": "全球",
   "date": "2026-12-08",
-  "score": 35.0,
+  "score": 35.1,
   "band": "恐慌",
-  "change_5d": 6.8,
+  "change_5d": 6.9,
   "signal": "正常"
  },
  {
@@ -39,9 +39,9 @@
   "key": "cn",
   "name": "A股",
   "date": "2026-12-08",
-  "score": 39.6,
-  "band": "恐慌",
-  "change_5d": 2.7,
+  "score": 40.0,
+  "band": "中性",
+  "change_5d": 3.1,
   "signal": "正常"
  },
  {
