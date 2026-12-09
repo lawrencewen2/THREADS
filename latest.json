@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-09T12:45+00:00",
+  "as_of": "2026-12-09T12:46+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 35.7,
+      "score": 35.8,
       "band": "恐慌",
       "date": "2026-12-09",
       "official": 35.1,
       "official_date": "2026-12-08",
-      "change": 0.6,
+      "change": 0.7,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 38.9,
+      "score": 39.0,
       "band": "恐慌",
       "date": "2026-12-09",
       "official": 37.4,
       "official_date": "2026-12-08",
-      "change": 1.5,
+      "change": 1.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3802.454,
-      "time": "2026-12-09T12:45+00:00",
+      "value": 3800.861,
+      "time": "2026-12-09T12:46+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 22.65,
-      "time": "2026-12-09T12:30+00:00",
+      "value": 22.629999,
+      "time": "2026-12-09T12:31+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6174.819824,
-      "time": "2026-12-09T12:30+00:00",
+      "value": 6176.25,
+      "time": "2026-12-09T12:31+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92973,
-      "time": "2026-12-09T12:45+00:00",
+      "value": 0.92964,
+      "time": "2026-12-09T12:46+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.242004,
-      "time": "2026-12-09T12:45+00:00",
+      "value": 161.229004,
+      "time": "2026-12-09T12:46+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
