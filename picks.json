@@ -10,12 +10,12 @@
   "take": 119.9,
   "ref": true,
   "price": 106.8,
-  "pct": 0.19,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -18.4,
   "to_take": 12.27,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sz.002812",
@@ -28,12 +28,12 @@
   "take": 45.0,
   "ref": true,
   "price": 40.99,
-  "pct": 0.42,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -14.69,
   "to_take": 9.78,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sz.003032",
@@ -46,12 +46,12 @@
   "take": 10.41,
   "ref": true,
   "price": 9.04,
-  "pct": 4.39,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -22.68,
   "to_take": 15.15,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sh.600345",
@@ -64,12 +64,12 @@
   "take": 39.98,
   "ref": true,
   "price": 34.97,
-  "pct": 4.08,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -21.5,
   "to_take": 14.33,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sz.300209",
@@ -82,12 +82,12 @@
   "take": 24.92,
   "ref": true,
   "price": 21.25,
-  "pct": 3.11,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -25.88,
   "to_take": 17.27,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sh.601869",
@@ -100,12 +100,12 @@
   "take": 298.68,
   "ref": true,
   "price": 258.61,
-  "pct": 3.53,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -23.24,
   "to_take": 15.49,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:10",
+  "status": "正常"
  },
  {
   "code": "sh.603958",
@@ -118,12 +118,12 @@
   "take": 18.56,
   "ref": true,
   "price": 16.18,
-  "pct": 5.34,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -22.06,
   "to_take": 14.71,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:10",
+  "status": "正常"
  },
  {
   "code": "sz.002552",
@@ -136,12 +136,12 @@
   "take": 34.92,
   "ref": true,
   "price": 30.37,
-  "pct": 4.72,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -22.46,
   "to_take": 14.98,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sz.300613",
@@ -154,12 +154,12 @@
   "take": 104.47,
   "ref": true,
   "price": 88.1,
-  "pct": 7.56,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -27.88,
   "to_take": 18.58,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  },
  {
   "code": "sh.600433",
@@ -172,11 +172,11 @@
   "take": 3.04,
   "ref": true,
   "price": 2.81,
-  "pct": 2.18,
+  "pct": 0.0,
   "from_entry": null,
   "to_stop": -12.1,
   "to_take": 8.19,
-  "time": "12-08 16:14",
-  "status": "未开盘"
+  "time": "12-09 09:00",
+  "status": "正常"
  }
 ]
