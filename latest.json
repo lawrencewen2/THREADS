@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-09T12:04+00:00",
+  "as_of": "2026-12-09T12:05+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 35.8,
+      "score": 35.7,
       "band": "恐慌",
       "date": "2026-12-09",
       "official": 35.1,
       "official_date": "2026-12-08",
-      "change": 0.7,
+      "change": 0.6,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 39.0,
+      "score": 38.9,
       "band": "恐慌",
       "date": "2026-12-09",
       "official": 37.4,
       "official_date": "2026-12-08",
-      "change": 1.6,
+      "change": 1.5,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3801.53,
-      "time": "2026-12-09T12:04+00:00",
+      "value": 3800.916,
+      "time": "2026-12-09T12:05+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 22.83,
-      "time": "2026-12-09T11:49+00:00",
+      "value": 22.799999,
+      "time": "2026-12-09T11:50+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6181.140137,
-      "time": "2026-12-09T11:48+00:00",
+      "value": 6180.509766,
+      "time": "2026-12-09T11:50+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92917,
-      "time": "2026-12-09T12:04+00:00",
+      "value": 0.92911,
+      "time": "2026-12-09T12:05+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.274994,
-      "time": "2026-12-09T12:04+00:00",
+      "value": 161.255997,
+      "time": "2026-12-09T12:05+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
