@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T00:16+00:00",
+  "as_of": "2026-12-09T00:17+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 22.2,
+      "score": 22.1,
       "band": "恐慌",
       "date": "2026-12-09",
       "official": 21.9,
       "official_date": "2026-12-08",
-      "change": 0.3,
+      "change": 0.2,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,14 +113,14 @@
   },
   "quotes": {
     "n225": {
-      "value": 59226.22,
-      "time": "2026-12-09T00:15+00:00",
+      "value": 59182.55,
+      "time": "2026-12-09T00:17+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
     "gold": {
-      "value": 3787.4,
-      "time": "2026-12-09T00:16+00:00",
+      "value": 3786.18,
+      "time": "2026-12-09T00:17+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92999,
-      "time": "2026-12-09T00:16+00:00",
+      "value": 0.92995,
+      "time": "2026-12-09T00:17+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
     "usdjpy": {
-      "value": 160.837997,
-      "time": "2026-12-09T00:16+00:00",
+      "value": 160.830002,
+      "time": "2026-12-09T00:17+00:00",
       "date": "2026-12-09",
       "fresh": true
     },
