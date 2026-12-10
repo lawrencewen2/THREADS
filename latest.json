@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T00:55+00:00",
+  "as_of": "2026-12-10T00:56+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -94,33 +94,33 @@
     },
     "hk": {
       "name": "港股",
-      "fresh": false,
-      "score": 48.3,
+      "fresh": true,
+      "score": 48.9,
       "band": "中性",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "official": 48.3,
       "official_date": "2026-12-09",
-      "change": 0.0,
-      "signal": "short_bottom",
-      "signal_text": "短期触底（仅供参考）",
+      "change": 0.6,
+      "signal": "normal",
+      "signal_text": "正常",
       "official_signal": "short_bottom",
       "new_event": {
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "已收盘"
     }
   },
   "quotes": {
     "n225": {
-      "value": 59966.56,
-      "time": "2026-12-10T00:54+00:00",
+      "value": 60003.13,
+      "time": "2026-12-10T00:55+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
     "gold": {
-      "value": 3838.99,
-      "time": "2026-12-10T00:54+00:00",
+      "value": 3840.65,
+      "time": "2026-12-10T00:55+00:00",
       "date": "2026-12-10",
       "fresh": false
     },
@@ -132,15 +132,15 @@
     },
     "hsi": {
       "value": 22443.29,
-      "time": "2026-12-09T10:31+00:00",
-      "date": "2026-12-09",
-      "fresh": false
+      "time": "2026-12-10T01:00+00:00",
+      "date": "2026-12-10",
+      "fresh": true
     },
     "hstech": {
       "value": 3.446,
-      "time": "2026-12-09T08:08+00:00",
-      "date": "2026-12-09",
-      "fresh": false
+      "time": "2026-12-10T01:00+00:00",
+      "date": "2026-12-10",
+      "fresh": true
     },
     "a_turnover": {
       "value": 142182222.0,
@@ -185,20 +185,20 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92866,
-      "time": "2026-12-10T00:54+00:00",
+      "value": 0.92874,
+      "time": "2026-12-10T00:56+00:00",
       "date": "2026-12-10",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.097,
-      "time": "2026-12-10T00:54+00:00",
+      "value": 161.085999,
+      "time": "2026-12-10T00:56+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
     "topix": {
-      "value": 412.100006,
-      "time": "2026-12-10T00:39+00:00",
+      "value": 412.0,
+      "time": "2026-12-10T00:40+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
@@ -216,6 +216,8 @@
     }
   },
   "fresh": [
+    "hsi",
+    "hstech",
     "n225",
     "topix",
     "usdjpy"
