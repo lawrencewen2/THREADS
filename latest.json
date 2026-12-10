@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T10:08+00:00",
+  "as_of": "2026-12-10T10:09+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 39.2,
+      "score": 39.1,
       "band": "恐慌",
       "date": "2026-12-10",
       "official": 39.7,
       "official_date": "2026-12-09",
-      "change": -0.5,
+      "change": -0.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 21.9,
+      "score": 21.8,
       "band": "恐慌",
       "date": "2026-12-10",
       "official": 21.7,
       "official_date": "2026-12-09",
-      "change": 0.2,
+      "change": 0.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3788.626,
-      "time": "2026-12-10T10:08+00:00",
+      "value": 3792.008,
+      "time": "2026-12-10T10:09+00:00",
       "date": "2026-12-10",
       "fresh": false
     },
@@ -132,7 +132,7 @@
     },
     "hsi": {
       "value": 22424.43,
-      "time": "2026-12-10T10:08+00:00",
+      "time": "2026-12-10T10:09+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 21.48,
-      "time": "2026-12-10T09:53+00:00",
+      "value": 21.52,
+      "time": "2026-12-10T09:54+00:00",
       "date": "2026-12-10",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6180.459961,
-      "time": "2026-12-10T09:53+00:00",
+      "value": 6178.569824,
+      "time": "2026-12-10T09:54+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.93194,
-      "time": "2026-12-10T10:08+00:00",
+      "value": 0.9319,
+      "time": "2026-12-10T10:09+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.074997,
-      "time": "2026-12-10T10:08+00:00",
+      "value": 161.063995,
+      "time": "2026-12-10T10:09+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
