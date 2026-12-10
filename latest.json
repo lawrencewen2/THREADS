@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-10T14:29+00:00",
+  "as_of": "2026-12-10T14:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 35.6,
+      "score": 34.9,
       "band": "恐慌",
       "date": "2026-12-10",
       "official": 35.5,
       "official_date": "2026-12-09",
-      "change": 0.1,
+      "change": -0.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "normal",
@@ -22,13 +22,13 @@
     },
     "us": {
       "name": "美国",
-      "fresh": false,
-      "score": 24.9,
+      "fresh": true,
+      "score": 24.1,
       "band": "恐慌",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "official": 24.9,
       "official_date": "2026-12-09",
-      "change": 0.0,
+      "change": -0.8,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -36,7 +36,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "盘中"
     },
     "eu": {
       "name": "欧洲",
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 22.0,
+      "score": 22.1,
       "band": "恐慌",
       "date": "2026-12-10",
       "official": 21.7,
       "official_date": "2026-12-09",
-      "change": 0.3,
+      "change": 0.4,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,10 +119,10 @@
       "fresh": true
     },
     "gold": {
-      "value": 3806.85,
-      "time": "2026-12-10T14:29+00:00",
+      "value": 3805.128,
+      "time": "2026-12-10T14:30+00:00",
       "date": "2026-12-10",
-      "fresh": false
+      "fresh": true
     },
     "csi300": {
       "value": 4016.95,
@@ -149,50 +149,50 @@
       "fresh": true
     },
     "spx": {
-      "value": 7257.450195,
-      "time": "2026-12-09T20:59+00:00",
-      "date": "2026-12-09",
-      "fresh": false
+      "value": 7207.02002,
+      "time": "2026-12-10T14:30+00:00",
+      "date": "2026-12-10",
+      "fresh": true
     },
     "vix": {
-      "value": 22.030001,
-      "time": "2026-12-10T14:14+00:00",
+      "value": 22.059999,
+      "time": "2026-12-10T14:15+00:00",
       "date": "2026-12-10",
-      "fresh": false
+      "fresh": true
     },
     "vix3m": {
       "value": 22.18,
-      "time": "2026-12-09T20:59+00:00",
+      "time": "2026-12-09T20:55+00:00",
       "date": "2026-12-09",
       "fresh": false
     },
     "hyg": {
-      "value": 76.364998,
-      "time": "2026-12-09T20:59+00:00",
-      "date": "2026-12-09",
-      "fresh": false
+      "value": 76.290001,
+      "time": "2026-12-10T14:30+00:00",
+      "date": "2026-12-10",
+      "fresh": true
     },
     "ief": {
-      "value": 91.235001,
-      "time": "2026-12-09T20:59+00:00",
-      "date": "2026-12-09",
-      "fresh": false
+      "value": 91.169899,
+      "time": "2026-12-10T14:30+00:00",
+      "date": "2026-12-10",
+      "fresh": true
     },
     "sx5e": {
-      "value": 6169.069824,
-      "time": "2026-12-10T14:14+00:00",
+      "value": 6168.790039,
+      "time": "2026-12-10T14:15+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.93194,
-      "time": "2026-12-10T14:29+00:00",
+      "value": 0.93219,
+      "time": "2026-12-10T14:30+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.348999,
-      "time": "2026-12-10T14:29+00:00",
+      "value": 161.404999,
+      "time": "2026-12-10T14:30+00:00",
       "date": "2026-12-10",
       "fresh": true
     },
@@ -203,10 +203,10 @@
       "fresh": true
     },
     "us10y": {
-      "value": 4.951,
-      "time": "2026-12-10T14:14+00:00",
+      "value": 4.947,
+      "time": "2026-12-10T14:15+00:00",
       "date": "2026-12-10",
-      "fresh": false
+      "fresh": true
     },
     "qvix50": {
       "value": 14.75,
@@ -219,12 +219,18 @@
     "a_turnover",
     "csi300",
     "eurchf",
+    "gold",
     "hsi",
     "hstech",
+    "hyg",
+    "ief",
     "n225",
+    "spx",
     "sx5e",
     "topix",
-    "usdjpy"
+    "us10y",
+    "usdjpy",
+    "vix"
   ],
   "errors": {}
 }
