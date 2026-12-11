@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T12:49+00:00",
+  "as_of": "2026-12-11T12:50+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 32.1,
+      "score": 32.2,
       "band": "恐慌",
       "date": "2026-12-11",
       "official": 37.1,
       "official_date": "2026-12-10",
-      "change": -5.0,
+      "change": -4.9,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 16.6,
+      "score": 16.7,
       "band": "极度恐慌",
       "date": "2026-12-11",
       "official": 22.2,
       "official_date": "2026-12-10",
-      "change": -5.6,
+      "change": -5.5,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3747.26,
-      "time": "2026-12-11T12:49+00:00",
+      "value": 3746.54,
+      "time": "2026-12-11T12:50+00:00",
       "date": "2026-12-11",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 25.450001,
-      "time": "2026-12-11T12:34+00:00",
+      "value": 25.459999,
+      "time": "2026-12-11T12:35+00:00",
       "date": "2026-12-11",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6024.919922,
-      "time": "2026-12-11T12:34+00:00",
+      "value": 6025.149902,
+      "time": "2026-12-11T12:35+00:00",
       "date": "2026-12-11",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92987,
-      "time": "2026-12-11T12:49+00:00",
+      "value": 0.92997,
+      "time": "2026-12-11T12:50+00:00",
       "date": "2026-12-11",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.141998,
-      "time": "2026-12-11T12:49+00:00",
+      "value": 161.156006,
+      "time": "2026-12-11T12:50+00:00",
       "date": "2026-12-11",
       "fresh": true
     },
