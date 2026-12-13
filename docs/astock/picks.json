@@ -349,8 +349,8 @@
  "stale": [],
  "redline": {
   "halted": false,
-  "drawdown": -0.0557,
-  "as_of": "2026-12-10"
+  "drawdown": -0.0525,
+  "as_of": "2026-12-09"
  },
  "sleeve": {
   "sleeve_weight": 0.8075,
