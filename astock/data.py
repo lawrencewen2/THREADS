@@ -218,6 +218,19 @@ def update_kline(codes, start=config.HISTORY_START, end=None, overlap_days=10, w
             log.info("%s chunks %d/%d", kind, done, len(jobs))
             if len(parts) >= 600:
                 old, parts = _merge(old, parts, kind), []
+        if failed and len(failed) <= len(items) // 2:
+            # 失败超过一半多半是被拉黑或彻底连不上，不再重试。
+            # 2026-12-08 傍晚 baostock 连续约 35 分钟拒绝连接，556 只股票失败、清单没出；
+            # 那次断线在行情拉完之前已经恢复：最后把失败的股票再拉一遍
+            bad_set = set(failed)
+            retry_items = [it for it in items if it[0] in bad_set]
+            log.info("%s: retrying %d failed codes once", kind, len(retry_items))
+            retry_jobs = [(retry_items[i:i + chunk], end, kind) for i in range(0, len(retry_items), chunk)]
+            failed = []
+            for got, bad in pool.imap_unordered(_fetch_chunk, retry_jobs):
+                parts += got
+                failed += bad
+            log.info("%s: %d codes still failed after retry", kind, len(failed))
     if old is None and not parts:
         raise RuntimeError(f"no {kind} data")
     return _merge(old, parts, kind), failed
