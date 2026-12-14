@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T14:30+00:00",
+  "as_of": "2026-12-14T14:31+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -23,12 +23,12 @@
     "us": {
       "name": "美国",
       "fresh": true,
-      "score": 15.7,
+      "score": 15.6,
       "band": "极度恐慌",
       "date": "2026-12-14",
       "official": 16.7,
       "official_date": "2026-12-11",
-      "change": -1.0,
+      "change": -1.1,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 32.1,
+      "score": 32.0,
       "band": "恐慌",
       "date": "2026-12-14",
       "official": 33.6,
       "official_date": "2026-12-11",
-      "change": -1.5,
+      "change": -1.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3715.31,
-      "time": "2026-12-14T14:30+00:00",
+      "value": 3712.43,
+      "time": "2026-12-14T14:31+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
@@ -149,14 +149,14 @@
       "fresh": true
     },
     "spx": {
-      "value": 7083.709961,
-      "time": "2026-12-14T14:30+00:00",
+      "value": 7086.569824,
+      "time": "2026-12-14T14:31+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
     "vix": {
       "value": 23.280001,
-      "time": "2026-12-14T14:15+00:00",
+      "time": "2026-12-14T14:16+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
@@ -167,32 +167,32 @@
       "fresh": false
     },
     "hyg": {
-      "value": 76.114998,
-      "time": "2026-12-11T20:55+00:00",
-      "date": "2026-12-11",
-      "fresh": false
+      "value": 76.175003,
+      "time": "2026-12-14T14:30+00:00",
+      "date": "2026-12-14",
+      "fresh": true
     },
     "ief": {
-      "value": 91.709999,
-      "time": "2026-12-11T20:55+00:00",
-      "date": "2026-12-11",
-      "fresh": false
+      "value": 91.894997,
+      "time": "2026-12-14T14:31+00:00",
+      "date": "2026-12-14",
+      "fresh": true
     },
     "sx5e": {
-      "value": 6098.970215,
-      "time": "2026-12-14T14:14+00:00",
+      "value": 6097.359863,
+      "time": "2026-12-14T14:15+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.93017,
-      "time": "2026-12-14T14:30+00:00",
+      "value": 0.93012,
+      "time": "2026-12-14T14:31+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.770004,
-      "time": "2026-12-14T14:30+00:00",
+      "value": 161.779007,
+      "time": "2026-12-14T14:31+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
@@ -204,7 +204,7 @@
     },
     "us10y": {
       "value": 4.871,
-      "time": "2026-12-14T14:15+00:00",
+      "time": "2026-12-14T14:16+00:00",
       "date": "2026-12-14",
       "fresh": true
     },
@@ -222,6 +222,8 @@
     "gold",
     "hsi",
     "hstech",
+    "hyg",
+    "ief",
     "n225",
     "spx",
     "sx5e",
