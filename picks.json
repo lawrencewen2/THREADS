@@ -9,12 +9,12 @@
   "stop": 26.51,
   "take": 50.66,
   "ref": false,
-  "price": 36.59,
-  "pct": 0.85,
-  "from_entry": -10.76,
-  "to_stop": -27.55,
-  "to_take": 38.45,
-  "time": "12-14 14:33",
+  "price": 36.61,
+  "pct": 0.91,
+  "from_entry": -10.71,
+  "to_stop": -27.59,
+  "to_take": 38.38,
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -32,7 +32,7 @@
   "from_entry": 7.04,
   "to_stop": -20.26,
   "to_take": 2.57,
-  "time": "12-14 14:33",
+  "time": "12-14 14:35",
   "status": "触及止盈"
  },
  {
@@ -45,12 +45,12 @@
   "stop": 18.26,
   "take": 25.96,
   "ref": false,
-  "price": 21.68,
-  "pct": -0.55,
-  "from_entry": -5.24,
-  "to_stop": -15.77,
-  "to_take": 19.74,
-  "time": "12-14 14:33",
+  "price": 21.71,
+  "pct": -0.41,
+  "from_entry": -5.11,
+  "to_stop": -15.89,
+  "to_take": 19.58,
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -68,7 +68,7 @@
   "from_entry": -11.02,
   "to_stop": -10.01,
   "to_take": 27.32,
-  "time": "12-14 14:33",
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -86,7 +86,7 @@
   "from_entry": -0.16,
   "to_stop": -14.94,
   "to_take": 10.17,
-  "time": "12-14 14:33",
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -99,12 +99,12 @@
   "stop": 493.26,
   "take": 987.83,
   "ref": false,
-  "price": 709.8,
-  "pct": 2.31,
-  "from_entry": -10.15,
-  "to_stop": -30.51,
-  "to_take": 39.17,
-  "time": "12-14 14:33",
+  "price": 710.0,
+  "pct": 2.34,
+  "from_entry": -10.13,
+  "to_stop": -30.53,
+  "to_take": 39.13,
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -117,12 +117,12 @@
   "stop": 37.8,
   "take": 58.7,
   "ref": false,
-  "price": 45.64,
-  "pct": -1.7,
-  "from_entry": -9.34,
-  "to_stop": -17.18,
-  "to_take": 28.62,
-  "time": "12-14 14:33",
+  "price": 45.63,
+  "pct": -1.72,
+  "from_entry": -9.36,
+  "to_stop": -17.16,
+  "to_take": 28.64,
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -135,12 +135,12 @@
   "stop": 13.82,
   "take": 18.67,
   "ref": false,
-  "price": 16.23,
-  "pct": 0.37,
-  "from_entry": -2.99,
-  "to_stop": -14.85,
-  "to_take": 15.03,
-  "time": "12-14 14:33",
+  "price": 16.25,
+  "pct": 0.49,
+  "from_entry": -2.87,
+  "to_stop": -14.95,
+  "to_take": 14.89,
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -158,7 +158,7 @@
   "from_entry": 0.8,
   "to_stop": -17.1,
   "to_take": 10.06,
-  "time": "12-14 14:33",
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -171,12 +171,12 @@
   "stop": 32.85,
   "take": 44.77,
   "ref": false,
-  "price": 37.9,
-  "pct": -0.08,
-  "from_entry": -5.25,
-  "to_stop": -13.32,
-  "to_take": 18.13,
-  "time": "12-14 14:33",
+  "price": 37.91,
+  "pct": -0.05,
+  "from_entry": -5.23,
+  "to_stop": -13.35,
+  "to_take": 18.1,
+  "time": "12-14 14:35",
   "status": "正常"
  },
  {
@@ -189,12 +189,12 @@
   "stop": 38.94,
   "take": 60.38,
   "ref": false,
-  "price": 49.45,
-  "pct": 0.94,
-  "from_entry": -4.54,
-  "to_stop": -21.25,
-  "to_take": 22.1,
-  "time": "12-14 14:33",
+  "price": 49.49,
+  "pct": 1.02,
+  "from_entry": -4.46,
+  "to_stop": -21.32,
+  "to_take": 22.0,
+  "time": "12-14 14:35",
   "status": "正常"
  }
 ]
