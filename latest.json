@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-15T12:38+00:00",
+  "as_of": "2026-12-15T12:40+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 26.2,
+      "score": 26.1,
       "band": "恐慌",
       "date": "2026-12-15",
       "official": 26.8,
       "official_date": "2026-12-14",
-      "change": -0.6,
+      "change": -0.7,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 30.0,
+      "score": 29.9,
       "band": "恐慌",
       "date": "2026-12-15",
       "official": 31.6,
       "official_date": "2026-12-14",
-      "change": -1.6,
+      "change": -1.7,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3730.215,
-      "time": "2026-12-15T12:38+00:00",
+      "value": 3729.487,
+      "time": "2026-12-15T12:39+00:00",
       "date": "2026-12-15",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 23.74,
-      "time": "2026-12-15T12:23+00:00",
+      "value": 23.73,
+      "time": "2026-12-15T12:24+00:00",
       "date": "2026-12-15",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6031.419922,
-      "time": "2026-12-15T12:23+00:00",
+      "value": 6031.140137,
+      "time": "2026-12-15T12:24+00:00",
       "date": "2026-12-15",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.93235,
-      "time": "2026-12-15T12:38+00:00",
+      "value": 0.9323,
+      "time": "2026-12-15T12:39+00:00",
       "date": "2026-12-15",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.979004,
-      "time": "2026-12-15T12:38+00:00",
+      "value": 161.983002,
+      "time": "2026-12-15T12:39+00:00",
       "date": "2026-12-15",
       "fresh": true
     },
