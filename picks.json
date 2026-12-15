@@ -14,7 +14,7 @@
   "from_entry": -0.14,
   "to_stop": -16.32,
   "to_take": 11.09,
-  "time": "12-15 10:43",
+  "time": "12-15 10:44",
   "status": "正常"
  },
  {
@@ -27,12 +27,12 @@
   "stop": 32.85,
   "take": 44.77,
   "ref": false,
-  "price": 38.01,
-  "pct": 0.18,
-  "from_entry": -4.98,
-  "to_stop": -13.58,
-  "to_take": 17.78,
-  "time": "12-15 10:43",
+  "price": 37.99,
+  "pct": 0.13,
+  "from_entry": -5.02,
+  "to_stop": -13.53,
+  "to_take": 17.85,
+  "time": "12-15 10:44",
   "status": "正常"
  },
  {
@@ -50,7 +50,7 @@
   "from_entry": -6.43,
   "to_stop": -19.66,
   "to_take": 24.57,
-  "time": "12-15 10:43",
+  "time": "12-15 10:44",
   "status": "正常"
  }
 ]
