@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-15T11:16+00:00",
+  "as_of": "2026-12-15T11:17+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 26.1,
+      "score": 26.2,
       "band": "恐慌",
       "date": "2026-12-15",
       "official": 26.8,
       "official_date": "2026-12-14",
-      "change": -0.7,
+      "change": -0.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 29.9,
+      "score": 30.0,
       "band": "恐慌",
       "date": "2026-12-15",
       "official": 31.6,
       "official_date": "2026-12-14",
-      "change": -1.7,
+      "change": -1.6,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3721.752,
-      "time": "2026-12-15T11:16+00:00",
+      "value": 3723.432,
+      "time": "2026-12-15T11:17+00:00",
       "date": "2026-12-15",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 23.950001,
-      "time": "2026-12-15T11:01+00:00",
+      "value": 23.870001,
+      "time": "2026-12-15T11:02+00:00",
       "date": "2026-12-15",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6030.689941,
-      "time": "2026-12-15T11:00+00:00",
+      "value": 6035.589844,
+      "time": "2026-12-15T11:01+00:00",
       "date": "2026-12-15",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.93214,
-      "time": "2026-12-15T11:16+00:00",
+      "value": 0.93208,
+      "time": "2026-12-15T11:17+00:00",
       "date": "2026-12-15",
       "fresh": true
     },
     "usdjpy": {
       "value": 161.891006,
-      "time": "2026-12-15T11:16+00:00",
+      "time": "2026-12-15T11:17+00:00",
       "date": "2026-12-15",
       "fresh": true
     },
