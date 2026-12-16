@@ -10,12 +10,12 @@
   "take": 44.77,
   "ref": false,
   "price": 38.63,
-  "pct": 1.82,
+  "pct": 0.0,
   "from_entry": -3.42,
   "to_stop": -14.96,
   "to_take": 15.89,
-  "time": "12-15 16:14",
-  "status": "未开盘"
+  "time": "12-16 09:00",
+  "status": "正常"
  },
  {
   "code": "sz.002636",
@@ -27,12 +27,12 @@
   "stop": 38.94,
   "take": 60.38,
   "ref": false,
-  "price": 49.89,
-  "pct": 0.63,
-  "from_entry": -3.69,
-  "to_stop": -21.95,
-  "to_take": 21.03,
-  "time": "12-15 16:14",
-  "status": "未开盘"
+  "price": 49.77,
+  "pct": 0.0,
+  "from_entry": -3.92,
+  "to_stop": -21.76,
+  "to_take": 21.32,
+  "time": "12-16 09:00",
+  "status": "正常"
  }
 ]
