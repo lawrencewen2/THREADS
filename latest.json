@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-16T13:10+00:00",
+  "as_of": "2026-12-16T13:11+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 24.6,
+      "score": 24.7,
       "band": "恐慌",
       "date": "2026-12-16",
       "official": 25.2,
       "official_date": "2026-12-15",
-      "change": -0.6,
+      "change": -0.5,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 27.5,
+      "score": 27.6,
       "band": "恐慌",
       "date": "2026-12-16",
       "official": 29.6,
       "official_date": "2026-12-15",
-      "change": -2.1,
+      "change": -2.0,
       "signal": "risk_off",
       "signal_text": "恐慌加深，减仓",
       "official_signal": "risk_off",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3661.018,
-      "time": "2026-12-16T13:10+00:00",
+      "value": 3658.65,
+      "time": "2026-12-16T13:11+00:00",
       "date": "2026-12-16",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 24.299999,
-      "time": "2026-12-16T12:55+00:00",
+      "value": 24.280001,
+      "time": "2026-12-16T12:56+00:00",
       "date": "2026-12-16",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 5984.149902,
-      "time": "2026-12-16T12:55+00:00",
+      "value": 5985.52002,
+      "time": "2026-12-16T12:56+00:00",
       "date": "2026-12-16",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.9325,
-      "time": "2026-12-16T13:10+00:00",
+      "value": 0.93263,
+      "time": "2026-12-16T13:11+00:00",
       "date": "2026-12-16",
       "fresh": true
     },
     "usdjpy": {
-      "value": 162.007996,
-      "time": "2026-12-16T13:10+00:00",
+      "value": 162.035004,
+      "time": "2026-12-16T13:11+00:00",
       "date": "2026-12-16",
       "fresh": true
     },
