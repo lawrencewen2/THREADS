@@ -39,6 +39,14 @@ def main():
             trade_date = pd.Timestamp(args.trade_date) if args.trade_date else days[0]
             prev = sess.trade_dates((trade_date - pd.Timedelta(days=20)).strftime("%Y-%m-%d"),
                                     (trade_date - pd.Timedelta(days=1)).strftime("%Y-%m-%d"))[-1]
+            now_bj = pd.Timestamp.now(tz="Asia/Shanghai").tz_localize(None)
+            if (not args.trade_date and now_bj.hour * 60 + now_bj.minute < 15 * 60 + 5
+                    and guards.frozen(trade_date, now_bj)):
+                # 盘中晚到的定时运行：今天的清单 09:15 前已经出过、也不会被覆盖，不再拉全 A股行情。
+                # 收盘后的运行照常跑（出下一个交易日的清单）。
+                # 2026-12-17 11:29 一次这样的运行拉了 5 分钟后被 baostock 列入黑名单。
+                logging.info("picks for %s already published before 09:15; skip the download", trade_date.date())
+                return
             if not args.trade_date and trade_date != today:
                 logging.info("today %s is not a trading day, skip", today.date())
                 return
