@@ -2678,10 +2678,10 @@
  },
  "picks": [],
  "frozen": false,
- "time": "12-17 09:25",
+ "time": "12-17 09:26",
  "phase": "集合竞价",
- "breadth": 0.618,
- "stocks": 2683,
+ "breadth": 0.604,
+ "stocks": 3779,
  "top_volume": [
   {
    "code": "sz.002015",
@@ -2704,6 +2704,17 @@
    "r1": 0.0,
    "pos": 0.5,
    "auction_ratio": 75.28
+  },
+  {
+   "code": "sh.600719",
+   "name": "大连热电",
+   "price": 6.97,
+   "pct": -9.95,
+   "gap": -9.95,
+   "lb": 56.45,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": null
   },
   {
    "code": "sh.601908",
@@ -2783,6 +2794,28 @@
    "auction_ratio": 25.26
   },
   {
+   "code": "sh.600780",
+   "name": "通宝能源",
+   "price": 5.85,
+   "pct": -0.51,
+   "gap": -0.51,
+   "lb": 23.16,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": null
+  },
+  {
+   "code": "sh.603400",
+   "name": "华之杰",
+   "price": 34.61,
+   "pct": -3.03,
+   "gap": -3.03,
+   "lb": 22.99,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": null
+  },
+  {
    "code": "sz.002009",
    "name": "天奇股份",
    "price": 17.78,
@@ -2803,6 +2836,17 @@
    "r1": 0.0,
    "pos": 0.5,
    "auction_ratio": 22.05
+  },
+  {
+   "code": "sh.603399",
+   "name": "永杉锂业",
+   "price": 10.79,
+   "pct": 0.47,
+   "gap": 0.47,
+   "lb": 21.99,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": null
   },
   {
    "code": "sz.000818",
@@ -2882,6 +2926,28 @@
    "auction_ratio": 17.41
   },
   {
+   "code": "sh.600903",
+   "name": "贵州燃气",
+   "price": 6.0,
+   "pct": -4.0,
+   "gap": -4.0,
+   "lb": 17.03,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": null
+  },
+  {
+   "code": "sh.600103",
+   "name": "青山纸业",
+   "price": 3.59,
+   "pct": 2.57,
+   "gap": 2.57,
+   "lb": 16.75,
+   "r1": 0.0,
+   "pos": 0.5,
+   "auction_ratio": null
+  },
+  {
    "code": "sz.300508",
    "name": "维宏股份",
    "price": 55.1,
@@ -2937,81 +3003,15 @@
    "auction_ratio": 15.53
   },
   {
-   "code": "sz.001212",
-   "name": "中旗新材",
-   "price": 30.57,
-   "pct": -1.07,
-   "gap": -1.07,
-   "lb": 15.05,
+   "code": "sh.603728",
+   "name": "鸣志电器",
+   "price": 62.56,
+   "pct": 3.49,
+   "gap": 3.49,
+   "lb": 15.52,
    "r1": 0.0,
    "pos": 0.5,
-   "auction_ratio": 15.05
-  },
-  {
-   "code": "sz.002212",
-   "name": "天融信",
-   "price": 6.99,
-   "pct": 0.29,
-   "gap": 0.29,
-   "lb": 14.52,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 14.52
-  },
-  {
-   "code": "sh.600793",
-   "name": "宜宾纸业",
-   "price": 14.99,
-   "pct": -0.73,
-   "gap": -0.73,
-   "lb": 14.11,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 14.11
-  },
-  {
-   "code": "sz.002692",
-   "name": "远程股份",
-   "price": 4.13,
-   "pct": -0.96,
-   "gap": -0.96,
-   "lb": 14.0,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 14.0
-  },
-  {
-   "code": "sz.300638",
-   "name": "广和通",
-   "price": 18.67,
-   "pct": 5.42,
-   "gap": 5.42,
-   "lb": 13.94,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 13.94
-  },
-  {
-   "code": "sz.002031",
-   "name": "巨轮智能",
-   "price": 5.07,
-   "pct": -2.31,
-   "gap": -2.31,
-   "lb": 13.74,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 13.74
-  },
-  {
-   "code": "sz.002058",
-   "name": "紫竹高科",
-   "price": 21.19,
-   "pct": -3.86,
-   "gap": -3.86,
-   "lb": 13.67,
-   "r1": 0.0,
-   "pos": 0.5,
-   "auction_ratio": 13.67
+   "auction_ratio": null
   }
  ],
  "top_auction": [
