@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-18T05:35+00:00",
+  "as_of": "2026-12-18T05:36+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 28.2,
+      "score": 28.1,
       "band": "恐慌",
       "date": "2026-12-18",
       "official": 27.4,
       "official_date": "2026-12-17",
-      "change": 0.8,
+      "change": 0.7,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 41.0,
+      "score": 40.9,
       "band": "中性",
       "date": "2026-12-18",
       "official": 39.0,
       "official_date": "2026-12-17",
-      "change": 2.0,
+      "change": 1.9,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,38 +113,38 @@
   },
   "quotes": {
     "n225": {
-      "value": 60427.84,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 60438.76,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
     "gold": {
-      "value": 3691.385,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 3693.296,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": false
     },
     "csi300": {
-      "value": 3980.89,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 3980.48,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
     "hsi": {
-      "value": 21986.77,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 21986.93,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
     "hstech": {
       "value": 3.472,
-      "time": "2026-12-18T05:35+00:00",
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
     "a_turnover": {
-      "value": 98587980.0,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 98948833.0,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
@@ -185,20 +185,20 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92941,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 0.92945,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": false
     },
     "usdjpy": {
-      "value": 160.901993,
-      "time": "2026-12-18T05:35+00:00",
+      "value": 160.899002,
+      "time": "2026-12-18T05:36+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
     "topix": {
       "value": 404.899994,
-      "time": "2026-12-18T05:20+00:00",
+      "time": "2026-12-18T05:21+00:00",
       "date": "2026-12-18",
       "fresh": true
     },
