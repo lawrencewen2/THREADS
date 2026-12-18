@@ -9,7 +9,7 @@
   "band": "恐慌",
   "signal": "正常",
   "session": "盘中",
-  "time": "12-18 14:37"
+  "time": "12-18 14:38"
  },
  {
   "key": "us",
@@ -21,7 +21,7 @@
   "band": "极度恐慌",
   "signal": "恐慌加深，减仓",
   "session": "未开盘",
-  "time": "12-18 14:37"
+  "time": "12-18 14:38"
  },
  {
   "key": "eu",
@@ -33,42 +33,42 @@
   "band": "恐慌",
   "signal": "恐慌加深，减仓",
   "session": "未开盘",
-  "time": "12-18 14:37"
+  "time": "12-18 14:38"
  },
  {
   "key": "jp",
   "name": "日本",
   "fresh": true,
   "date": "2026-12-18",
-  "score": 14.8,
-  "change": 1.8,
+  "score": 14.9,
+  "change": 1.9,
   "band": "极度恐慌",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-18 14:37"
+  "time": "12-18 14:38"
  },
  {
   "key": "cn",
   "name": "A股",
   "fresh": true,
   "date": "2026-12-18",
-  "score": 42.0,
-  "change": 2.3,
+  "score": 41.9,
+  "change": 2.2,
   "band": "中性",
   "signal": "正常",
   "session": "盘中",
-  "time": "12-18 14:37"
+  "time": "12-18 14:38"
  },
  {
   "key": "hk",
   "name": "港股",
   "fresh": true,
   "date": "2026-12-18",
-  "score": 49.0,
-  "change": 2.9,
+  "score": 48.9,
+  "change": 2.8,
   "band": "中性",
   "signal": "正常",
   "session": "盘中",
-  "time": "12-18 14:37"
+  "time": "12-18 14:38"
  }
 ]
