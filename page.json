@@ -4,36 +4,36 @@
   "name": "全球",
   "fresh": true,
   "date": "2026-12-18",
-  "score": 32.2,
-  "change": 4.7,
+  "score": 32.1,
+  "change": 4.6,
   "band": "恐慌",
   "signal": "正常",
   "session": "盘中",
-  "time": "12-19 01:39"
+  "time": "12-19 01:40"
  },
  {
   "key": "us",
   "name": "美国",
   "fresh": true,
   "date": "2026-12-18",
-  "score": 25.4,
-  "change": 8.4,
+  "score": 25.2,
+  "change": 8.2,
   "band": "恐慌",
   "signal": "正常",
   "session": "盘中",
-  "time": "12-19 01:39"
+  "time": "12-19 01:40"
  },
  {
   "key": "eu",
   "name": "欧洲",
   "fresh": true,
   "date": "2026-12-18",
-  "score": 28.3,
-  "change": 1.9,
+  "score": 28.2,
+  "change": 1.8,
   "band": "恐慌",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-19 01:39"
+  "time": "12-19 01:40"
  },
  {
   "key": "jp",
@@ -45,7 +45,7 @@
   "band": "极度恐慌",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-19 01:39"
+  "time": "12-19 01:40"
  },
  {
   "key": "cn",
@@ -57,7 +57,7 @@
   "band": "中性",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-19 01:39"
+  "time": "12-19 01:40"
  },
  {
   "key": "hk",
@@ -69,6 +69,6 @@
   "band": "中性",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-19 01:39"
+  "time": "12-19 01:40"
  }
 ]
