@@ -9,12 +9,12 @@
   "stop": 38.94,
   "take": 60.38,
   "ref": false,
-  "price": 50.29,
-  "pct": -0.38,
-  "from_entry": -2.92,
-  "to_stop": -22.57,
-  "to_take": 20.06,
-  "time": "12-18 10:07",
+  "price": 50.3,
+  "pct": -0.36,
+  "from_entry": -2.9,
+  "to_stop": -22.58,
+  "to_take": 20.04,
+  "time": "12-18 10:08",
   "status": "正常"
  }
 ]
