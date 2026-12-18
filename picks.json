@@ -10,11 +10,11 @@
   "take": 60.38,
   "ref": false,
   "price": 50.48,
-  "pct": 0.58,
+  "pct": 0.0,
   "from_entry": -2.55,
   "to_stop": -22.86,
   "to_take": 19.61,
-  "time": "12-17 16:14",
-  "status": "未开盘"
+  "time": "12-18 09:10",
+  "status": "正常"
  }
 ]
