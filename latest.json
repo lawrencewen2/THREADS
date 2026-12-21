@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-21T08:54+00:00",
+  "as_of": "2026-12-21T08:55+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 34.6,
+      "score": 34.7,
       "band": "恐慌",
       "date": "2026-12-21",
       "official": 33.0,
       "official_date": "2026-12-18",
-      "change": 1.6,
+      "change": 1.7,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "normal",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 31.8,
+      "score": 31.9,
       "band": "恐慌",
       "date": "2026-12-21",
       "official": 28.5,
       "official_date": "2026-12-18",
-      "change": 3.3,
+      "change": 3.4,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3662.869,
-      "time": "2026-12-21T08:54+00:00",
+      "value": 3662.232,
+      "time": "2026-12-21T08:55+00:00",
       "date": "2026-12-21",
       "fresh": false
     },
@@ -132,7 +132,7 @@
     },
     "hsi": {
       "value": 22214.8,
-      "time": "2026-12-21T08:54+00:00",
+      "time": "2026-12-21T08:55+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 17.75,
-      "time": "2026-12-21T08:39+00:00",
+      "value": 17.719999,
+      "time": "2026-12-21T08:40+00:00",
       "date": "2026-12-21",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6153.830078,
-      "time": "2026-12-21T08:39+00:00",
+      "value": 6156.509766,
+      "time": "2026-12-21T08:40+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92796,
-      "time": "2026-12-21T08:54+00:00",
+      "value": 0.92792,
+      "time": "2026-12-21T08:55+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.518997,
-      "time": "2026-12-21T08:54+00:00",
+      "value": 161.485001,
+      "time": "2026-12-21T08:55+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
