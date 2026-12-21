@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-21T08:11+00:00",
+  "as_of": "2026-12-21T08:12+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 34.1,
+      "score": 34.0,
       "band": "恐慌",
       "date": "2026-12-21",
       "official": 33.0,
       "official_date": "2026-12-18",
-      "change": 1.1,
+      "change": 1.0,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "normal",
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 20.3,
+      "score": 20.2,
       "band": "恐慌",
       "date": "2026-12-21",
       "official": 15.2,
       "official_date": "2026-12-18",
-      "change": 5.1,
+      "change": 5.0,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,20 +119,20 @@
       "fresh": true
     },
     "gold": {
-      "value": 3663.164,
-      "time": "2026-12-21T08:11+00:00",
+      "value": 3663.38,
+      "time": "2026-12-21T08:12+00:00",
       "date": "2026-12-21",
       "fresh": false
     },
     "csi300": {
       "value": 3987.46,
-      "time": "2026-12-21T08:11+00:00",
+      "time": "2026-12-21T08:12+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
     "hsi": {
       "value": 22214.8,
-      "time": "2026-12-21T08:11+00:00",
+      "time": "2026-12-21T08:12+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
@@ -144,7 +144,7 @@
     },
     "a_turnover": {
       "value": 135988732.0,
-      "time": "2026-12-21T08:11+00:00",
+      "time": "2026-12-21T08:12+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92731,
-      "time": "2026-12-21T08:11+00:00",
+      "value": 0.92728,
+      "time": "2026-12-21T08:12+00:00",
       "date": "2026-12-21",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.695007,
-      "time": "2026-12-21T08:11+00:00",
+      "value": 161.651993,
+      "time": "2026-12-21T08:12+00:00",
       "date": "2026-12-21",
       "fresh": true
     },
