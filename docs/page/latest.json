@@ -2,55 +2,55 @@
  {
   "key": "global",
   "name": "全球",
-  "date": "2026-12-21",
-  "score": 38.2,
-  "band": "恐慌",
-  "change_5d": 11.4,
+  "date": "2026-12-22",
+  "score": 40.4,
+  "band": "中性",
+  "change_5d": 15.2,
   "signal": "短期触底（仅供参考）"
  },
  {
   "key": "us",
   "name": "美国",
-  "date": "2026-12-21",
-  "score": 33.6,
+  "date": "2026-12-22",
+  "score": 36.2,
   "band": "恐慌",
-  "change_5d": 19.5,
+  "change_5d": 24.0,
   "signal": "正常"
  },
  {
   "key": "eu",
   "name": "欧洲",
-  "date": "2026-12-21",
-  "score": 31.8,
+  "date": "2026-12-22",
+  "score": 35.1,
   "band": "恐慌",
-  "change_5d": 0.3,
+  "change_5d": 5.8,
   "signal": "正常"
  },
  {
   "key": "jp",
   "name": "日本",
-  "date": "2026-12-21",
-  "score": 19.1,
-  "band": "极度恐慌",
-  "change_5d": 4.5,
+  "date": "2026-12-22",
+  "score": 22.8,
+  "band": "恐慌",
+  "change_5d": 9.5,
   "signal": "正常"
  },
  {
   "key": "cn",
   "name": "A股",
-  "date": "2026-12-21",
-  "score": 46.0,
+  "date": "2026-12-22",
+  "score": 45.1,
   "band": "中性",
-  "change_5d": 9.4,
+  "change_5d": 8.0,
   "signal": "正常"
  },
  {
   "key": "hk",
   "name": "港股",
-  "date": "2026-12-21",
-  "score": 52.9,
+  "date": "2026-12-22",
+  "score": 53.6,
   "band": "中性",
-  "change_5d": 4.8,
+  "change_5d": 6.5,
   "signal": "正常"
  }
 ]
