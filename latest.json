@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T02:34+00:00",
+  "as_of": "2026-12-22T02:36+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 46.2,
+      "score": 46.3,
       "band": "中性",
       "date": "2026-12-22",
       "official": 45.8,
       "official_date": "2026-12-21",
-      "change": 0.4,
+      "change": 0.5,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -95,12 +95,12 @@
     "hk": {
       "name": "港股",
       "fresh": true,
-      "score": 54.5,
+      "score": 54.6,
       "band": "中性",
       "date": "2026-12-22",
       "official": 53.2,
       "official_date": "2026-12-21",
-      "change": 1.3,
+      "change": 1.4,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,38 +113,38 @@
   },
   "quotes": {
     "n225": {
-      "value": 61489.27,
+      "value": 61489.1,
       "time": "2026-12-22T02:30+00:00",
       "date": "2026-12-22",
       "fresh": true
     },
     "gold": {
-      "value": 3635.389,
-      "time": "2026-12-22T02:34+00:00",
+      "value": 3634.97,
+      "time": "2026-12-22T02:36+00:00",
       "date": "2026-12-22",
       "fresh": false
     },
     "csi300": {
-      "value": 3983.71,
-      "time": "2026-12-22T02:34+00:00",
+      "value": 3985.69,
+      "time": "2026-12-22T02:36+00:00",
       "date": "2026-12-22",
       "fresh": true
     },
     "hsi": {
-      "value": 22320.69,
-      "time": "2026-12-22T02:34+00:00",
+      "value": 22329.21,
+      "time": "2026-12-22T02:36+00:00",
       "date": "2026-12-22",
       "fresh": true
     },
     "hstech": {
-      "value": 3.536,
-      "time": "2026-12-22T02:34+00:00",
+      "value": 3.538,
+      "time": "2026-12-22T02:36+00:00",
       "date": "2026-12-22",
       "fresh": true
     },
     "a_turnover": {
-      "value": 63600504.0,
-      "time": "2026-12-22T02:34+00:00",
+      "value": 64210890.0,
+      "time": "2026-12-22T02:36+00:00",
       "date": "2026-12-22",
       "fresh": true
     },
