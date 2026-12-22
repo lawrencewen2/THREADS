@@ -20,33 +20,33 @@
     },
     "eu": {
       "name": "欧洲",
-      "score": 31.6,
+      "score": 31.8,
       "band": "恐慌",
-      "change_5d": 0.1,
+      "change_5d": 0.3,
       "risk_off": false,
       "signal": "normal"
     },
     "jp": {
       "name": "日本",
-      "score": 20.2,
-      "band": "恐慌",
-      "change_5d": 5.6,
+      "score": 19.1,
+      "band": "极度恐慌",
+      "change_5d": 4.5,
       "risk_off": false,
       "signal": "normal"
     },
     "cn": {
       "name": "A股",
-      "score": 45.8,
+      "score": 46.0,
       "band": "中性",
-      "change_5d": 9.2,
+      "change_5d": 9.4,
       "risk_off": false,
       "signal": "normal"
     },
     "hk": {
       "name": "港股",
-      "score": 53.2,
+      "score": 52.9,
       "band": "中性",
-      "change_5d": 5.1,
+      "change_5d": 4.8,
       "risk_off": false,
       "signal": "normal"
     }
@@ -100,7 +100,7 @@
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 66.9
+      "score": 70.1
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
@@ -115,7 +115,7 @@
     "jp_dd": {
       "name": "日经225 回撤",
       "region": "jp",
-      "score": 5.6
+      "score": 5.7
     },
     "jp_ma": {
       "name": "日经225 低于125日均线幅度",
@@ -125,17 +125,17 @@
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 66.0
+      "score": 66.7
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
       "region": "jp",
-      "score": 72.5
+      "score": 73.0
     },
     "jp_breadth": {
       "name": "TOPIX 回撤（全市场）",
       "region": "jp",
-      "score": 28.2
+      "score": 16.4
     },
     "cn_qvix": {
       "name": "50ETF 期权波动率 QVIX",
@@ -160,7 +160,7 @@
     "cn_margin": {
       "name": "沪市融资余额下降",
       "region": "cn",
-      "score": 81.4
+      "score": 84.7
     },
     "cn_crash": {
       "name": "沪深300 10日急跌",
@@ -185,7 +185,7 @@
     "hk_tech": {
       "name": "恒生科技跑输恒指",
       "region": "hk",
-      "score": 85.1
+      "score": 80.6
     },
     "hk_crash": {
       "name": "恒指 10日急跌",
