@@ -22,12 +22,15 @@ OK, WARN, FAIL = "✅", "⚠️", "❌"
 
 # 正常就晚发布的序列：上交所融资余额次日才公布
 PUBLISH_LAG = {"sh_margin": 1}
+# 落后这么多个交易日以上，不太可能只是当地假日（港股、A股最长的连休也会在别的序列上体现为停更），按数据源停更提示
+STALE_BEHIND = 3
 
 def raw_checks(series, today=None):
     """每个序列：最新日期、周末行、非正值、近两年缺口、近两年最大单日波动。"""
     today = pd.Timestamp(today or pd.Timestamp.today().normalize())
     rows = []
     newest = max(s.index[-1] for s in series.values())
+    used = {k for c in config.COMPONENTS.values() for k in c["inputs"]}
     for key, s in series.items():
         recent = s[s.index >= today - pd.Timedelta(days=730)]
         lag = len(pd.bdate_range(s.index[-1], today)) - 1
@@ -42,6 +45,8 @@ def raw_checks(series, today=None):
         problems = []
         if lag > 3:
             problems.append(f"已 {lag} 个工作日没有新数据")
+        elif behind >= STALE_BEHIND:
+            problems.append(f"最新只到 {s.index[-1].date()}，比其他序列晚 {behind} 个交易日，可能是数据源停更")
         elif behind > PUBLISH_LAG.get(key, 0):
             # 比最新的序列落后：可能是当地假日，也可能是数据源当天没给收盘价
             problems.append(f"最新只到 {s.index[-1].date()}，比其他序列晚 {behind} 个交易日（当地假日可忽略）")
@@ -51,6 +56,8 @@ def raw_checks(series, today=None):
             problems.append(f"{nonpos} 个非正值")
         if max_gap > 16:  # 春节/国庆长假约 10 天，超过两周视为断档
             problems.append(f"近两年最长断档 {max_gap} 天")
+        if problems and key not in used:
+            problems.append("该序列不参与指数计算，不影响分数")
         rows.append(dict(key=key, rows=len(s), first=s.index[0].date(), last=s.index[-1].date(),
                          status=WARN if problems else OK, problems="；".join(problems) or "—", moves=moves))
     return rows
