@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-23T00:14+00:00",
+  "as_of": "2026-12-23T00:15+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 40.6,
+      "score": 40.5,
       "band": "中性",
       "date": "2026-12-23",
       "official": 40.4,
       "official_date": "2026-12-22",
-      "change": 0.2,
+      "change": 0.1,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "short_bottom",
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 24.5,
+      "score": 24.4,
       "band": "恐慌",
       "date": "2026-12-23",
       "official": 22.8,
       "official_date": "2026-12-22",
-      "change": 1.7,
+      "change": 1.6,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,14 +113,14 @@
   },
   "quotes": {
     "n225": {
-      "value": 60670.4,
-      "time": "2026-12-23T00:14+00:00",
+      "value": 60688.37,
+      "time": "2026-12-23T00:15+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
     "gold": {
-      "value": 3619.663,
-      "time": "2026-12-23T00:14+00:00",
+      "value": 3617.03,
+      "time": "2026-12-23T00:15+00:00",
       "date": "2026-12-23",
       "fresh": false
     },
@@ -185,22 +185,22 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92536,
-      "time": "2026-12-23T00:14+00:00",
+      "value": 0.92532,
+      "time": "2026-12-23T00:15+00:00",
       "date": "2026-12-23",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.529007,
-      "time": "2026-12-23T00:14+00:00",
+      "value": 161.522995,
+      "time": "2026-12-23T00:15+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
     "topix": {
-      "value": 412.5,
-      "time": "2026-12-22T06:20+00:00",
-      "date": "2026-12-22",
-      "fresh": false
+      "value": 412.299988,
+      "time": "2026-12-23T00:00+00:00",
+      "date": "2026-12-23",
+      "fresh": true
     },
     "us10y": {
       "value": 5.011,
@@ -217,6 +217,7 @@
   },
   "fresh": [
     "n225",
+    "topix",
     "usdjpy"
   ],
   "errors": {}
