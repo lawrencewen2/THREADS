@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-23T14:29+00:00",
+  "as_of": "2026-12-23T14:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 41.3,
+      "score": 41.9,
       "band": "中性",
       "date": "2026-12-23",
       "official": 40.3,
       "official_date": "2026-12-22",
-      "change": 1.0,
+      "change": 1.6,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "short_bottom",
@@ -22,13 +22,13 @@
     },
     "us": {
       "name": "美国",
-      "fresh": false,
-      "score": 36.2,
+      "fresh": true,
+      "score": 37.6,
       "band": "恐慌",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "official": 36.2,
       "official_date": "2026-12-22",
-      "change": 0.0,
+      "change": 1.4,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -36,17 +36,17 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "盘中"
     },
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 40.4,
+      "score": 40.5,
       "band": "中性",
       "date": "2026-12-23",
       "official": 35.4,
       "official_date": "2026-12-22",
-      "change": 5.0,
+      "change": 5.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,10 +119,10 @@
       "fresh": true
     },
     "gold": {
-      "value": 3590.968,
-      "time": "2026-12-23T14:29+00:00",
+      "value": 3595.944,
+      "time": "2026-12-23T14:30+00:00",
       "date": "2026-12-23",
-      "fresh": false
+      "fresh": true
     },
     "csi300": {
       "value": 3929.45,
@@ -149,50 +149,50 @@
       "fresh": true
     },
     "spx": {
-      "value": 7315.879883,
-      "time": "2026-12-22T20:59+00:00",
-      "date": "2026-12-22",
-      "fresh": false
+      "value": 7307.339844,
+      "time": "2026-12-23T14:30+00:00",
+      "date": "2026-12-23",
+      "fresh": true
     },
     "vix": {
-      "value": 17.24,
-      "time": "2026-12-23T14:14+00:00",
+      "value": 17.23,
+      "time": "2026-12-23T14:15+00:00",
       "date": "2026-12-23",
-      "fresh": false
+      "fresh": true
     },
     "vix3m": {
       "value": 20.09,
-      "time": "2026-12-22T20:59+00:00",
+      "time": "2026-12-22T20:55+00:00",
       "date": "2026-12-22",
       "fresh": false
     },
     "hyg": {
-      "value": 76.129997,
-      "time": "2026-12-22T20:59+00:00",
-      "date": "2026-12-22",
-      "fresh": false
+      "value": 76.125702,
+      "time": "2026-12-23T14:30+00:00",
+      "date": "2026-12-23",
+      "fresh": true
     },
     "ief": {
-      "value": 90.739998,
-      "time": "2026-12-22T20:59+00:00",
-      "date": "2026-12-22",
-      "fresh": false
+      "value": 90.760002,
+      "time": "2026-12-23T14:30+00:00",
+      "date": "2026-12-23",
+      "fresh": true
     },
     "sx5e": {
-      "value": 6239.109863,
-      "time": "2026-12-23T14:14+00:00",
+      "value": 6241.660156,
+      "time": "2026-12-23T14:15+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92476,
-      "time": "2026-12-23T14:29+00:00",
+      "value": 0.92462,
+      "time": "2026-12-23T14:30+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
     "usdjpy": {
-      "value": 161.856003,
-      "time": "2026-12-23T14:29+00:00",
+      "value": 161.865005,
+      "time": "2026-12-23T14:30+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
@@ -203,10 +203,10 @@
       "fresh": true
     },
     "us10y": {
-      "value": 5.024,
-      "time": "2026-12-23T14:14+00:00",
+      "value": 5.028,
+      "time": "2026-12-23T14:15+00:00",
       "date": "2026-12-23",
-      "fresh": false
+      "fresh": true
     },
     "qvix50": {
       "value": 14.75,
@@ -219,12 +219,18 @@
     "a_turnover",
     "csi300",
     "eurchf",
+    "gold",
     "hsi",
     "hstech",
+    "hyg",
+    "ief",
     "n225",
+    "spx",
     "sx5e",
     "topix",
-    "usdjpy"
+    "us10y",
+    "usdjpy",
+    "vix"
   ],
   "errors": {}
 }
