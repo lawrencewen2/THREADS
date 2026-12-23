@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-23T08:12+00:00",
+  "as_of": "2026-12-23T08:13+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 40.5,
+      "score": 40.4,
       "band": "中性",
       "date": "2026-12-23",
       "official": 40.3,
       "official_date": "2026-12-22",
-      "change": 0.2,
+      "change": 0.1,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "short_bottom",
@@ -76,13 +76,13 @@
     },
     "cn": {
       "name": "A股",
-      "fresh": false,
-      "score": 44.8,
+      "fresh": true,
+      "score": 44.0,
       "band": "中性",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "official": 44.8,
       "official_date": "2026-12-22",
-      "change": 0.0,
+      "change": -0.8,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -95,12 +95,12 @@
     "hk": {
       "name": "港股",
       "fresh": true,
-      "score": 56.1,
+      "score": 56.0,
       "band": "中性",
       "date": "2026-12-23",
       "official": 54.4,
       "official_date": "2026-12-22",
-      "change": 1.7,
+      "change": 1.6,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,10 +119,34 @@
       "fresh": true
     },
     "gold": {
-      "value": 3621.096,
-      "time": "2026-12-23T08:12+00:00",
+      "value": 3622.568,
+      "time": "2026-12-23T08:13+00:00",
       "date": "2026-12-23",
       "fresh": false
+    },
+    "csi300": {
+      "value": 3929.45,
+      "time": "2026-12-23T08:13+00:00",
+      "date": "2026-12-23",
+      "fresh": true
+    },
+    "hsi": {
+      "value": 22593.49,
+      "time": "2026-12-23T08:13+00:00",
+      "date": "2026-12-23",
+      "fresh": true
+    },
+    "hstech": {
+      "value": 3.522,
+      "time": "2026-12-23T08:08+00:00",
+      "date": "2026-12-23",
+      "fresh": true
+    },
+    "a_turnover": {
+      "value": 131101729.0,
+      "time": "2026-12-23T08:12+00:00",
+      "date": "2026-12-23",
+      "fresh": true
     },
     "spx": {
       "value": 7315.879883,
@@ -131,9 +155,9 @@
       "fresh": false
     },
     "vix": {
-      "value": 17.01,
-      "time": "2026-12-21T21:10+00:00",
-      "date": "2026-12-21",
+      "value": 17.360001,
+      "time": "2026-12-22T21:10+00:00",
+      "date": "2026-12-22",
       "fresh": false
     },
     "vix3m": {
@@ -161,32 +185,20 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92525,
-      "time": "2026-12-23T08:12+00:00",
+      "value": 0.92493,
+      "time": "2026-12-23T08:13+00:00",
       "date": "2026-12-23",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.735001,
-      "time": "2026-12-23T08:12+00:00",
+      "value": 161.737,
+      "time": "2026-12-23T08:13+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
     "topix": {
       "value": 409.799988,
       "time": "2026-12-23T06:24+00:00",
-      "date": "2026-12-23",
-      "fresh": true
-    },
-    "hsi": {
-      "value": 22618.900391,
-      "time": "2026-12-23T07:56+00:00",
-      "date": "2026-12-23",
-      "fresh": true
-    },
-    "hstech": {
-      "value": 3.526,
-      "time": "2026-12-23T07:56+00:00",
       "date": "2026-12-23",
       "fresh": true
     },
@@ -204,14 +216,13 @@
     }
   },
   "fresh": [
+    "a_turnover",
+    "csi300",
     "hsi",
     "hstech",
     "n225",
     "topix",
     "usdjpy"
   ],
-  "errors": {
-    "a_turnover": "tencent: ConnectionError: HTTPConnectionPool(host='qt.gtimg.cn', port=80): Max retries exceeded with url: /q=sh000300,r_hkHSI,",
-    "csi300": "tencent sh000300: missing"
-  }
+  "errors": {}
 }
