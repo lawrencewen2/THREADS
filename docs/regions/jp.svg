@@ -16,7 +16,7 @@
 <text x="29" y="17.0" text-anchor="end" fill="#6b7280">100</text>
 <text x="38" y="190.4" fill="#b91c1c">恐慌</text>
 <text x="38" y="28.4" fill="#15803d">贪婪</text>
-<polyline fill="none" stroke="#dc2626" stroke-width="2" points="34.0,176.2 63.5,177.8 93.0,176.4 122.5,171.9 152.0,166.1 181.5,160.5 211.0,154.2 240.5,156.4 270.0,154.2 299.5,154.9 329.0,154.9 358.5,154.6 388.0,163.8 417.5,167.7 447.0,170.1 476.5,172.0 506.0,170.6 535.5,166.6 565.0,159.6 594.5,154.0 624.0,152.4"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" points="34.0,176.2 63.5,177.8 93.0,176.4 122.5,171.9 152.0,166.1 181.5,160.5 211.0,154.2 240.5,156.4 270.0,154.2 299.5,154.9 329.0,154.9 358.5,154.6 388.0,163.8 417.5,167.7 447.0,170.1 476.5,172.0 506.0,170.6 535.5,166.6 565.0,159.6 594.5,154.2 624.0,152.6"/>
 <circle cx="34.0" cy="176.2" r="2.5" fill="#dc2626"/>
 <text x="34.0" y="170.2" text-anchor="middle" fill="#374151">10</text>
 <text x="34.0" y="212" text-anchor="middle" fill="#6b7280">11/25</text>
@@ -59,9 +59,9 @@
 <text x="535.5" y="160.6" text-anchor="middle" fill="#374151">15</text>
 <circle cx="565.0" cy="159.6" r="2.5" fill="#dc2626"/>
 <text x="565.0" y="153.6" text-anchor="middle" fill="#374151">19</text>
-<circle cx="594.5" cy="154.0" r="2.5" fill="#dc2626"/>
-<text x="594.5" y="148.0" text-anchor="middle" fill="#374151">22</text>
-<circle cx="624.0" cy="152.4" r="2.5" fill="#dc2626"/>
-<text x="624.0" y="146.4" text-anchor="middle" fill="#374151">23</text>
+<circle cx="594.5" cy="154.2" r="2.5" fill="#dc2626"/>
+<text x="594.5" y="148.2" text-anchor="middle" fill="#374151">22</text>
+<circle cx="624.0" cy="152.6" r="2.5" fill="#dc2626"/>
+<text x="624.0" y="146.6" text-anchor="middle" fill="#374151">23</text>
 <text x="624.0" y="212" text-anchor="middle" fill="#6b7280">12/23</text>
 </svg>
