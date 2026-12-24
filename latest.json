@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T06:59+00:00",
+  "as_of": "2026-12-24T07:00+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 43.2,
+      "score": 43.3,
       "band": "中性",
       "date": "2026-12-24",
       "official": 44.3,
       "official_date": "2026-12-23",
-      "change": -1.1,
+      "change": -1.0,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -90,7 +90,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "已收盘"
     },
     "hk": {
       "name": "港股",
@@ -119,20 +119,20 @@
       "fresh": true
     },
     "gold": {
-      "value": 3669.593,
-      "time": "2026-12-24T06:59+00:00",
+      "value": 3670.3,
+      "time": "2026-12-24T07:00+00:00",
       "date": "2026-12-24",
       "fresh": false
     },
     "csi300": {
-      "value": 3927.48,
-      "time": "2026-12-24T06:59+00:00",
+      "value": 3929.5,
+      "time": "2026-12-24T07:00+00:00",
       "date": "2026-12-24",
       "fresh": true
     },
     "hsi": {
       "value": 22697.41,
-      "time": "2026-12-24T06:58+00:00",
+      "time": "2026-12-24T06:59+00:00",
       "date": "2026-12-24",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": true
     },
     "a_turnover": {
-      "value": 118334462.0,
-      "time": "2026-12-24T06:59+00:00",
+      "value": 119749504.0,
+      "time": "2026-12-24T07:00+00:00",
       "date": "2026-12-24",
       "fresh": true
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92315,
-      "time": "2026-12-24T06:59+00:00",
+      "value": 0.92306,
+      "time": "2026-12-24T07:00+00:00",
       "date": "2026-12-24",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.875,
-      "time": "2026-12-24T06:59+00:00",
+      "value": 161.863998,
+      "time": "2026-12-24T07:00+00:00",
       "date": "2026-12-24",
       "fresh": true
     },
