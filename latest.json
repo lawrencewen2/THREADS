@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T03:06+00:00",
+  "as_of": "2026-12-25T03:08+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 46.8,
+      "score": 46.7,
       "band": "中性",
       "date": "2026-12-25",
       "official": 43.3,
       "official_date": "2026-12-24",
-      "change": 3.5,
+      "change": 3.4,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -125,8 +125,8 @@
       "fresh": false
     },
     "csi300": {
-      "value": 3920.56,
-      "time": "2026-12-25T03:06+00:00",
+      "value": 3918.36,
+      "time": "2026-12-25T03:07+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": false
     },
     "a_turnover": {
-      "value": 71045204.0,
-      "time": "2026-12-25T03:06+00:00",
+      "value": 71439061.0,
+      "time": "2026-12-25T03:07+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -186,13 +186,13 @@
     },
     "eurchf": {
       "value": 0.9231,
-      "time": "2026-12-25T03:06+00:00",
+      "time": "2026-12-25T03:07+00:00",
       "date": "2026-12-25",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.852997,
-      "time": "2026-12-25T03:06+00:00",
+      "value": 161.858002,
+      "time": "2026-12-25T03:07+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
