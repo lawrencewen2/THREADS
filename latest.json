@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T02:09+00:00",
+  "as_of": "2026-12-25T02:10+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -59,12 +59,12 @@
     "jp": {
       "name": "日本",
       "fresh": true,
-      "score": 26.4,
+      "score": 26.5,
       "band": "恐慌",
       "date": "2026-12-25",
       "official": 24.5,
       "official_date": "2026-12-24",
-      "change": 1.9,
+      "change": 2.0,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 47.3,
+      "score": 47.4,
       "band": "中性",
       "date": "2026-12-25",
       "official": 43.3,
       "official_date": "2026-12-24",
-      "change": 4.0,
+      "change": 4.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,8 +113,8 @@
   },
   "quotes": {
     "n225": {
-      "value": 60315.37,
-      "time": "2026-12-25T02:09+00:00",
+      "value": 60364.99,
+      "time": "2026-12-25T02:10+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -125,8 +125,8 @@
       "fresh": false
     },
     "csi300": {
-      "value": 3928.73,
-      "time": "2026-12-25T02:09+00:00",
+      "value": 3929.8,
+      "time": "2026-12-25T02:10+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": false
     },
     "a_turnover": {
-      "value": 45947627.0,
-      "time": "2026-12-25T02:09+00:00",
+      "value": 46687598.0,
+      "time": "2026-12-25T02:10+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -186,13 +186,13 @@
     },
     "eurchf": {
       "value": 0.9228,
-      "time": "2026-12-25T02:09+00:00",
+      "time": "2026-12-25T02:10+00:00",
       "date": "2026-12-25",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.884003,
-      "time": "2026-12-25T02:09+00:00",
+      "value": 161.878006,
+      "time": "2026-12-25T02:10+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
