@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "time": "12-25 14:58",
+ "time": "12-25 14:59",
  "session": "盘中",
  "temperature": 12.7,
  "label": "冰点",
@@ -14,11 +14,11 @@
  "net_limit": -113,
  "up_share": 0.1451,
  "amount": 12082.8,
- "amount_full_day": 12180.9,
- "amount_ratio": 0.7836,
+ "amount_full_day": 12116.4,
+ "amount_ratio": 0.7797,
  "above_ma20": 0.2319,
  "median_ret": -0.0315,
  "stocks": 5216,
- "last_quote": "14:58:04",
+ "last_quote": "14:59:20",
  "signal_date": "2026-12-24"
 }
