@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T06:26+00:00",
+  "as_of": "2026-12-25T06:27+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 46.4,
+      "score": 46.6,
       "band": "中性",
       "date": "2026-12-25",
       "official": 43.5,
       "official_date": "2026-12-24",
-      "change": 2.9,
+      "change": 3.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,7 +113,7 @@
   },
   "quotes": {
     "n225": {
-      "value": 60280.85,
+      "value": 60279.35,
       "time": "2026-12-25T06:25+00:00",
       "date": "2026-12-25",
       "fresh": true
@@ -125,8 +125,8 @@
       "fresh": false
     },
     "csi300": {
-      "value": 3906.11,
-      "time": "2026-12-25T06:26+00:00",
+      "value": 3909.48,
+      "time": "2026-12-25T06:27+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": false
     },
     "a_turnover": {
-      "value": 105661676.0,
-      "time": "2026-12-25T06:26+00:00",
+      "value": 106074306.0,
+      "time": "2026-12-25T06:27+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -191,14 +191,14 @@
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.931,
-      "time": "2026-12-25T06:25+00:00",
+      "value": 161.960007,
+      "time": "2026-12-25T06:27+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
     "topix": {
       "value": 411.200012,
-      "time": "2026-12-25T06:11+00:00",
+      "time": "2026-12-25T06:12+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
