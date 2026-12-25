@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-25T01:09+00:00",
+  "as_of": "2026-12-25T01:11+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 48.6,
+      "score": 49.1,
       "band": "中性",
       "date": "2026-12-25",
       "official": 48.4,
       "official_date": "2026-12-24",
-      "change": 0.2,
+      "change": 0.7,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "short_bottom",
@@ -76,13 +76,13 @@
     },
     "cn": {
       "name": "A股",
-      "fresh": false,
-      "score": 43.3,
+      "fresh": true,
+      "score": 47.1,
       "band": "中性",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "official": 43.3,
       "official_date": "2026-12-24",
-      "change": 0.0,
+      "change": 3.8,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -90,7 +90,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "已收盘"
     },
     "hk": {
       "name": "港股",
@@ -113,8 +113,8 @@
   },
   "quotes": {
     "n225": {
-      "value": 60470.97,
-      "time": "2026-12-25T01:09+00:00",
+      "value": 60441.43,
+      "time": "2026-12-25T01:10+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -125,10 +125,10 @@
       "fresh": false
     },
     "csi300": {
-      "value": 3929.5,
-      "time": "2026-12-24T08:14+00:00",
-      "date": "2026-12-24",
-      "fresh": false
+      "value": 3929.41,
+      "time": "2026-12-25T01:10+00:00",
+      "date": "2026-12-25",
+      "fresh": true
     },
     "hsi": {
       "value": 22697.41,
@@ -143,9 +143,9 @@
       "fresh": false
     },
     "a_turnover": {
-      "value": 119827031.0,
-      "time": "2026-12-24T08:14+00:00",
-      "date": "2026-12-24",
+      "value": 0.0,
+      "time": "2026-12-25T01:10+00:00",
+      "date": "2026-12-25",
       "fresh": false
     },
     "spx": {
@@ -186,13 +186,13 @@
     },
     "eurchf": {
       "value": 0.9222,
-      "time": "2026-12-25T01:09+00:00",
+      "time": "2026-12-25T01:10+00:00",
       "date": "2026-12-25",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.895996,
-      "time": "2026-12-25T01:09+00:00",
+      "value": 161.903,
+      "time": "2026-12-25T01:10+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -216,6 +216,7 @@
     }
   },
   "fresh": [
+    "csi300",
     "n225",
     "topix",
     "usdjpy"
