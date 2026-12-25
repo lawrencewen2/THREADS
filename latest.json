@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-25T05:55+00:00",
+  "as_of": "2026-12-25T05:57+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 48.9,
+      "score": 49.0,
       "band": "中性",
       "date": "2026-12-25",
       "official": 48.4,
       "official_date": "2026-12-24",
-      "change": 0.5,
+      "change": 0.6,
       "signal": "short_bottom",
       "signal_text": "短期触底（仅供参考）",
       "official_signal": "short_bottom",
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 46.3,
+      "score": 46.6,
       "band": "中性",
       "date": "2026-12-25",
       "official": 43.5,
       "official_date": "2026-12-24",
-      "change": 2.8,
+      "change": 3.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,8 +113,8 @@
   },
   "quotes": {
     "n225": {
-      "value": 60240.52,
-      "time": "2026-12-25T05:55+00:00",
+      "value": 60251.48,
+      "time": "2026-12-25T05:56+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -125,8 +125,8 @@
       "fresh": false
     },
     "csi300": {
-      "value": 3903.23,
-      "time": "2026-12-25T05:55+00:00",
+      "value": 3910.01,
+      "time": "2026-12-25T05:56+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": false
     },
     "a_turnover": {
-      "value": 96788521.0,
-      "time": "2026-12-25T05:55+00:00",
+      "value": 97458620.0,
+      "time": "2026-12-25T05:56+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
@@ -185,20 +185,20 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92319,
-      "time": "2026-12-25T05:54+00:00",
+      "value": 0.92326,
+      "time": "2026-12-25T05:56+00:00",
       "date": "2026-12-25",
       "fresh": false
     },
     "usdjpy": {
-      "value": 161.936005,
-      "time": "2026-12-25T05:55+00:00",
+      "value": 161.949005,
+      "time": "2026-12-25T05:56+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
     "topix": {
       "value": 411.299988,
-      "time": "2026-12-25T05:39+00:00",
+      "time": "2026-12-25T05:41+00:00",
       "date": "2026-12-25",
       "fresh": true
     },
