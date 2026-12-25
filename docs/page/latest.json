@@ -30,18 +30,18 @@
   "key": "jp",
   "name": "日本",
   "date": "2026-12-24",
-  "score": 24.5,
+  "score": 24.3,
   "band": "恐慌",
-  "change_5d": 11.5,
+  "change_5d": 11.3,
   "signal": "正常"
  },
  {
   "key": "cn",
   "name": "A股",
   "date": "2026-12-24",
-  "score": 43.3,
+  "score": 43.5,
   "band": "中性",
-  "change_5d": 3.6,
+  "change_5d": 3.8,
   "signal": "正常"
  },
  {
