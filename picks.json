@@ -14,7 +14,7 @@
   "from_entry": null,
   "to_stop": -13.27,
   "to_take": 8.88,
-  "time": "12-28 09:21",
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -32,7 +32,7 @@
   "from_entry": null,
   "to_stop": -14.66,
   "to_take": 22.07,
-  "time": "12-28 09:21",
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -50,7 +50,7 @@
   "from_entry": null,
   "to_stop": -14.1,
   "to_take": 9.4,
-  "time": "12-28 09:21",
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -68,7 +68,7 @@
   "from_entry": null,
   "to_stop": -7.99,
   "to_take": 6.16,
-  "time": "12-28 09:21",
+  "time": "12-28 09:22",
   "status": "正常"
  },
  {
@@ -86,7 +86,7 @@
   "from_entry": null,
   "to_stop": -6.48,
   "to_take": 10.47,
-  "time": "12-28 09:21",
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -104,7 +104,7 @@
   "from_entry": null,
   "to_stop": -11.23,
   "to_take": 8.61,
-  "time": "12-28 09:21",
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -117,12 +117,12 @@
   "stop": 17.5,
   "take": 21.42,
   "ref": true,
-  "price": 19.5,
-  "pct": -1.76,
+  "price": 19.51,
+  "pct": -1.71,
   "from_entry": null,
-  "to_stop": -10.26,
-  "to_take": 9.85,
-  "time": "12-28 09:21",
+  "to_stop": -10.3,
+  "to_take": 9.79,
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -135,12 +135,12 @@
   "stop": 465.2,
   "take": 676.54,
   "ref": true,
-  "price": 577.6,
-  "pct": -2.43,
+  "price": 578.0,
+  "pct": -2.36,
   "from_entry": null,
-  "to_stop": -19.46,
-  "to_take": 17.13,
-  "time": "12-28 09:21",
+  "to_stop": -19.52,
+  "to_take": 17.05,
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -153,12 +153,12 @@
   "stop": 32.68,
   "take": 45.03,
   "ref": true,
-  "price": 40.49,
-  "pct": 1.0,
+  "price": 40.33,
+  "pct": 0.6,
   "from_entry": null,
-  "to_stop": -19.29,
-  "to_take": 11.21,
-  "time": "12-28 09:21",
+  "to_stop": -18.97,
+  "to_take": 11.65,
+  "time": "12-28 09:23",
   "status": "正常"
  },
  {
@@ -176,7 +176,7 @@
   "from_entry": null,
   "to_stop": -7.96,
   "to_take": 5.1,
-  "time": "12-28 09:21",
+  "time": "12-28 09:23",
   "status": "正常"
  }
 ]
