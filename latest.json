@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T02:28+00:00",
+  "as_of": "2026-12-29T02:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -72,17 +72,17 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "午休"
     },
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 47.6,
+      "score": 47.7,
       "band": "中性",
       "date": "2026-12-29",
       "official": 46.6,
       "official_date": "2026-12-28",
-      "change": 1.0,
+      "change": 1.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -95,12 +95,12 @@
     "hk": {
       "name": "港股",
       "fresh": true,
-      "score": 58.4,
+      "score": 58.5,
       "band": "中性",
       "date": "2026-12-29",
       "official": 58.4,
       "official_date": "2026-12-28",
-      "change": 0.0,
+      "change": 0.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -113,38 +113,38 @@
   },
   "quotes": {
     "n225": {
-      "value": 60583.4,
-      "time": "2026-12-29T02:28+00:00",
+      "value": 60561.7,
+      "time": "2026-12-29T02:29+00:00",
       "date": "2026-12-29",
       "fresh": true
     },
     "gold": {
-      "value": 3619.99,
-      "time": "2026-12-29T02:28+00:00",
+      "value": 3618.156,
+      "time": "2026-12-29T02:30+00:00",
       "date": "2026-12-29",
       "fresh": false
     },
     "csi300": {
-      "value": 3907.6,
-      "time": "2026-12-29T02:28+00:00",
+      "value": 3909.91,
+      "time": "2026-12-29T02:30+00:00",
       "date": "2026-12-29",
       "fresh": true
     },
     "hsi": {
-      "value": 22615.56,
-      "time": "2026-12-29T02:28+00:00",
+      "value": 22619.94,
+      "time": "2026-12-29T02:30+00:00",
       "date": "2026-12-29",
       "fresh": true
     },
     "hstech": {
-      "value": 3.478,
-      "time": "2026-12-29T02:28+00:00",
+      "value": 3.48,
+      "time": "2026-12-29T02:30+00:00",
       "date": "2026-12-29",
       "fresh": true
     },
     "a_turnover": {
-      "value": 48792730.0,
-      "time": "2026-12-29T02:28+00:00",
+      "value": 49740130.0,
+      "time": "2026-12-29T02:30+00:00",
       "date": "2026-12-29",
       "fresh": true
     },
