@@ -4,36 +4,36 @@
   "name": "全球",
   "fresh": true,
   "date": "2026-12-29",
-  "score": 51.0,
-  "change": 0.9,
+  "score": 50.9,
+  "change": 0.8,
   "band": "中性",
   "signal": "恐慌解除（可能触底，仅供参考）",
   "session": "盘中",
-  "time": "12-30 00:01"
+  "time": "12-30 00:02"
  },
  {
   "key": "us",
   "name": "美国",
   "fresh": true,
   "date": "2026-12-29",
-  "score": 51.4,
-  "change": -0.1,
+  "score": 51.3,
+  "change": -0.2,
   "band": "中性",
   "signal": "恐慌解除（可能触底，仅供参考）",
   "session": "盘中",
-  "time": "12-30 00:01"
+  "time": "12-30 00:02"
  },
  {
   "key": "eu",
   "name": "欧洲",
   "fresh": true,
   "date": "2026-12-29",
-  "score": 53.7,
-  "change": 4.2,
+  "score": 53.6,
+  "change": 4.1,
   "band": "中性",
   "signal": "恐慌解除（可能触底，仅供参考）",
   "session": "盘中",
-  "time": "12-30 00:01"
+  "time": "12-30 00:02"
  },
  {
   "key": "jp",
@@ -45,7 +45,7 @@
   "band": "恐慌",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-30 00:01"
+  "time": "12-30 00:02"
  },
  {
   "key": "cn",
@@ -57,7 +57,7 @@
   "band": "中性",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-30 00:01"
+  "time": "12-30 00:02"
  },
  {
   "key": "hk",
@@ -69,6 +69,6 @@
   "band": "中性",
   "signal": "正常",
   "session": "已收盘",
-  "time": "12-30 00:01"
+  "time": "12-30 00:02"
  }
 ]
