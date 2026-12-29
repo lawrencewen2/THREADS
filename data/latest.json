@@ -4,9 +4,9 @@
   "regions": {
     "global": {
       "name": "全球",
-      "score": 50.5,
+      "score": 50.1,
       "band": "中性",
-      "change_5d": 12.2,
+      "change_5d": 11.8,
       "risk_off": false,
       "signal": "bottom"
     },
@@ -20,25 +20,25 @@
     },
     "eu": {
       "name": "欧洲",
-      "score": 49.4,
+      "score": 49.5,
       "band": "中性",
-      "change_5d": 17.6,
+      "change_5d": 17.7,
       "risk_off": false,
       "signal": "normal"
     },
     "jp": {
       "name": "日本",
-      "score": 26.8,
+      "score": 26.5,
       "band": "恐慌",
-      "change_5d": 6.5,
+      "change_5d": 6.2,
       "risk_off": false,
       "signal": "normal"
     },
     "cn": {
       "name": "A股",
-      "score": 46.6,
+      "score": 44.2,
       "band": "中性",
-      "change_5d": 0.6,
+      "change_5d": -1.8,
       "risk_off": false,
       "signal": "normal"
     },
@@ -100,7 +100,7 @@
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 77.7
+      "score": 78.5
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
@@ -110,7 +110,7 @@
     "jp_rvol": {
       "name": "日经225 20日实际波动率",
       "region": "jp",
-      "score": 23.1
+      "score": 23.0
     },
     "jp_dd": {
       "name": "日经225 回撤",
@@ -120,17 +120,17 @@
     "jp_ma": {
       "name": "日经225 低于125日均线幅度",
       "region": "jp",
-      "score": 6.0
+      "score": 5.9
     },
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 70.6
+      "score": 65.5
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
       "region": "jp",
-      "score": 66.7
+      "score": 65.6
     },
     "jp_breadth": {
       "name": "TOPIX 回撤（全市场）",
@@ -160,7 +160,7 @@
     "cn_margin": {
       "name": "沪市融资余额下降",
       "region": "cn",
-      "score": 79.4
+      "score": 47.5
     },
     "cn_crash": {
       "name": "沪深300 10日急跌",
