@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
-      "score": 51.0,
+      "score": 49.9,
       "band": "中性",
-      "change_5d": 10.6,
+      "change_5d": 5.7,
       "risk_off": false,
       "signal": "bottom"
     },
     "us": {
       "name": "美国",
-      "score": 51.7,
+      "score": 47.7,
       "band": "中性",
-      "change_5d": 15.5,
+      "change_5d": 5.4,
       "risk_off": false,
       "signal": "bottom"
     },
     "eu": {
       "name": "欧洲",
-      "score": 53.5,
+      "score": 55.2,
       "band": "中性",
-      "change_5d": 18.1,
+      "change_5d": 14.6,
       "risk_off": false,
       "signal": "bottom"
     },
     "jp": {
       "name": "日本",
-      "score": 28.8,
+      "score": 30.4,
       "band": "恐慌",
-      "change_5d": 6.0,
+      "change_5d": 7.1,
       "risk_off": false,
       "signal": "normal"
     },
     "cn": {
       "name": "A股",
-      "score": 43.5,
+      "score": 44.4,
       "band": "中性",
-      "change_5d": -1.3,
+      "change_5d": 0.1,
       "risk_off": false,
       "signal": "normal"
     },
     "hk": {
       "name": "港股",
-      "score": 57.2,
+      "score": 59.6,
       "band": "中性",
-      "change_5d": 3.6,
+      "change_5d": 2.4,
       "risk_off": false,
       "signal": "normal"
     }
@@ -55,32 +55,32 @@
     "us_vix": {
       "name": "VIX",
       "region": "us",
-      "score": 72.5
+      "score": 59.0
     },
     "us_term": {
       "name": "VIX/VIX3M 期限结构",
       "region": "us",
-      "score": 81.2
+      "score": 56.6
     },
     "us_rvol": {
       "name": "标普500 20日实际波动率",
       "region": "us",
-      "score": 20.4
+      "score": 20.2
     },
     "us_dd": {
       "name": "标普500 距52周高点回撤",
       "region": "us",
-      "score": 33.8
+      "score": 30.5
     },
     "us_credit": {
       "name": "高收益债相对国债回撤（HYG/IEF）",
       "region": "us",
-      "score": 28.3
+      "score": 23.1
     },
     "us_crash": {
       "name": "标普500 10日急跌",
       "region": "us",
-      "score": 96.9
+      "score": 97.7
     },
     "eu_rvol": {
       "name": "欧洲斯托克50 20日实际波动率",
@@ -90,67 +90,67 @@
     "eu_dd": {
       "name": "欧洲斯托克50 回撤",
       "region": "eu",
-      "score": 44.6
+      "score": 46.6
     },
     "eu_ma": {
       "name": "欧洲斯托克50 低于125日均线幅度",
       "region": "eu",
-      "score": 36.3
+      "score": 38.2
     },
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 81.1
+      "score": 67.9
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
       "region": "eu",
-      "score": 85.7
+      "score": 87.4
     },
     "jp_rvol": {
       "name": "日经225 20日实际波动率",
       "region": "jp",
-      "score": 22.2
+      "score": 22.4
     },
     "jp_dd": {
       "name": "日经225 回撤",
       "region": "jp",
-      "score": 4.7
+      "score": 5.0
     },
     "jp_ma": {
       "name": "日经225 低于125日均线幅度",
       "region": "jp",
-      "score": 8.8
+      "score": 10.1
     },
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 67.9
+      "score": 66.2
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
       "region": "jp",
-      "score": 83.2
+      "score": 86.7
     },
     "jp_breadth": {
       "name": "TOPIX 回撤（全市场）",
       "region": "jp",
-      "score": 40.8
+      "score": 43.3
     },
     "cn_qvix": {
       "name": "50ETF 期权波动率 QVIX",
       "region": "cn",
-      "score": 99.9
+      "score": 99.7
     },
     "cn_rvol": {
       "name": "沪深300 20日实际波动率",
       "region": "cn",
-      "score": 98.5
+      "score": 96.5
     },
     "cn_dd": {
       "name": "沪深300 回撤",
       "region": "cn",
-      "score": 8.1
+      "score": 10.4
     },
     "cn_turnover": {
       "name": "两市成交量萎缩",
@@ -165,47 +165,47 @@
     "cn_crash": {
       "name": "沪深300 10日急跌",
       "region": "cn",
-      "score": 27.9
+      "score": 40.2
     },
     "hk_rvol": {
       "name": "恒指 20日实际波动率",
       "region": "hk",
-      "score": 98.7
+      "score": 98.2
     },
     "hk_dd": {
       "name": "恒指 回撤",
       "region": "hk",
-      "score": 35.0
+      "score": 36.9
     },
     "hk_ma": {
       "name": "恒指 低于125日均线幅度",
       "region": "hk",
-      "score": 21.5
+      "score": 26.7
     },
     "hk_tech": {
       "name": "恒生科技跑输恒指",
       "region": "hk",
-      "score": 34.0
+      "score": 49.4
     },
     "hk_crash": {
       "name": "恒指 10日急跌",
       "region": "hk",
-      "score": 60.5
+      "score": 74.4
     },
     "gl_move": {
       "name": "MOVE 美债波动率",
       "region": "global",
-      "score": 70.3
+      "score": 70.7
     },
     "gl_gold": {
       "name": "黄金跑赢股票",
       "region": "global",
-      "score": 74.0
+      "score": 61.7
     },
     "gl_bond": {
       "name": "美债收益率急跌（避险买盘）",
       "region": "global",
-      "score": 64.4
+      "score": 41.9
     }
   },
   "status": {
