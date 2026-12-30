@@ -4,9 +4,9 @@
   "regions": {
     "global": {
       "name": "全球",
-      "score": 51.1,
+      "score": 51.0,
       "band": "中性",
-      "change_5d": 10.7,
+      "change_5d": 10.6,
       "risk_off": false,
       "signal": "bottom"
     },
@@ -20,9 +20,9 @@
     },
     "eu": {
       "name": "欧洲",
-      "score": 53.4,
+      "score": 53.5,
       "band": "中性",
-      "change_5d": 18.0,
+      "change_5d": 18.1,
       "risk_off": false,
       "signal": "bottom"
     },
@@ -36,17 +36,17 @@
     },
     "cn": {
       "name": "A股",
-      "score": 44.2,
+      "score": 43.5,
       "band": "中性",
-      "change_5d": -0.6,
+      "change_5d": -1.3,
       "risk_off": false,
       "signal": "normal"
     },
     "hk": {
       "name": "港股",
-      "score": 57.3,
+      "score": 57.2,
       "band": "中性",
-      "change_5d": 3.7,
+      "change_5d": 3.6,
       "risk_off": false,
       "signal": "normal"
     }
@@ -100,7 +100,7 @@
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 79.4
+      "score": 81.1
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
@@ -110,27 +110,27 @@
     "jp_rvol": {
       "name": "日经225 20日实际波动率",
       "region": "jp",
-      "score": 22.3
+      "score": 22.2
     },
     "jp_dd": {
       "name": "日经225 回撤",
       "region": "jp",
-      "score": 4.6
+      "score": 4.7
     },
     "jp_ma": {
       "name": "日经225 低于125日均线幅度",
       "region": "jp",
-      "score": 8.7
+      "score": 8.8
     },
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 68.8
+      "score": 67.9
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
       "region": "jp",
-      "score": 82.6
+      "score": 83.2
     },
     "jp_breadth": {
       "name": "TOPIX 回撤（全市场）",
@@ -160,7 +160,7 @@
     "cn_margin": {
       "name": "沪市融资余额下降",
       "region": "cn",
-      "score": 47.5
+      "score": 37.7
     },
     "cn_crash": {
       "name": "沪深300 10日急跌",
@@ -185,7 +185,7 @@
     "hk_tech": {
       "name": "恒生科技跑输恒指",
       "region": "hk",
-      "score": 35.2
+      "score": 34.0
     },
     "hk_crash": {
       "name": "恒指 10日急跌",
