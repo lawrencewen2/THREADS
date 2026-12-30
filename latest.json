@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-30T13:04+00:00",
+  "as_of": "2026-12-30T13:05+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 51.8,
+      "score": 51.7,
       "band": "中性",
       "date": "2026-12-30",
       "official": 51.0,
       "official_date": "2026-12-29",
-      "change": 0.8,
+      "change": 0.7,
       "signal": "bottom",
       "signal_text": "恐慌解除（可能触底，仅供参考）",
       "official_signal": "bottom",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 55.5,
+      "score": 55.4,
       "band": "中性",
       "date": "2026-12-30",
       "official": 53.5,
       "official_date": "2026-12-29",
-      "change": 2.0,
+      "change": 1.9,
       "signal": "bottom",
       "signal_text": "恐慌解除（可能触底，仅供参考）",
       "official_signal": "bottom",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3537.57,
-      "time": "2026-12-30T13:04+00:00",
+      "value": 3535.51,
+      "time": "2026-12-30T13:05+00:00",
       "date": "2026-12-30",
       "fresh": false
     },
@@ -156,7 +156,7 @@
     },
     "vix": {
       "value": 15.54,
-      "time": "2026-12-30T12:49+00:00",
+      "time": "2026-12-30T12:50+00:00",
       "date": "2026-12-30",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6308.649902,
-      "time": "2026-12-30T12:49+00:00",
+      "value": 6307.879883,
+      "time": "2026-12-30T12:50+00:00",
       "date": "2026-12-30",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92121,
-      "time": "2026-12-30T13:04+00:00",
+      "value": 0.92113,
+      "time": "2026-12-30T13:05+00:00",
       "date": "2026-12-30",
       "fresh": true
     },
     "usdjpy": {
-      "value": 162.505997,
-      "time": "2026-12-30T13:04+00:00",
+      "value": 162.518997,
+      "time": "2026-12-30T13:05+00:00",
       "date": "2026-12-30",
       "fresh": true
     },
