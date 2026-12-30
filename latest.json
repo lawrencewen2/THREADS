@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-30T11:55+00:00",
+  "as_of": "2026-12-30T11:56+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 51.7,
+      "score": 51.8,
       "band": "中性",
       "date": "2026-12-30",
       "official": 51.0,
       "official_date": "2026-12-29",
-      "change": 0.7,
+      "change": 0.8,
       "signal": "bottom",
       "signal_text": "恐慌解除（可能触底，仅供参考）",
       "official_signal": "bottom",
@@ -41,12 +41,12 @@
     "eu": {
       "name": "欧洲",
       "fresh": true,
-      "score": 55.4,
+      "score": 55.5,
       "band": "中性",
       "date": "2026-12-30",
       "official": 53.5,
       "official_date": "2026-12-29",
-      "change": 1.9,
+      "change": 2.0,
       "signal": "bottom",
       "signal_text": "恐慌解除（可能触底，仅供参考）",
       "official_signal": "bottom",
@@ -119,8 +119,8 @@
       "fresh": true
     },
     "gold": {
-      "value": 3547.69,
-      "time": "2026-12-30T11:55+00:00",
+      "value": 3545.532,
+      "time": "2026-12-30T11:56+00:00",
       "date": "2026-12-30",
       "fresh": false
     },
@@ -155,8 +155,8 @@
       "fresh": false
     },
     "vix": {
-      "value": 15.67,
-      "time": "2026-12-30T11:40+00:00",
+      "value": 15.66,
+      "time": "2026-12-30T11:41+00:00",
       "date": "2026-12-30",
       "fresh": false
     },
@@ -179,20 +179,20 @@
       "fresh": false
     },
     "sx5e": {
-      "value": 6309.759766,
-      "time": "2026-12-30T11:40+00:00",
+      "value": 6310.709961,
+      "time": "2026-12-30T11:41+00:00",
       "date": "2026-12-30",
       "fresh": true
     },
     "eurchf": {
-      "value": 0.92095,
-      "time": "2026-12-30T11:55+00:00",
+      "value": 0.92105,
+      "time": "2026-12-30T11:56+00:00",
       "date": "2026-12-30",
       "fresh": true
     },
     "usdjpy": {
-      "value": 162.466003,
-      "time": "2026-12-30T11:55+00:00",
+      "value": 162.477997,
+      "time": "2026-12-30T11:56+00:00",
       "date": "2026-12-30",
       "fresh": true
     },
