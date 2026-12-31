@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T06:59+00:00",
+  "as_of": "2026-12-31T07:01+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 45.3,
+      "score": 45.2,
       "band": "中性",
       "date": "2026-12-31",
       "official": 43.6,
       "official_date": "2026-12-30",
-      "change": 1.7,
+      "change": 1.6,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -90,7 +90,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "已收盘"
     },
     "hk": {
       "name": "港股",
@@ -119,20 +119,20 @@
       "fresh": false
     },
     "gold": {
-      "value": 3582.0,
-      "time": "2026-12-31T06:59+00:00",
+      "value": 3583.613,
+      "time": "2026-12-31T07:01+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "csi300": {
-      "value": 3986.03,
-      "time": "2026-12-31T06:59+00:00",
+      "value": 3985.8,
+      "time": "2026-12-31T07:01+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "hsi": {
       "value": 22773.48,
-      "time": "2026-12-31T06:59+00:00",
+      "time": "2026-12-31T07:00+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": true
     },
     "a_turnover": {
-      "value": 129371410.0,
-      "time": "2026-12-31T06:59+00:00",
+      "value": 130458103.0,
+      "time": "2026-12-31T07:01+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92145,
-      "time": "2026-12-31T06:59+00:00",
+      "value": 0.92149,
+      "time": "2026-12-31T07:01+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "usdjpy": {
-      "value": 162.436005,
-      "time": "2026-12-31T06:59+00:00",
+      "value": 162.432999,
+      "time": "2026-12-31T07:01+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
