@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T00:59+00:00",
+  "as_of": "2026-12-31T01:00+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -95,12 +95,12 @@
     "hk": {
       "name": "港股",
       "fresh": true,
-      "score": 61.9,
+      "score": 61.7,
       "band": "贪婪",
       "date": "2026-12-31",
       "official": 59.6,
       "official_date": "2026-12-30",
-      "change": 2.3,
+      "change": 2.1,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,8 +119,8 @@
       "fresh": false
     },
     "gold": {
-      "value": 3530.564,
-      "time": "2026-12-31T00:59+00:00",
+      "value": 3525.475,
+      "time": "2026-12-31T01:00+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
@@ -137,7 +137,7 @@
       "fresh": true
     },
     "hstech": {
-      "value": 3.46,
+      "value": 3.452,
       "time": "2026-12-31T01:00+00:00",
       "date": "2026-12-31",
       "fresh": true
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92081,
-      "time": "2026-12-31T00:59+00:00",
+      "value": 0.92093,
+      "time": "2026-12-31T01:00+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "usdjpy": {
-      "value": 162.287994,
-      "time": "2026-12-31T00:59+00:00",
+      "value": 162.307007,
+      "time": "2026-12-31T01:00+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
