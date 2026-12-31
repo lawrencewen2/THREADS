@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-31T01:24+00:00",
+  "as_of": "2026-12-31T01:25+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
       "name": "全球",
       "fresh": true,
-      "score": 50.1,
+      "score": 50.0,
       "band": "中性",
       "date": "2026-12-31",
       "official": 49.9,
       "official_date": "2026-12-30",
-      "change": 0.2,
+      "change": 0.1,
       "signal": "bottom",
       "signal_text": "恐慌解除（可能触底，仅供参考）",
       "official_signal": "bottom",
@@ -77,12 +77,12 @@
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 45.0,
+      "score": 44.7,
       "band": "中性",
       "date": "2026-12-31",
       "official": 44.4,
       "official_date": "2026-12-30",
-      "change": 0.6,
+      "change": 0.3,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,20 +119,20 @@
       "fresh": false
     },
     "gold": {
-      "value": 3534.116,
-      "time": "2026-12-31T01:23+00:00",
+      "value": 3536.942,
+      "time": "2026-12-31T01:25+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "csi300": {
-      "value": 3950.52,
-      "time": "2026-12-31T01:24+00:00",
+      "value": 3944.17,
+      "time": "2026-12-31T01:25+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "hsi": {
       "value": 22573.67,
-      "time": "2026-12-31T01:24+00:00",
+      "time": "2026-12-31T01:25+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
@@ -143,8 +143,8 @@
       "fresh": true
     },
     "a_turnover": {
-      "value": 0.0,
-      "time": "2026-12-31T01:24+00:00",
+      "value": 893453.0,
+      "time": "2026-12-31T01:25+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92092,
-      "time": "2026-12-31T01:24+00:00",
+      "value": 0.92094,
+      "time": "2026-12-31T01:25+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "usdjpy": {
-      "value": 162.240005,
-      "time": "2026-12-31T01:24+00:00",
+      "value": 162.274002,
+      "time": "2026-12-31T01:25+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
