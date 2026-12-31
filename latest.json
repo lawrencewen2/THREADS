@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T02:28+00:00",
+  "as_of": "2026-12-31T02:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -72,17 +72,17 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "午休"
     },
     "cn": {
       "name": "A股",
       "fresh": true,
-      "score": 44.9,
+      "score": 45.0,
       "band": "中性",
       "date": "2026-12-31",
       "official": 44.4,
       "official_date": "2026-12-30",
-      "change": 0.5,
+      "change": 0.6,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,32 +119,32 @@
       "fresh": false
     },
     "gold": {
-      "value": 3548.207,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 3548.14,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "csi300": {
-      "value": 3947.89,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 3949.34,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "hsi": {
-      "value": 22602.77,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 22615.13,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "hstech": {
-      "value": 3.444,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 3.442,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "a_turnover": {
-      "value": 51306725.0,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 51810710.0,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.92083,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 0.92084,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "usdjpy": {
-      "value": 162.360992,
-      "time": "2026-12-31T02:28+00:00",
+      "value": 162.367996,
+      "time": "2026-12-31T02:30+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
