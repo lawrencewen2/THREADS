@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T01:59+00:00",
+  "as_of": "2026-12-31T02:00+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -95,12 +95,12 @@
     "hk": {
       "name": "港股",
       "fresh": true,
-      "score": 61.2,
+      "score": 61.1,
       "band": "贪婪",
       "date": "2026-12-31",
       "official": 59.6,
       "official_date": "2026-12-30",
-      "change": 1.6,
+      "change": 1.5,
       "signal": "normal",
       "signal_text": "正常",
       "official_signal": "normal",
@@ -119,34 +119,34 @@
       "fresh": false
     },
     "gold": {
-      "value": 3540.38,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 3540.982,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "csi300": {
-      "value": 3949.03,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 3948.33,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "hsi": {
-      "value": 22628.38,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 22614.0,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "hstech": {
-      "value": 3.442,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 3.438,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
       "fresh": true
     },
     "a_turnover": {
-      "value": 33971595.0,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 34798762.0,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
-      "fresh": false
+      "fresh": true
     },
     "spx": {
       "value": 7331.52002,
@@ -185,14 +185,14 @@
       "fresh": false
     },
     "eurchf": {
-      "value": 0.921,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 0.92111,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
     "usdjpy": {
-      "value": 162.337006,
-      "time": "2026-12-31T01:58+00:00",
+      "value": 162.348007,
+      "time": "2026-12-31T02:00+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
@@ -216,6 +216,7 @@
     }
   },
   "fresh": [
+    "a_turnover",
     "csi300",
     "hsi",
     "hstech"
