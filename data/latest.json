@@ -20,17 +20,17 @@
     },
     "eu": {
       "name": "欧洲",
-      "score": 56.1,
+      "score": 56.0,
       "band": "中性",
-      "change_5d": 12.7,
+      "change_5d": 12.6,
       "risk_off": false,
       "signal": "bottom"
     },
     "jp": {
       "name": "日本",
-      "score": 31.0,
+      "score": 30.8,
       "band": "恐慌",
-      "change_5d": 6.6,
+      "change_5d": 6.4,
       "risk_off": false,
       "signal": "normal"
     },
@@ -100,7 +100,7 @@
     "eu_chf": {
       "name": "瑞郎避险升值",
       "region": "eu",
-      "score": 58.8
+      "score": 56.5
     },
     "eu_crash": {
       "name": "欧洲斯托克50 10日急跌",
@@ -125,7 +125,7 @@
     "jp_yen": {
       "name": "日元20日急升",
       "region": "jp",
-      "score": 58.6
+      "score": 53.7
     },
     "jp_crash": {
       "name": "日经225 10日急跌",
