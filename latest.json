@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T07:59+00:00",
+  "as_of": "2027-01-01T08:00+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -54,7 +54,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "盘中"
     },
     "jp": {
       "name": "日本",
@@ -108,7 +108,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "已收盘"
     }
   },
   "quotes": {
@@ -156,7 +156,7 @@
     },
     "vix": {
       "value": 17.68,
-      "time": "2026-12-31T21:14+00:00",
+      "time": "2026-12-31T21:10+00:00",
       "date": "2026-12-31",
       "fresh": false
     },
