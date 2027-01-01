@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T02:29+00:00",
+  "as_of": "2027-01-01T02:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -72,7 +72,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "午休"
     },
     "cn": {
       "name": "A股",
