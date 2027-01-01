@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T01:29+00:00",
+  "as_of": "2027-01-01T01:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -90,7 +90,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "盘中"
     },
     "hk": {
       "name": "港股",
@@ -108,7 +108,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "未开盘"
+      "session": "盘中"
     }
   },
   "quotes": {
