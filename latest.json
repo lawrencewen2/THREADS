@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T03:29+00:00",
+  "as_of": "2027-01-01T03:30+00:00",
   "method": "449a4455b86c",
   "regions": {
     "global": {
@@ -72,7 +72,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "午休"
+      "session": "盘中"
     },
     "cn": {
       "name": "A股",
@@ -90,7 +90,7 @@
         "short_bottom": false,
         "bottom": false
       },
-      "session": "盘中"
+      "session": "午休"
     },
     "hk": {
       "name": "港股",
@@ -186,7 +186,7 @@
     },
     "eurchf": {
       "value": 0.92142,
-      "time": "2027-01-01T03:27+00:00",
+      "time": "2027-01-01T03:29+00:00",
       "date": "2027-01-01",
       "fresh": false
     },
