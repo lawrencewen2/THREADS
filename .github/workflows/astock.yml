@@ -29,7 +29,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    # GitHub 的定时常推迟 3–5 小时：早上手动那次已出当天清单时，北京时间 15:00 前的定时运行直接跳过
+    # （2026-12 中午 baostock 业绩预告接口连续失败，跑了也只是多一个红色失败）
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.today.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          sparse-checkout: docs/astock
+      - id: today
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Asia/Shanghai date +%H)" -lt 15 ]; then
+            today=$(TZ=Asia/Shanghai date +%F)
+            made=$(python3 -c "import json;print(json.load(open('docs/astock/picks.json')).get('trade_date',''))" 2>/dev/null || true)
+            if [ "$made" = "$today" ]; then skip=true; echo "今天（$today）的清单已经出过，跳过这次定时运行"; fi
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
   screen:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
