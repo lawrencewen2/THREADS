@@ -1,0 +1,51 @@
+name: astock-probe
+
+# 临时：测试 GitHub Actions 上能连哪些 A股数据源（baostock 被拉黑后换数据源用），测完删掉
+on:
+  push:
+    branches: ["claude/astock-probe-*"]
+    paths: [".github/workflows/astock-probe.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests baostock exchange_calendars pandas
+      - shell: python
+        run: |
+          import requests, json, time
+          UA = {"User-Agent": "Mozilla/5.0"}
+          tests = {
+            "tencent_kline": ("https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600000,day,2025-12-20,2026-01-02,20,", {}),
+            "tencent_kline2": ("https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000001,day,2025-12-20,2026-01-02,20,", {}),
+            "tencent_quote": ("http://qt.gtimg.cn/q=sh600000,sz300750", {"Referer": "https://gu.qq.com/"}),
+            "sina_kline": ("https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600000&scale=240&ma=no&datalen=5", {}),
+            "em_forecast": ("https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_PUBLIC_OP_NEWPREDICT&columns=ALL&pageSize=3&pageNumber=1&sortColumns=NOTICE_DATE&sortTypes=-1", {}),
+            "em_kline": ("https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600000&fields1=f1&fields2=f51,f52,f53,f54,f55,f56,f57,f61&klt=101&fqt=0&beg=20251220&end=20260102", {}),
+            "em_clist": ("https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=3&fs=m:1+t:2&fields=f12,f14,f9,f23", {}),
+            "sina_perf": ("https://vip.stock.finance.sina.com.cn/q/go.php/vFinanceAnalyze/kind/performance/index.phtml?reportdate=2025&quarter=4&p=1", {}),
+            "szse_list": ("https://www.szse.cn/api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1110&TABKEY=tab1&PAGENO=1", {}),
+            "sse_list": ("https://query.sse.com.cn/sseQuery/commonQuery.do?sqlId=COMMON_SSE_CP_GPJCTPZ_GPLB_GP_L&isPagination=true&STOCK_TYPE=1&pageHelp.pageSize=3&pageHelp.pageNo=1", {"Referer": "https://www.sse.com.cn/"}),
+            "cninfo_yjyg": ("http://webapi.cninfo.com.cn/api/sysapi/p_sysapi1101?scode=600000", {}),
+          }
+          for name, (url, h) in tests.items():
+            try:
+              r = requests.get(url, headers={**UA, **h}, timeout=20)
+              body = r.content.decode("gbk" if "sina.com.cn" in url or "gtimg.cn/q" in url else "utf-8", errors="replace")
+              print(f"== {name}: HTTP {r.status_code} len {len(body)}\n{body[:700]}\n")
+            except Exception as e:
+              print(f"== {name}: ERROR {e}\n")
+          import baostock as bs
+          lg = bs.login(); print("== baostock login:", lg.error_code, lg.error_msg)
+          if lg.error_code == "0":
+            rs = bs.query_trade_dates(start_date="2026-12-25", end_date="2027-01-08"); print(rs.error_code, rs.error_msg)
+          import exchange_calendars as xc
+          c = xc.get_calendar("XSHG")
+          print("== XSHG sessions:", [str(d.date()) for d in c.sessions_in_range("2026-12-24", "2027-01-10")], "last", c.last_session)
