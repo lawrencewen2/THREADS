@@ -3,3 +3,4 @@ numpy>=1.26
 baostock>=0.8.9
 pytest>=8
 requests>=2.31
+exchange_calendars>=4.5
