@@ -19,6 +19,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from astock import alt_study, data, guards, ledger, live_sleeve, live_slots, realtime, screen  # noqa: E402
 
 
+def _dates(cal, today, trade_date_arg):
+    """交易日历 → (今天及以后的交易日, 清单日, 清单日前一个交易日)。"""
+    cal = sorted(pd.to_datetime(cal))
+    days = [d for d in cal if d >= today]
+    trade_date = pd.Timestamp(trade_date_arg) if trade_date_arg else days[0]
+    prev = [d for d in cal if d < trade_date][-1]
+    return days, trade_date, prev
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
@@ -34,37 +43,58 @@ def main():
         kline, basic = data.load_kline(), data.load_basic()
         trade_date = pd.Timestamp(args.trade_date) if args.trade_date else kline["date"].max() + pd.offsets.BDay()
     else:
-        with data.Session() as sess:
-            days = sess.trade_dates(today.strftime("%Y-%m-%d"), (today + pd.Timedelta(days=20)).strftime("%Y-%m-%d"))
-            trade_date = pd.Timestamp(args.trade_date) if args.trade_date else days[0]
-            prev = sess.trade_dates((trade_date - pd.Timedelta(days=20)).strftime("%Y-%m-%d"),
-                                    (trade_date - pd.Timedelta(days=1)).strftime("%Y-%m-%d"))[-1]
+        # 2027-01 起 baostock 只用来查交易日历和股票列表（几次请求）；行情改从腾讯拉（astock/realtime.py），
+        # 大批量从 baostock 拉日线从 2026-12 中起几分钟就被拉黑，12-29 到 12-31 的清单都没出
+        cal_start = (today - pd.Timedelta(days=40)).strftime("%Y-%m-%d")
+        cal_end = (today + pd.Timedelta(days=40)).strftime("%Y-%m-%d")
+        try:
+            with data.Session() as sess:
+                cal = sess.trade_dates(cal_start, cal_end)
+                data.save_trade_dates(cal)
+                days, trade_date, prev = _dates(cal, today, args.trade_date)
+                if not args.trade_date and trade_date != today:
+                    logging.info("today %s is not a trading day, skip", today.date())
+                    return
+                basic = data.update_basic(sess)
+        except data.BaostockBlocked as exc:
+            # 连登录都被拒：用上次存下的交易日历和股票列表
+            logging.warning("baostock unavailable (%s); using the saved calendar and stock list", exc)
+            cal, basic = data.load_trade_dates(), data.load_basic()
+            days, trade_date, prev = _dates(cal, today, args.trade_date)
             if not args.trade_date and trade_date != today:
                 logging.info("today %s is not a trading day, skip", today.date())
                 return
-            basic = data.update_basic(sess)
         codes = data.stock_codes(basic, listed_only=True)
         tracked_codes = set(log_df["code"]) if log_df is not None else set()
-        start = (today - pd.Timedelta(days=200)).strftime("%Y-%m-%d")
-        kline, failed = data.update_kline(sorted(set(codes) | tracked_codes), start=start)
-        data.update_kline(codes, start=start, kind="valuation")
+        all_codes = sorted(set(codes) | tracked_codes)
+        kline, valuation = data.load_kline(), data.load_valuation()
+        if kline is None:
+            raise RuntimeError("no price cache")
         now = pd.Timestamp.now(tz="Asia/Shanghai").tz_localize(None)
-        if (not args.trade_date and trade_date == today and now.hour * 60 + now.minute >= 15 * 60 + 5
-                and kline["date"].max() < today):
-            # 收盘后 baostock 要到 17:30 以后才有当天日线：先用腾讯实时行情拼出今天这一根，下一个交易日的清单马上能出
-            kline, _ = realtime.fill_today(codes, today, kline, data.load_valuation())
+        # 收盘后（15:05 以后）补到今天，出下一个交易日的清单；其余时候补到上一个交易日
+        after_close = not args.trade_date and trade_date == today and now.hour * 60 + now.minute >= 15 * 60 + 5
+        target = today if after_close else prev
+        missing = [d for d in cal if kline["date"].max() < d <= target]
+        if len(missing) > 1:
+            kline, valuation = realtime.fill_history(all_codes, missing[:-1], kline, valuation)
+        if missing:
+            try:
+                # 最近一个交易日用实时报价：收盘后到第二天开盘前，报价就是那天收盘的完整一根（含成交额、换手率）
+                kline, valuation = realtime.fill_today(all_codes, missing[-1], kline, valuation)
+            except RuntimeError as exc:
+                logging.warning("tencent quotes for %s not usable (%s); using daily history", missing[-1].date(), exc)
+                kline, valuation = realtime.fill_history(all_codes, missing[-1:], kline, valuation)
         if fm:
-            fc_start = (today - pd.Timedelta(days=screen.PANEL_DAYS + 60)).strftime("%Y-%m-%d")
-            _, fc_failed = data.update_forecast(codes, start=fc_start, merge=True)
-            if len(fc_failed) > 0.1 * len(codes):
-                raise RuntimeError(f"too many failed forecast codes: {len(fc_failed)}")
+            # 业绩预告暂时不更新，用缓存：baostock 要逐只查 5000 多次，正是被拉黑的原因，其他免费来源还没试通。
+            # 最新公告日离信号日超过 45 天时 guards 会把清单标红、不买新股
+            fc = data.load_forecast()
+            logging.info("earnings forecasts: using the cached copy (latest announcement %s)",
+                         None if fc is None or not len(fc) else pd.to_datetime(fc["pub"]).max().date())
         # 收盘后手动运行时最新一根 K 线就是今天，清单应给下一个交易日
         if kline["date"].max() >= trade_date and not args.trade_date:
             trade_date = days[1]
-        if len(failed) > 0.1 * len(codes):
-            raise RuntimeError(f"too many failed codes: {len(failed)}")
         if kline["date"].max() < prev:
-            raise RuntimeError(f"baostock has no bars for {prev.date()} yet")
+            raise RuntimeError(f"no bars for {prev.date()} yet")
         if os.environ.get("GITHUB_ACTIONS"):
             # 拉行情的这段时间里恐慌指数（07:30 的任务）多半已经更新，选股前取最新的 data/index.csv
             subprocess.run(["git", "pull", "--rebase", "--autostash"], check=False)

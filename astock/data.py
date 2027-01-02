@@ -115,6 +115,23 @@ def update_basic(sess):
     return df
 
 
+CALENDAR_FILE = config.DATA_DIR / "trade_dates.csv"
+
+
+def save_trade_dates(dates):
+    """存一份交易日历：baostock 连登录都被拒时每日选股还能用。"""
+    config.DATA_DIR.mkdir(parents=True, exist_ok=True)
+    old = load_trade_dates()
+    allv = sorted(set(pd.to_datetime(old)) | set(pd.to_datetime(dates)))
+    pd.DataFrame({"date": [d.strftime("%Y-%m-%d") for d in allv]}).to_csv(CALENDAR_FILE, index=False)
+
+
+def load_trade_dates():
+    if not CALENDAR_FILE.exists():
+        return []
+    return pd.to_datetime(pd.read_csv(CALENDAR_FILE)["date"]).tolist()
+
+
 def load_basic():
     return pd.read_csv(BASIC_FILE, dtype=str)
 
