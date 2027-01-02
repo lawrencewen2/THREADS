@@ -1,4 +1,4 @@
-"""A股每日开盘前选股：更新最近行情和业绩预告，写 docs/astock/picks.json 并跟踪历史清单。
+"""A股每日开盘前选股：更新最近行情和业绩预告（腾讯 + 东方财富，见 astock/sources.py），写 docs/astock/picks.json 并跟踪历史清单。
 
 有 astock/forecast_model.json 时用“业绩预期 + 涨停情绪开关”的 20 只持仓组合（2026-10-28 起）；
 没有时退回 astock/model.json 的单日清单。
@@ -16,7 +16,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from astock import alt_study, data, guards, ledger, live_sleeve, live_slots, realtime, screen  # noqa: E402
+from astock import alt_study, data, guards, ledger, live_sleeve, live_slots, screen, sources  # noqa: E402
 
 
 def main():
@@ -34,37 +34,30 @@ def main():
         kline, basic = data.load_kline(), data.load_basic()
         trade_date = pd.Timestamp(args.trade_date) if args.trade_date else kline["date"].max() + pd.offsets.BDay()
     else:
-        with data.Session() as sess:
-            days = sess.trade_dates(today.strftime("%Y-%m-%d"), (today + pd.Timedelta(days=20)).strftime("%Y-%m-%d"))
-            trade_date = pd.Timestamp(args.trade_date) if args.trade_date else days[0]
-            prev = sess.trade_dates((trade_date - pd.Timedelta(days=20)).strftime("%Y-%m-%d"),
-                                    (trade_date - pd.Timedelta(days=1)).strftime("%Y-%m-%d"))[-1]
-            if not args.trade_date and trade_date != today:
-                logging.info("today %s is not a trading day, skip", today.date())
-                return
-            basic = data.update_basic(sess)
+        # 2027-01 起不再用 baostock（GitHub Actions 被它拉黑）：日历离线、行情腾讯、业绩预告和股票列表东方财富（astock/sources.py）
+        days = sources.trade_dates(today, today + pd.Timedelta(days=20))
+        trade_date = pd.Timestamp(args.trade_date) if args.trade_date else days[0]
+        prev = sources.trade_dates(trade_date - pd.Timedelta(days=20), trade_date - pd.Timedelta(days=1))[-1]
+        if not args.trade_date and trade_date != today:
+            logging.info("today %s is not a trading day, skip", today.date())
+            return
+        if args.trade_date and trade_date not in days:
+            days = sources.trade_dates(trade_date, trade_date + pd.Timedelta(days=20))
+        basic = sources.update_basic()
         codes = data.stock_codes(basic, listed_only=True)
         tracked_codes = set(log_df["code"]) if log_df is not None else set()
         start = (today - pd.Timedelta(days=200)).strftime("%Y-%m-%d")
-        kline, failed = data.update_kline(sorted(set(codes) | tracked_codes), start=start)
-        data.update_kline(codes, start=start, kind="valuation")
-        now = pd.Timestamp.now(tz="Asia/Shanghai").tz_localize(None)
-        if (not args.trade_date and trade_date == today and now.hour * 60 + now.minute >= 15 * 60 + 5
-                and kline["date"].max() < today):
-            # 收盘后 baostock 要到 17:30 以后才有当天日线：先用腾讯实时行情拼出今天这一根，下一个交易日的清单马上能出
-            kline, _ = realtime.fill_today(codes, today, kline, data.load_valuation())
+        kline, _, failed = sources.update_kline(sorted(set(codes) | tracked_codes), start=start)
         if fm:
             fc_start = (today - pd.Timedelta(days=screen.PANEL_DAYS + 60)).strftime("%Y-%m-%d")
-            _, fc_failed = data.update_forecast(codes, start=fc_start, merge=True)
-            if len(fc_failed) > 0.1 * len(codes):
-                raise RuntimeError(f"too many failed forecast codes: {len(fc_failed)}")
+            sources.update_forecast(fc_start, merge=True)
         # 收盘后手动运行时最新一根 K 线就是今天，清单应给下一个交易日
         if kline["date"].max() >= trade_date and not args.trade_date:
             trade_date = days[1]
         if len(failed) > 0.1 * len(codes):
             raise RuntimeError(f"too many failed codes: {len(failed)}")
         if kline["date"].max() < prev:
-            raise RuntimeError(f"baostock has no bars for {prev.date()} yet")
+            raise RuntimeError(f"no bars for {prev.date()} yet")
         if os.environ.get("GITHUB_ACTIONS"):
             # 拉行情的这段时间里恐慌指数（07:30 的任务）多半已经更新，选股前取最新的 data/index.csv
             subprocess.run(["git", "pull", "--rebase", "--autostash"], check=False)
@@ -75,9 +68,9 @@ def main():
     if fm:
         forecast = data.load_forecast()
         if forecast is None:
-            # 分支上 --offline 检查流程时缓存里可能还没有业绩预告：补拉一次（Actions 上能连 baostock）
-            forecast, _ = data.update_forecast(data.stock_codes(basic, listed_only=True),
-                                               start=(kline["date"].max() - pd.Timedelta(days=screen.PANEL_DAYS + 60)).strftime("%Y-%m-%d"))
+            # 分支上 --offline 检查流程时缓存里可能还没有业绩预告：补拉一次
+            forecast = sources.update_forecast(
+                (kline["date"].max() - pd.Timedelta(days=screen.PANEL_DAYS + 60)).strftime("%Y-%m-%d"), merge=False)
         if sm:
             # 2026-10-30 起：最多 20 只，止盈止损 + 均线空仓（astock/slot_model.json）
             result, live = live_slots.screen(kline, basic, trade_date, sm, valuation=data.load_valuation(),

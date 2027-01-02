@@ -17,7 +17,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from astock import config, data, early_live, insight, news, themes  # noqa: E402
+from astock import config, data, early_live, insight, news, sources, themes  # noqa: E402
 from astock.factors import Panel  # noqa: E402
 
 
@@ -63,16 +63,18 @@ def main():
         update_news(None)
         return
     if not args.offline:
-        with data.Session() as sess:
-            basic = data.update_basic(sess)
-            ind = insight.clean_industry(sess.query("query_stock_industry"))
-        config.DATA_DIR.mkdir(parents=True, exist_ok=True)
-        ind.to_csv(insight.INDUSTRY_FILE, index=False)
+        # 2027-01 起股票列表和行情不走 baostock（GitHub Actions 被它拉黑，见 astock/sources.py）
+        basic = sources.update_basic()
+        try:  # 行业分类只有 baostock 有；连不上就沿用 data/astock/industry.csv（行业很少变）
+            with data.Session() as sess:
+                ind = insight.clean_industry(sess.query("query_stock_industry"))
+            config.DATA_DIR.mkdir(parents=True, exist_ok=True)
+            ind.to_csv(insight.INDUSTRY_FILE, index=False)
+        except Exception as exc:
+            logging.warning("industry from baostock failed, keep industry.csv: %s", exc)
         if args.fetch_days:
             start = (pd.Timestamp.today() - pd.Timedelta(days=args.fetch_days)).strftime("%Y-%m-%d")
-            codes = data.stock_codes(basic, listed_only=True)
-            data.update_kline(codes, start=start)
-            data.update_kline(codes, start=start, kind="valuation")
+            sources.update_kline(data.stock_codes(basic, listed_only=True), start=start)
     kline = data.load_kline()
     if kline is None:
         raise SystemExit("no price cache; run with --fetch-days")
