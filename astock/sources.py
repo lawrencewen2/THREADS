@@ -39,7 +39,7 @@ def _session():
     return s
 
 
-def _get_json(session, url, params=None, attempts=3, timeout=20):
+def _get_json(session, url, params=None, attempts=5, timeout=20):
     for i in range(attempts):
         try:
             r = session.get(url, params=params, timeout=timeout)
@@ -147,9 +147,11 @@ def fetch_kline(code, start, end, session=None):
     qc = q.reindex(df["date"]).to_numpy()
     # 前复权收盘价的涨跌幅 = 真实涨跌幅：昨收 = 今收 × 前复权昨收 / 前复权今收
     prev_q = np.r_[np.nan, qc[:-1]]
-    df["preclose"] = df["close"] * prev_q / qc
-    no_q = ~np.isfinite(df["preclose"])
-    df.loc[no_q, "preclose"] = df["close"].shift(1)[no_q]
+    by_q = df["close"] * prev_q / qc
+    raw_prev = df["close"].shift(1)
+    # 平常日子昨收就是前一天收盘价；前复权算出的昨收差 0.3% 以上才是除权除息日（前复权价只到分，低价股有舍入误差）
+    ex = np.isfinite(by_q) & ((by_q / raw_prev - 1).abs() > 0.003)
+    df["preclose"] = raw_prev.where(~ex, by_q)
     # 腾讯的成交量：科创板按股，其余按手；成交额按万元
     if not code.startswith("sh.68"):
         df["volume"] = df["volume"] * 100
@@ -238,12 +240,11 @@ def update_kline(codes, start, workers=WORKERS, overlap_days=15):
     log.info("tencent kline: %d codes with new bars, %d failed", len(parts), len(failed))
     if old is None and not parts:
         raise RuntimeError("no kline data")
+    q = quotes(codes).set_index("code")
     if not parts:
-        return old, old_val, failed
+        return old, _extend_valuation(old_val, old, q), failed
     new = data.clean_kline(pd.concat(parts, ignore_index=True))
 
-    q = quotes(sorted(new["code"].unique()))
-    q = q.set_index("code")
     st_now = q["name"].str.contains("ST", na=False).astype("int8")
     prev_st = old.sort_values("date").groupby("code").tail(1).set_index("code")["isST"] if old is not None else None
     new["isST"] = new["code"].map(st_now)
@@ -252,44 +253,69 @@ def update_kline(codes, start, workers=WORKERS, overlap_days=15):
     new["isST"] = new["isST"].fillna(0).astype("int8")
 
     kline = data._merge(old, [new], "kline")
-    valuation = _extend_valuation(old_val, kline, new, q)
+    valuation = _extend_valuation(old_val, kline, q)
     return kline, valuation, failed
 
 
-def _extend_valuation(old_val, kline, new, q):
-    """给新加的日线补估值行。"""
+TENCENT_VAL_FILE = config.CACHE_DIR / "tencent_val.pkl.gz"
+
+
+def _extend_valuation(old_val, kline, q, lookback_days=40):
+    """给缓存里还没有估值的日线补估值行（最近 lookback_days 天内）。
+
+    水平沿用 baostock 的口径：按收盘价变化从上一行推（每股收益、每股净资产不变）。
+    腾讯的市盈率 TTM 和 baostock 的口径不完全一样（2026-12 对照：中位数差 1%，一半股票差 2% 以上），
+    直接拼接会让每股收益凭空跳一下；所以只用腾讯“每股收益、每股净资产的变化”：
+    把每天收盘后的腾讯市盈率、市净率存一份（TENCENT_VAL_FILE），新一天和上一次比，出了新财报时按同样比例调整。
+    """
     if old_val is None or old_val.empty:
         return old_val
-    val = old_val.sort_values(["code", "date"])
+    tv_old = pd.read_pickle(TENCENT_VAL_FILE) if TENCENT_VAL_FILE.exists() else None
+    tv_new = None
+    if q is not None and len(q):
+        qt = q[q["time"].dt.hour >= 15].reset_index()
+        tv_new = pd.DataFrame(dict(date=qt["time"].dt.normalize(), code=qt["code"], pe=qt["pe"], pb=qt["pb"]))
+        tv = pd.concat(([tv_old] if tv_old is not None else []) + [tv_new], ignore_index=True)
+        tv = tv.drop_duplicates(["code", "date"], keep="last").sort_values(["code", "date"])
+        tv = tv[tv["date"] >= tv["date"].max() - pd.Timedelta(days=lookback_days)]
+        config.CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        tv.reset_index(drop=True).to_pickle(TENCENT_VAL_FILE)
+
+    since = kline["date"].max() - pd.Timedelta(days=lookback_days)
+    val = old_val[old_val["date"] >= since - pd.Timedelta(days=lookback_days)].sort_values(["code", "date"])
     lv = val.groupby("code").tail(1).set_index("code")
-    closes = kline.set_index(["code", "date"])["close"]
-    rows = []
-    for code, g in new.sort_values("date").groupby("code"):
-        base = lv.loc[code] if code in lv.index else None
-        if base is None:
-            continue
-        try:
-            base_close = closes.loc[(code, base["date"])]
-        except KeyError:
-            continue
-        for d, c in zip(g["date"], g["close"]):
-            r = c / base_close if base_close else np.nan
-            rows.append(dict(date=d, code=code, peTTM=base["peTTM"] * r, pbMRQ=base["pbMRQ"] * r, psTTM=base["psTTM"] * r))
-    if not rows:
+    k = kline[kline["date"] >= since][["code", "date", "close"]]
+    k = k.merge(lv[["date"]].rename(columns={"date": "vdate"}), left_on="code", right_index=True)
+    todo = k[k["date"] > k["vdate"]]
+    if todo.empty:
         return old_val
-    add = pd.DataFrame(rows)
-    # 最新一天（报价时间已收盘）直接用腾讯给的市盈率 TTM、市净率
-    if len(q):
-        qt = q[(q["time"].dt.hour >= 15)]
-        qt = qt.assign(day=qt["time"].dt.normalize())
-        key = add.set_index(["code", "date"]).index
-        m = pd.MultiIndex.from_arrays([qt.index, qt["day"]])
-        pe = pd.Series(qt["pe"].to_numpy(), index=m)
-        pb = pd.Series(qt["pb"].to_numpy(), index=m)
-        hit = key.isin(m)
-        add.loc[hit, "peTTM"] = pe.reindex(key[hit]).to_numpy()
-        add.loc[hit, "pbMRQ"] = pb.reindex(key[hit]).to_numpy()
-        log.info("valuation: %d rows from tencent quotes, %d extrapolated", int(hit.sum()), int((~hit).sum()))
+    closes = kline.set_index(["code", "date"])["close"]
+    base_close = closes.reindex(pd.MultiIndex.from_arrays([todo["code"], todo["vdate"]])).to_numpy()
+    r = todo["close"].to_numpy() / base_close
+    add = pd.DataFrame(dict(date=todo["date"].to_numpy(), code=todo["code"].to_numpy()))
+    for c in data.VALUATION_NUMERIC:
+        add[c] = lv[c].reindex(todo["code"]).to_numpy().astype("float64") * r
+    add = add[np.isfinite(r)]
+    n_adj = 0
+    if tv_new is not None and tv_old is not None and len(tv_old):
+        # 腾讯口径的每股收益（净资产）从上一次到这一次的变化
+        prev = tv_old.sort_values("date").groupby("code").tail(1).set_index("code")
+        cur = tv_new.set_index("code")
+        both = cur.index.intersection(prev.index)
+        pc = closes.reindex(pd.MultiIndex.from_arrays([both, prev.loc[both, "date"]])).to_numpy()
+        cc = closes.reindex(pd.MultiIndex.from_arrays([both, cur.loc[both, "date"]])).to_numpy()
+        for tcol, vcol in (("pe", "peTTM"), ("pb", "pbMRQ")):
+            e0 = pc / prev.loc[both, tcol].to_numpy()
+            e1 = cc / cur.loc[both, tcol].to_numpy()
+            ratio = pd.Series(e1 / e0, index=both)
+            # 只在每股收益真的变了（>0.5%）且同号、倍数不离谱时调整
+            ok = np.isfinite(ratio) & (ratio > 0.1) & (ratio < 10) & ((ratio - 1).abs() > 0.005)
+            ratio = ratio[ok]
+            day = cur.loc[ratio.index, "date"]
+            m = add.set_index(["code", "date"]).index.isin(pd.MultiIndex.from_arrays([ratio.index, day]))
+            add.loc[m, vcol] = add.loc[m, vcol].to_numpy() / ratio.reindex(add.loc[m, "code"]).to_numpy()
+            n_adj += int(m.sum())
+    log.info("valuation: %d rows added, %d adjusted for new reports via tencent", len(add), n_adj)
     return data._merge(old_val, [data.clean_valuation(add)], "valuation")
 
 

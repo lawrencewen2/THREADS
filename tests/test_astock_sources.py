@@ -128,3 +128,48 @@ def test_update_basic_keeps_old_table_when_list_is_short(tmp_path, monkeypatch):
 def test_trade_dates_skip_new_year_holiday():
     d = sources.trade_dates("2026-12-30", "2027-01-05")
     assert [x.strftime("%m-%d") for x in d] == ["12-30", "12-31", "01-04", "01-05"]
+
+
+def _cache(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(data, "KINDS", {"kline": (data.KLINE_FIELDS, tmp_path / "k.pkl"),
+                                        "valuation": (data.VALUATION_FIELDS, tmp_path / "v.pkl")})
+    monkeypatch.setattr(sources, "TENCENT_VAL_FILE", tmp_path / "tv.pkl")
+
+
+def _kl(rows):
+    df = pd.DataFrame(rows, columns=["code", "date", "close"])
+    df["date"] = pd.to_datetime(df["date"])
+    return df
+
+
+def test_extend_valuation_scales_gap_days_and_uses_tencent_eps_change(tmp_path, monkeypatch):
+    _cache(tmp_path, monkeypatch)
+    old_val = data.clean_valuation(pd.DataFrame(dict(date=["2026-12-25"], code=["sh.600000"], peTTM=[10.0], pbMRQ=[1.0],
+                                                     psTTM=[2.0])))
+    kline = _kl([("sh.600000", "2026-12-25", 10.0), ("sh.600000", "2026-12-28", 11.0), ("sh.600000", "2026-12-29", 12.0)])
+    # 上一次腾讯报价（12-28 收盘）：腾讯口径市盈率 11.5（和 baostock 口径 11 不一样，只用变化）
+    pd.DataFrame(dict(date=pd.to_datetime(["2026-12-28"]), code=["sh.600000"], pe=[11.5], pb=[1.1])).to_pickle(sources.TENCENT_VAL_FILE)
+    # 12-29 出了新财报：腾讯口径每股收益从 11/11.5 涨到 12/10，涨了 15%
+    q = pd.DataFrame(dict(code=["sh.600000"], time=[pd.Timestamp("2026-12-29 16:00")], name=["浦发银行"], preclose=[11.0],
+                          pe=[10.0], pb=[1.2])).set_index("code")
+    v = sources._extend_valuation(old_val, kline, q).set_index("date")
+    assert v.loc["2026-12-28", "peTTM"] == pytest.approx(11.0)  # 缺的日子按收盘价推
+    eps_ratio = (12 / 10) / (11 / 11.5)
+    assert v.loc["2026-12-29", "peTTM"] == pytest.approx(12.0 / eps_ratio, rel=1e-5)
+    assert v.loc["2026-12-29", "pbMRQ"] == pytest.approx(1.2, rel=1e-5)  # 每股净资产没变：12/1.2 = 11/1.1
+    assert v.loc["2026-12-29", "psTTM"] == pytest.approx(2.4, rel=1e-5)
+    assert len(pd.read_pickle(sources.TENCENT_VAL_FILE)) == 2
+
+
+def test_fetch_kline_uses_raw_prev_close_unless_ex_date():
+    raw = [["2026-12-29", "1.0", "2.03", "2.1", "1.9", "10", {}, "1", "1", "0", "0"],
+           ["2026-12-30", "2.0", "2.05", "2.1", "1.9", "10", {}, "1", "1", "0", "0"]]
+    qfq = [["2026-12-29", "1.0", "1.01", "2.1", "1.9", "10", {}, "1", "1", ""],
+           ["2026-12-30", "2.0", "1.02", "2.1", "1.9", "10", {}, "1", "1", ""]]  # 前复权只到分：比值有舍入误差
+
+    def fn(url, params):
+        return _kline_js("sh600001", "qfqday", qfq) if params["param"].endswith("qfq") else _kline_js("sh600001", "day", raw)
+
+    df = sources.fetch_kline("sh.600001", "2026-12-29", "2026-12-30", FakeSession(fn))
+    assert df["preclose"].iloc[0] == pytest.approx(2.03)
