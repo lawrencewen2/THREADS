@@ -172,3 +172,78 @@ def test_contrarian_regime_buys_in_fear_and_sells_in_greed():
     r = model.contrarian_regime(fear, buy=30, sell=70)
     # 25 进场，一直拿到 72 离场，30 再进场，缺数据的日子保持原状态
     assert r.tolist() == [False, True, True, True, False, False, True, True]
+
+
+class _FakeResp:
+    def __init__(self, payload=None, content=b""):
+        self._payload, self.content = payload, content
+
+    def raise_for_status(self):
+        pass
+
+    def json(self):
+        return self._payload
+
+
+def _tencent_session(hist, quotes):
+    """hist: {sym: [[date, o, c, h, l, vol_手], ...]}；quotes: {sym: 报价字段列表}。"""
+    class S:
+        def get(self, url, headers=None, timeout=None):
+            if "fqkline" in url:
+                sym = url.split("param=")[1].split(",")[0]
+                return _FakeResp({"data": {sym: {"day": hist.get(sym, [])}}})
+            syms = url.split("q=")[1].split(",")
+            body = "".join(f'v_{s}="{"~".join(quotes[s])}";\n' for s in syms if s in quotes)
+            return _FakeResp(content=body.encode("gbk"))
+    return S()
+
+
+def test_tencent_fills_a_multi_day_gap(monkeypatch, tmp_path):
+    """2026-12-29 起 baostock 拉不到日线：缺的几天用腾讯日线补，最后一天用实时报价。"""
+    import requests
+
+    from astock import data, realtime
+
+    monkeypatch.setattr(config, "CACHE_DIR", tmp_path)
+    monkeypatch.setitem(data.KINDS, "kline", (data.KLINE_FIELDS, tmp_path / "k.pkl.gz"))
+    monkeypatch.setitem(data.KINDS, "valuation", (data.VALUATION_FIELDS, tmp_path / "v.pkl.gz"))
+    d0 = pd.Timestamp("2026-12-25")
+    kline = data.clean_kline(pd.DataFrame([
+        dict(date=d0, code="sh.600000", open=10, high=10.2, low=9.9, close=10, preclose=9.9, volume=1e6, amount=1e7,
+             turn=0.5, tradestatus=1, isST=0),
+        dict(date=d0, code="sz.000002", open=5, high=5.1, low=4.9, close=5, preclose=5, volume=2e6, amount=1e7,
+             turn=1.0, tradestatus=1, isST=1),
+    ]))
+    val = data.clean_valuation(pd.DataFrame(dict(date=[d0, d0], code=["sh.600000", "sz.000002"],
+                                                 peTTM=[10.0, 20.0], pbMRQ=[1.0, 2.0], psTTM=[3.0, 4.0])))
+    hist = {"sh600000": [["2026-12-28", "10.0", "10.5", "10.6", "9.9", "20000"],
+                         ["2026-12-29", "10.5", "11.0", "11.1", "10.4", "10000"]],
+            # sz.000002 停牌两天
+            "sz000002": []}
+    session = _tencent_session(hist, {})
+    monkeypatch.setattr(requests, "Session", lambda: session)
+    days = [pd.Timestamp("2026-12-28"), pd.Timestamp("2026-12-29")]
+    kline, val = realtime.fill_history(["sh.600000", "sz.000002"], days, kline, val)
+    a = kline[kline["code"] == "sh.600000"].set_index("date")
+    assert a.loc["2026-12-29", "close"] == pytest.approx(11.0)
+    assert a.loc["2026-12-29", "preclose"] == pytest.approx(10.5)
+    assert a.loc["2026-12-28", "volume"] == pytest.approx(2e6)
+    assert a.loc["2026-12-28", "turn"] == pytest.approx(1.0)  # 0.5 / 1e6 股 × 2e6 股
+    b = kline[kline["code"] == "sz.000002"].set_index("date")
+    assert list(b["tradestatus"]) == [1, 0, 0] and b["close"].iloc[-1] == pytest.approx(5)
+    assert b["isST"].iloc[-1] == 1
+    v = val[val["code"] == "sh.600000"].set_index("date")
+    assert v.loc["2026-12-29", "peTTM"] == pytest.approx(11.0)
+
+    # 最后一天用实时报价：报价时间是那天 15:00 以后
+    def q(close, pre, t):
+        f = [""] * 50
+        f[3], f[4], f[5], f[33], f[34], f[36], f[37], f[38], f[30] = close, pre, pre, close, pre, "3000", "330", "1.5", t
+        return f
+    quotes = {"sh600000": q("11.2", "11.0", "20261230150003"), "sz000002": q("5.0", "5.0", "20261230150003")}
+    quotes["sz000002"][36] = "0"
+    monkeypatch.setattr(requests, "Session", lambda: _tencent_session({}, quotes))
+    kline, val = realtime.fill_today(["sh.600000", "sz.000002"], pd.Timestamp("2026-12-30"), kline, val)
+    assert kline["date"].max() == pd.Timestamp("2026-12-30")
+    a = kline[kline["code"] == "sh.600000"].set_index("date")
+    assert a.loc["2026-12-30", "close"] == pytest.approx(11.2) and a.loc["2026-12-30", "turn"] == pytest.approx(1.5)
